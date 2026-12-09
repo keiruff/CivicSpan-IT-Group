@@ -4,8 +4,8 @@ import { pageMetadata } from '@/lib/seo'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = pageMetadata(
-  'Business Hardware & Volume Procurement Quotes | CivicSpan IT Group',
-  'Request a multi-vendor hardware quote for business, engineering, or public-sector deployments. Share quantities, specifications, and your delivery timeline.',
+  'Government Hardware Procurement Quote | CivicSpan IT Group',
+  'Request a public-sector IT hardware quote from Virginia SWaM #845315. Share Dell, Cisco, Epson or multi-vendor equipment needs, quantities, specifications and delivery timeline.',
   '/hardware-quote',
 )
 
@@ -13,8 +13,8 @@ export default function HardwareQuotePage() {
   return (
     <>
       <Hero
-        title="Request a Business Hardware Quote"
-        description="Multi-vendor sourcing and configuration support for engineering teams, businesses, and public-sector projects."
+        title="Request a Government or Business Hardware Quote"
+        description="Multi-vendor IT equipment sourcing for government prime contractors, engineering teams, agencies, and businesses."
       />
       <section aria-label="Hardware quote intake" className="mx-auto max-w-4xl px-4 pb-20 pt-10 sm:px-6">
         <p className="mb-8 max-w-3xl text-neutral-light">
@@ -23,6 +23,7 @@ export default function HardwareQuotePage() {
           configuration, and itemized pricing.
         </p>
         <HardwareQuoteForm />
+        <p className="mt-8 text-neutral-light">Planning a public-sector bid? Review our <a href="/capabilities" className="font-semibold text-primary underline">SWaM-certified procurement and teaming capabilities</a> before submitting your requirements.</p>
       </section>
     </>
   )
