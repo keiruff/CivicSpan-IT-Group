@@ -20,5 +20,5 @@ The website lists CivicSpan as SAM.gov registered. Confirm current registration 
 | --- | --- |
 | Engineering Technology Operations | Bentley ProjectWise administration, MicroStation and DGN configuration, and CAD/GIS production support. |
 | Modern Workplace Identity & Security | Microsoft Entra ID, MFA rollout, access reviews, and Microsoft 365 security baselines. |
-| Authorized Procurement & Deployment | Dell, Cisco, Epson, and Ergotron sourcing. Include HP through TD SYNNEX when applicable. |
+| Authorized Procurement & Deployment | Dell, Cisco, and Epson sourcing, with additional distribution access through TD SYNNEX. Confirm availability and authorization scope for each opportunity. |
 | Technical Knowledge Management & Continuity | SOPs, runbooks, CMDB planning, backup readiness, and continuity documentation. |
