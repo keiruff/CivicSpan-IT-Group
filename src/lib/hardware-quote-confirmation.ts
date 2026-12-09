@@ -2,7 +2,7 @@ const subject = 'Hardware procurement request received'
 const acknowledgement = 'Thank you for sending CivicSpan IT Group your hardware requirements and quantities.'
 const nextSteps = 'We aim to follow up within 1–2 business days with pricing, availability, or questions about your request.'
 const teaming = 'CivicSpan IT Group holds Virginia SWaM certification (ID 845315). Share any participation goals with our team so we can address them in your quote.'
-const sourcing = 'Hardware sourcing includes Dell, Cisco, Epson, Ergotron, and HP through TD SYNNEX.'
+const sourcing = 'Hardware sourcing includes Dell, Cisco, and Epson, with additional distribution access through TD SYNNEX. Availability is confirmed per request.'
 const contactEmail = 'info@civicspanitgroup.com'
 
 const htmlEntities: Record<string, string> = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }
