@@ -1,9 +1,48 @@
-import { pageMetadata } from '@/lib/seo'
+import { pageMetadata, siteUrl } from '@/lib/seo'
 import type { Metadata } from 'next'
 import Hero from '@/components/Hero'
 import Image from 'next/image'
 
-export const metadata: Metadata = pageMetadata("Certified Hardware Procurement & Teaming | CivicSpan IT Group", "Virginia SWaM #845315. CivicSpan helps primes and public-sector buyers source Dell, Cisco, Epson, and multi-vendor technology through one responsive procurement partner.", "/capabilities")
+export const metadata: Metadata = pageMetadata(
+  'Government Hardware Procurement & SWaM Teaming | CivicSpan',
+  'Virginia SWaM #845315 hardware procurement subcontractor for government primes. Source Dell workstations, Cisco networking, Epson imaging and multi-vendor IT equipment in VA, MD and PA.',
+  '/capabilities',
+)
+
+const procurementQuestions = [
+  {
+    question: 'Can CivicSpan support government hardware procurement as a subcontractor?',
+    answer: 'Yes. CivicSpan works with prime contractors and public-sector teams on equipment requirements, multi-vendor sourcing, quote coordination, delivery planning, and documentation. Each opportunity is reviewed for fit, availability, and contract requirements.',
+  },
+  {
+    question: 'Is CivicSpan a Virginia SWaM-certified technology vendor?',
+    answer: 'CivicSpan IT Group lists Virginia SWaM certification #845315 as a woman-owned small business and micro-business. Confirm any solicitation-specific eligibility or subcontracting credit with the contracting agency or prime.',
+  },
+  {
+    question: 'What hardware can CivicSpan source for infrastructure projects?',
+    answer: 'CivicSpan can review requirements for business laptops, engineering and CADD workstations, network equipment, printers and scanners, peripherals, and related licensing through its listed partner and distribution channels. Product availability is confirmed for each quote.',
+  },
+  {
+    question: 'Where does CivicSpan support public-sector technology procurement?',
+    answer: 'CivicSpan is based in Fredericksburg, Virginia, and considers opportunities across Virginia, Maryland, and Pennsylvania. Delivery and deployment arrangements depend on the project scope.',
+  },
+]
+
+const procurementSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  '@id': `${siteUrl}/capabilities#procurement-service`,
+  name: 'Government hardware procurement subcontracting and multi-vendor IT sourcing',
+  description: 'Virginia SWaM-certified procurement teaming for government primes and infrastructure projects, including business endpoints, engineering workstations, networking, imaging, and distribution coordination.',
+  serviceType: 'Public-sector hardware procurement and subcontracting',
+  provider: { '@id': `${siteUrl}/#organization` },
+  areaServed: [
+    { '@type': 'State', name: 'Virginia' },
+    { '@type': 'State', name: 'Maryland' },
+    { '@type': 'State', name: 'Pennsylvania' },
+  ],
+  url: `${siteUrl}/capabilities`,
+}
 
 const procurementPartners = [
   {
@@ -45,9 +84,10 @@ const naics = [
 export default function CapabilitiesPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(procurementSchema) }} />
       <Hero
-        title="Certified Hardware Procurement & Teaming"
-        description="A responsive, SWaM-certified procurement subcontractor for public-sector primes, engineering firms, and infrastructure teams."
+        title="Government Hardware Procurement & SWaM Teaming"
+        description="Virginia SWaM-certified IT hardware sourcing for government prime contractors, engineering firms, and public-sector infrastructure projects."
       />
 
       <main className="relative overflow-hidden">
@@ -61,7 +101,7 @@ export default function CapabilitiesPage() {
               </p>
 
               <h2 className="text-5xl sm:text-6xl lg:text-7xl font-extrabold text-white leading-tight mb-8">
-                Your certified, accountable hardware procurement partner.
+                Your certified hardware procurement subcontractor.
               </h2>
 
               <p className="text-blue-100 text-lg leading-8 max-w-3xl">
@@ -95,7 +135,7 @@ export default function CapabilitiesPage() {
               </div>
 
               <div className="flex flex-col sm:flex-row gap-4 mt-10">
-                <a href="/contact" className="btn">
+                <a href="/hardware-quote" className="btn">
                   Request a Procurement Quote
                 </a>
 
@@ -173,6 +213,23 @@ export default function CapabilitiesPage() {
                 ['Documented handoff', 'Align equipment, licensing, deployment needs, and asset documentation with the prime’s delivery plan.'],
               ].map(([title, description]) => <article key={title} className="rounded-2xl border border-primary/25 bg-slate-900 p-6"><h3 className="text-xl font-bold text-white mb-3">{title}</h3><p className="text-slate-300 leading-7">{description}</p></article>)}
             </div>
+          </section>
+
+          <section className="mb-24" aria-labelledby="procurement-projects-heading">
+            <p className="text-primary uppercase tracking-widest text-sm font-extrabold mb-4">Public-sector purchasing scenarios</p>
+            <h2 id="procurement-projects-heading" className="text-4xl sm:text-5xl font-extrabold text-white mb-6">Government IT equipment sourcing for real project needs.</h2>
+            <p className="text-blue-100 text-lg leading-8 max-w-4xl mb-8">CivicSpan supports prime contractor bids and agency purchasing teams seeking a responsive, certified small-business subcontractor. We help scope the equipment request and coordinate a quote; the prime or agency determines the applicable purchasing route.</p>
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+              {[
+                ['State and local government IT refresh', 'Business laptops, monitors, peripherals, warranty requirements, and endpoint deployment planning for Virginia agencies and municipalities.'],
+                ['Engineering and transportation technology', 'CADD and GIS workstations, production imaging, and equipment specifications for transportation and infrastructure teams.'],
+                ['Public-sector network hardware', 'Cisco routing and switching requirements, network equipment sourcing, and documented delivery handoffs.'],
+                ['Education and utility purchasing', 'Multi-vendor technology requirements for public institutions, utilities, and authorities, subject to each buyer’s procurement rules.'],
+                ['Prime contractor supplier-diversity teaming', 'Virginia SWaM-certified woman-owned small-business participation on eligible hardware and IT equipment subcontracts.'],
+                ['Regional project support', 'Virginia-based procurement coordination for opportunities in Virginia, Maryland, and Pennsylvania.'],
+              ].map(([title, description]) => <article key={title} className="rounded-2xl border border-slate-400/20 bg-slate-900/80 p-6"><h3 className="text-xl font-bold text-white mb-3">{title}</h3><p className="text-slate-300 leading-7">{description}</p></article>)}
+            </div>
+            <p className="text-slate-300 mt-7">Have a bill of materials? <a href="/hardware-quote" className="font-bold text-primary underline">Request a government hardware procurement quote</a> with quantities, delivery location, and timeline.</p>
           </section>
 
           <section id="authorized-partners" className="mb-28">
@@ -308,6 +365,14 @@ export default function CapabilitiesPage() {
                   <span className="block text-slate-300 text-sm leading-6">{item.label}</span>
                 </div>
               ))}
+            </div>
+          </section>
+
+          <section className="mb-24" aria-labelledby="procurement-faq-heading">
+            <p className="text-primary uppercase tracking-widest text-sm font-extrabold mb-4">Procurement questions</p>
+            <h2 id="procurement-faq-heading" className="text-4xl sm:text-5xl font-extrabold text-white mb-8">Working with CivicSpan on a hardware bid</h2>
+            <div className="grid md:grid-cols-2 gap-5">
+              {procurementQuestions.map(({ question, answer }) => <article key={question} className="rounded-2xl border border-slate-400/20 bg-slate-900/80 p-7"><h3 className="text-xl font-bold text-white mb-3">{question}</h3><p className="text-slate-300 leading-7">{answer}</p></article>)}
             </div>
           </section>
 
