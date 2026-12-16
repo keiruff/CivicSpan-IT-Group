@@ -2,10 +2,7 @@ import { pageMetadata } from '@/lib/seo'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 
-const handshakeApplicationUrl = 'https://umw.joinhandshake.com/recruit/jobs/11380242/details'
-const handshakeCompensationLanguage = ''
-
-export const metadata: Metadata = pageMetadata("Technology Internships | CivicSpan IT Group", "Explore technology internship opportunities with CivicSpan IT Group in IT, cloud, cybersecurity, software development, business analysis, technical documentation, and government technology.", "/internships")
+export const metadata: Metadata = pageMetadata("Remote Computer Science Internship | CivicSpan IT Group", "Bellevue College Spring 2027: build and test a PowerShell diagnostic tool remotely. Unpaid, 12 hours per week for academic credit. Apply by March 1.", "/internships")
 
 const supportAreas = [
   'Information Technology',
@@ -45,23 +42,11 @@ const candidateQualities = [
 ]
 
 const selectionSteps = [
-  ['Apply', 'Submit an application and requested materials through Handshake.'],
+  ['Apply', 'Follow the application instructions for your specific posting. Bellevue CS applicants apply by email.'],
   ['Review', 'Applications are reviewed for relevant skills, projects, communication, initiative, learning potential, and alignment with available assignments.'],
   ['Interview', 'Selected applicants may be invited to a brief interview to discuss interests, experience, availability, and potential project areas.'],
   ['Onboarding', 'Selected interns receive program expectations, project information, communication procedures, and onboarding materials before beginning work.'],
 ]
-
-function HandshakeButton({ className }: { className: string }) {
-  if (handshakeApplicationUrl) {
-    return <a href={handshakeApplicationUrl} className={className}>Apply Through Handshake</a>
-  }
-
-  return (
-    <button type="button" disabled aria-describedby="handshake-link-status" className={`${className} cursor-not-allowed opacity-70`}>
-      Apply Through Handshake
-    </button>
-  )
-}
 
 function CheckList({ items }: { items: string[] }) {
   return (
@@ -81,24 +66,38 @@ export default function InternshipsPage() {
 
   return (
     <>
-      <section className="relative overflow-hidden px-6 py-20 sm:py-28">
-        <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(ellipse_75%_65%_at_50%_0%,rgba(34,197,94,0.14),transparent)]" />
-        <div className="relative mx-auto max-w-5xl text-center">
-          <p className="mb-4 text-xs font-bold uppercase tracking-[0.16em] text-primary">Early Career Opportunities</p>
-          <h1 className="mx-auto max-w-4xl text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl md:text-6xl">Spring 2027 Technology Internship Program</h1>
-          <p className="mx-auto mt-6 max-w-3xl text-base leading-8 text-neutral-light sm:text-lg">Build practical experience by working on real technology and business projects with CivicSpan IT Group. Our internship program gives students opportunities to develop professional skills while contributing to the systems, documentation, research, workflows, and digital operations of a growing technology company.</p>
-          <div className="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row">
-            <HandshakeButton className={primaryButtonClass} />
-            <Link href="/services" className="inline-flex items-center justify-center rounded-lg border-2 border-primary px-8 py-3.5 font-bold text-primary transition-all hover:-translate-y-0.5 hover:bg-primary/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-dark">Explore CivicSpan</Link>
-          </div>
-          {!handshakeApplicationUrl && <p id="handshake-link-status" className="mt-4 text-sm text-neutral-muted">The public Handshake application link will be added after it is confirmed.</p>}
+      <section id="bellevue-cs" className="px-6 py-16">
+        <div className="mx-auto max-w-3xl text-base leading-8 text-neutral-light">
+          <p className="font-bold text-primary">Bellevue College · Spring Quarter 2027 · April–June</p>
+          <h1 className="mt-4 text-4xl font-extrabold text-white">Computer Science Intern | Software Development &amp; Testing</h1>
+          <p className="my-6 rounded-xl border border-green-500/30 bg-dark-secondary p-5">Remote · Unpaid · Academic credit required · 12 hours/week<br />Apply by March 1, 2027 at 5 p.m. Pacific</p>
+          <a href="#apply-cs" className={primaryButtonClass}>How to apply</a>
+          <h3 className="mt-8 text-xl font-bold text-white">Placement and credit</h3>
+          <p className="mt-3">Remote from Washington • Unpaid • 12 hours per week for 10 weeks (120 hours). Hours include meetings, testing and documentation. Weekly meeting times will be agreed in Pacific time around classes. Exact dates will be coordinated with Bellevue within one quarter.</p>
+          <p className="mt-4">CivicSpan requires enrollment in an approved college internship course before starting. The proposed placement is designed for two credits. After selection, Bellevue’s CS program chair must approve the posting for credit. Bellevue determines enrollment and credit; selection does not guarantee either.</p>
+          <h3 className="mt-8 text-xl font-bold text-white">What you’ll build</h3>
+          <p className="mt-3">How can an engineer tell whether a project workspace is ready without changing any files? You’ll build and test a component of Workspace Doctor, a PowerShell tool that checks simulated engineering project folders and configuration files. You’ll work exclusively with fabricated data in a supervised educational sandbox. No client systems, production access or commercial deliverables are involved.</p>
+          <h3 className="mt-8 text-xl font-bold text-white">Project milestones</h3>
+          <p className="mt-3">Weeks 1–2 | Define requirements. Compare a healthy workspace with a broken one. Write user stories, specify expected folders and configuration values, and build a test matrix with expected results. Agree on learning goals with your mentor.</p>
+          <p className="mt-4">Weeks 3–5 | Implement a diagnostic. Write a modular PowerShell check for missing folders, missing configuration files or invalid values. Return the affected item, severity and suggested next step in JSON and a readable console summary. Submit your code through a GitHub pull request and respond to review comments.</p>
+          <p className="mt-4">Weeks 6–8 | Test and troubleshoot. Write Pester tests for normal, missing and malformed inputs. Compare actual findings with planted defects, calculate detection rates and count false positives. Check file hashes before and after each run to verify that the tool leaves input files unchanged. Reproduce a failure, document the cause and retest the fix.</p>
+          <p className="mt-4">Weeks 9–10 | Validate and present. Ask a peer to follow your setup guide from a fresh checkout. Address feedback and demonstrate your check on both workspaces. Submit your code, tests, sample report, quick-start guide and a short reflection on design tradeoffs.</p>
+          <h3 className="mt-8 text-xl font-bold text-white">Computer Science learning outcomes</h3>
+          <p className="mt-3">This general CS placement connects problem analysis to a written specification, software design to a working component, and quantitative reasoning to measured test results. Students practice Git, PowerShell, JSON and automated testing, demonstrate teamwork through peer review, and explain technical decisions to a nontechnical audience.</p>
+          <h3 className="mt-8 text-xl font-bold text-white">Supervision and evaluation</h3>
+          <p className="mt-3">Keisha Ruffner, Founder, leads weekly project meetings and individual check-ins every other week. Students log hours and progress weekly. Midpoint feedback and a final evaluation cover correctness, test quality, troubleshooting, communication, teamwork and follow-through.</p>
+          <h3 className="mt-8 text-xl font-bold text-white">Who should apply</h3>
+          <p className="mt-3">Bellevue College bachelor’s students in Computer Science, including cybersecurity or data science concentrations, who can commit 12 hours weekly and pursue internship credit. Familiarity with functions, conditionals and basic file handling in any programming language is helpful. Coursework and personal projects count. Prior PowerShell or Bentley experience is not required.</p>
+          <h3 id="apply-cs" className="scroll-mt-28 mt-8 text-xl font-bold text-white">How to apply</h3>
+          <p className="mt-3">Email info@civicspanitgroup.com by Monday, March 1, 2027, at 5 p.m. Pacific time. Use the subject “Bellevue CS Internship – Spring 2027” and include your résumé, weekly availability, degree emphasis and a short description of a programming problem you solved, how you tested it and what you hope to learn. A GitHub or portfolio link is optional. Shortlisted applicants will be invited to a brief remote interview.</p>
+          <a href="mailto:info@civicspanitgroup.com?subject=Bellevue%20CS%20Internship%20%E2%80%93%20Spring%202027" className={primaryButtonClass + ' mt-6'}>Apply by email</a>
         </div>
       </section>
 
       <section className="border-y border-white/5 bg-dark-secondary/30 px-6 py-20">
         <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[1.1fr_0.9fr]">
           <div>
-            <p className="mb-3 text-xs font-bold uppercase tracking-[0.16em] text-primary">Program overview</p>
+            <p className="mb-3 text-xs font-bold uppercase tracking-[0.16em] text-primary">Other programs · General overview</p>
             <h2 className="text-3xl font-extrabold text-white sm:text-4xl">Learn by Working on Real Projects</h2>
             <p className="mt-6 text-base leading-8 text-neutral-light">CivicSpan Technologies LLC, DBA CivicSpan IT Group, provides technology operations, infrastructure modernization, cloud, engineering technology, documentation, deployment, and support services for organizations operating in business and public-sector environments.</p>
             <p className="mt-5 text-base leading-8 text-neutral-light">Interns work on defined projects aligned with their skills, academic interests, and CivicSpan&apos;s current business needs. Assignments are designed to produce useful work while giving students practical experience they can discuss in future interviews and professional portfolios.</p>
@@ -140,14 +139,13 @@ export default function InternshipsPage() {
 
       <section className="border-y border-white/5 bg-dark-secondary/30 px-6 py-20">
         <div className="mx-auto max-w-6xl rounded-2xl border border-green-500/20 bg-[radial-gradient(circle_at_top_right,rgba(34,197,94,0.12),transparent_55%),rgba(15,23,42,0.85)] p-7 sm:p-10">
-          <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Spring 2027 Cohort</p>
+          <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Separate cohort · Applications closed</p>
           <h2 className="mt-3 text-3xl font-extrabold text-white sm:text-4xl">Spring 2027 Technology Internship</h2>
           <dl className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
             {[['Cohort size', 'Up to 10 interns'], ['Application method', 'Handshake'], ['Application deadline', 'October 2, 2026'], ['Program format', 'Remote / project-based depending on assignment'], ['Selection', 'Competitive application review']].map(([label, value]) => (
               <div key={label} className="rounded-xl border border-green-500/15 bg-dark-secondary/80 p-4"><dt className="text-xs font-bold uppercase tracking-wider text-primary">{label}</dt><dd className="mt-2 text-sm font-semibold leading-6 text-white">{value}</dd></div>
             ))}
           </dl>
-          {handshakeCompensationLanguage && <p className="mt-7 text-sm leading-7 text-neutral-light"><span className="font-bold text-white">Compensation: </span>{handshakeCompensationLanguage}</p>}
         </div>
       </section>
 
@@ -170,7 +168,6 @@ export default function InternshipsPage() {
 
       <section className="mx-auto max-w-5xl px-6 py-16"><div className="rounded-2xl border border-green-500/20 bg-dark-secondary/80 p-7 sm:p-10"><p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Equal opportunity</p><p className="mt-4 text-sm leading-7 text-neutral-light">CivicSpan Technologies LLC provides equal opportunity in its internship and employment programs. Applicants are considered based on qualifications, skills, experience, and program requirements without discrimination prohibited by applicable law.</p></div></section>
 
-      <section className="border-t border-white/5 bg-gradient-to-t from-dark/60 to-transparent px-6 py-20 text-center"><h2 className="text-3xl font-extrabold text-white sm:text-4xl">Start Building Practical Experience</h2><p className="mx-auto mt-4 max-w-2xl text-base leading-8 text-neutral-light">Interested in contributing to real technology and business projects while developing professional experience? Explore CivicSpan&apos;s Spring 2027 Technology Internship Program.</p><div className="mt-8"><HandshakeButton className={primaryButtonClass} /></div></section>
     </>
   )
 }
