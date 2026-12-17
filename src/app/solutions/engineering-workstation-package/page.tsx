@@ -29,7 +29,7 @@ export default function EngineeringWorkstationPackage() {
     <>
       <Hero
         title="Engineering Workstation Package"
-        description="Designed for CAD, GIS, and engineering professionals who need raw local power and precision-tuned software."
+        description="Dell Precision workstation sourcing and configuration based on your Bentley, CAD and GIS application requirements."
       />
 
       <main className="relative overflow-hidden py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
@@ -61,7 +61,7 @@ export default function EngineeringWorkstationPackage() {
                 ))}
               </ul>
               <p className="text-xs text-neutral-muted mt-6 p-4 rounded-xl border border-white/5 bg-white/3">
-                <strong className="text-neutral-light">Note:</strong> Hardware cost is combined with setup & software configuration. Pricing is tailored via Dell Deal Registration.
+                <strong className="text-neutral-light">Note:</strong> Hardware cost is combined with setup & software configuration. Final pricing depends on the selected hardware, licenses and any eligible partner pricing.
               </p>
             </div>
 
@@ -105,6 +105,7 @@ export default function EngineeringWorkstationPackage() {
                 *Final pricing depends on workstation tier, GPU selection, and software licensing.
               </p>
 
+              <p className="mb-4 text-xs leading-relaxed text-neutral-muted">Confirm quantities, included equipment and licensing, travel, and any scope exclusions in your written quote before work begins.</p>
               <div className="border-t border-white/5 pt-6 mb-6">
                 <h4 className="text-xs font-extrabold text-white uppercase tracking-wider mb-3">Perfect For:</h4>
                 <ul className="space-y-2 text-xs text-slate-300">

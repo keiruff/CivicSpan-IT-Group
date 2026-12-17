@@ -2,7 +2,7 @@ import { pageMetadata } from '@/lib/seo'
 import type { Metadata } from 'next'
 import Hero from '@/components/Hero'
 
-export const metadata: Metadata = pageMetadata("IT Support for Engineering and Government-Adjacent Teams | CivicSpan IT Group", "CivicSpan supports engineering environments, government-adjacent teams, nonprofits, and small businesses with ProjectWise, Microsoft 365, Dell deployment, and documented IT operations.", "/who-we-support")
+export const metadata: Metadata = pageMetadata("IT Support for Engineering and Government Agencies & Contractors | CivicSpan IT Group", "CivicSpan supports engineering environments, government agencies and contractors, nonprofits, and small businesses with ProjectWise, Microsoft 365, Dell deployment, and documented IT operations.", "/who-we-support")
 
 const supportTypes = [
   {
@@ -11,8 +11,8 @@ const supportTypes = [
     icon: '⚙️',
   },
   {
-    title: 'Government-Adjacent Teams',
-    description: 'Contractors, vendors, and public-sector partners navigating eVA, SAM.gov, procurement requirements, and accountable technology support.',
+    title: 'Government Agencies & Contractors',
+    description: 'Prime contractors, public agencies and vendors requiring technology quotes, engineering IT or scoped subcontracting services.',
     icon: '🏛️',
   },
   {
@@ -41,15 +41,15 @@ export default function WhoWeSupportPage() {
   return (
     <>
       <Hero
-        title="IT Support for Engineering and Government-Adjacent Teams"
-        description="Support for engineering, government-adjacent, infrastructure, nonprofit, and small-business teams that need accountable technology help."
+        title="IT Support for Engineering and Government Agencies & Contractors"
+        description="ProjectWise, Microsoft 365, hardware procurement and IT consulting for engineering firms, public agencies, prime contractors, nonprofits and businesses."
       />
 
       <section className="py-20 sm:py-32">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="mb-16">
             <p className="text-lg text-neutral-light max-w-3xl mb-8">
-              CivicSpan IT Group specializes in the environments where generic help desk answers are not enough: ProjectWise and Bentley workflows, government procurement systems, real folder and permission structures, and the day-to-day technology that keeps teams moving.
+              We support Bentley engineering applications, project file access, government equipment procurement and Microsoft 365 administration. Scope is based on each organization’s systems and project requirements.
             </p>
           </div>
 
@@ -75,7 +75,7 @@ export default function WhoWeSupportPage() {
             
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               <div>
-                <h4 className="text-primary font-semibold uppercase text-sm tracking-widest mb-4">Operational Focus</h4>
+                <h4 className="text-primary font-semibold uppercase text-sm tracking-widest mb-4">Technical Requirements</h4>
                 <ul className="space-y-3 text-neutral-light">
                   <li className="flex gap-3">
                     <span className="text-primary">✓</span>
@@ -93,7 +93,7 @@ export default function WhoWeSupportPage() {
               </div>
 
               <div>
-                <h4 className="text-primary font-semibold uppercase text-sm tracking-widest mb-4">Strategic Focus</h4>
+                <h4 className="text-primary font-semibold uppercase text-sm tracking-widest mb-4">Service Requirements</h4>
                 <ul className="space-y-3 text-neutral-light">
                   <li className="flex gap-3">
                     <span className="text-primary">✓</span>
@@ -105,7 +105,7 @@ export default function WhoWeSupportPage() {
                   </li>
                   <li className="flex gap-3">
                     <span className="text-primary">✓</span>
-                    <span>Seek a vendor of record, not a generic template or chatbot answer</span>
+                    <span>Need a supplier who can document equipment, configuration changes and technical recommendations</span>
                   </li>
                 </ul>
               </div>

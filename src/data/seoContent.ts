@@ -225,7 +225,7 @@ export const topicPages: ContentPage[] = [
     slug: 'dell-government-procurement',
     title: 'Dell Government Procurement Support',
     eyebrow: 'Government Procurement',
-    description: 'Dell hardware planning and procurement support for municipalities, public-sector vendors, and government-adjacent organizations.',
+    description: 'Dell hardware planning and procurement support for municipalities, public-sector vendors, and government agencies and contractors.',
     intro: 'Public-sector technology purchases need clean documentation, standardized hardware, and a support plan. CivicSpan helps coordinate the technical side of Dell procurement.',
     sections: [
       { heading: 'Procurement support', body: 'We help define hardware requirements, document configurations, coordinate setup needs, and prepare deployment checklists.', bullets: ['Laptop and workstation requirements', 'Standard configuration lists', 'Deployment planning', 'Asset documentation', 'User rollout support'] },
@@ -539,11 +539,11 @@ export const locationPages: ContentPage[] = [
     slug: 'it-consulting-richmond-va',
     title: 'ProjectWise Support & Engineering IT in Richmond, VA',
     eyebrow: 'Richmond VA',
-    description: 'Specialized ProjectWise administration, heavy-duty cybersecurity, and enterprise software modernization for Richmond transportation, engineering, and government-adjacent teams.',
-    intro: 'CivicSpan supports Richmond-area transportation, engineering, and government-adjacent organizations with ProjectWise operations, secure modernization, workflow cleanup, documentation, and practical technical consulting.',
+    description: 'Specialized ProjectWise administration, security configuration reviews, and engineering software upgrade planning for Richmond transportation, engineering, and government agencies and contractors.',
+    intro: 'CivicSpan supports Richmond-area transportation, engineering, and government agencies and contractors with ProjectWise operations, secure modernization, workflow cleanup, documentation, and practical technical consulting.',
     metadata: {
       title: 'ProjectWise Support & Engineering IT | Richmond, VA | CivicSpan IT Group',
-      description: 'CivicSpan IT Group delivers specialized ProjectWise administration, heavy-duty cybersecurity, and enterprise software modernization for Richmond transportation, engineering, and government-adjacent teams.',
+      description: 'CivicSpan IT Group delivers specialized ProjectWise administration, security configuration reviews, and engineering software upgrade planning for Richmond transportation, engineering, and government agencies and contractors.',
       keywords: [
         'ProjectWise support Richmond VA',
         'Richmond engineering IT operations',
@@ -628,7 +628,7 @@ export const locationPages: ContentPage[] = [
     intro: 'CivicSpan supports Northern Virginia organizations that need enterprise engineering IT operations, zero-trust CAD environments, ProjectWise administration, hybrid cloud modernization, and user-ready documentation.',
     metadata: {
       title: 'Enterprise Engineering IT & Network Defense | Northern Virginia | CivicSpan',
-      description: 'CivicSpan IT Group provides heavy-duty cybersecurity, ProjectWise database administration, and hybrid cloud migrations for federal, municipal, and infrastructure engineering teams in NoVA.',
+      description: 'CivicSpan IT Group provides security configuration reviews, ProjectWise database administration, and hybrid cloud migrations for federal, municipal, and infrastructure engineering teams in NoVA.',
       keywords: [
         'Northern Virginia engineering IT support',
         'ProjectWise administration NoVA',

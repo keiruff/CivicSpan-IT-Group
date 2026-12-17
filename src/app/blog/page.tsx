@@ -9,8 +9,8 @@ export default function BlogPage() {
   return (
     <ContentIndex
       eyebrow="Helpful Guides"
-      title="Problem-Led IT Guides"
-      description="Short, practical articles written around the questions people actually search when technology is interrupting work."
+      title="IT Troubleshooting & Planning Guides"
+      description="Practical articles for resolving IT problems, planning equipment purchases and preparing software upgrades."
       pages={blogPages}
       basePath="/blog"
     />

@@ -4,7 +4,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import type { Metadata } from 'next'
 
-export const metadata: Metadata = pageMetadata("Authorized Vendor Partnerships for Procurement | CivicSpan IT Group", "CivicSpan IT Group is an authorized partner across Dell, Epson, Cisco, Ergotron, and TD SYNNEX, giving engineering, government-adjacent, and small business clients procurement, deployment, and support under one accountable vendor of record.", "/partners")
+export const metadata: Metadata = pageMetadata("Authorized Vendor Partnerships for Procurement | CivicSpan IT Group", "CivicSpan IT Group is an authorized partner across Dell, Epson, Cisco, Ergotron, and TD SYNNEX, giving engineering firms, government contractors, agencies and businesses procurement, deployment, and support under one accountable vendor of record.", "/partners")
 
 type Partnership = {
   icon: string
@@ -26,7 +26,7 @@ const partnerships: Partnership[] = [
       className: 'w-40 sm:w-52',
     },
     title: 'Dell Technologies Partner',
-    body: 'Endpoint procurement, deployment, and lifecycle management for workstations, laptops, and infrastructure hardware, sized for engineering workflows and government-adjacent compliance requirements.',
+    body: 'Dell Precision workstations, Latitude laptops, OptiPlex desktops, docks, monitors, servers and warranty options. Configuration and deployment services can be quoted separately.',
   },
   {
     icon: '🖨️',
@@ -46,7 +46,7 @@ const partnerships: Partnership[] = [
       className: 'w-32 sm:w-40',
     },
     title: 'Cisco Partner',
-    body: 'Networking and infrastructure hardware to support secure, reliable connectivity, from office deployments to engineering environments with demanding uptime needs.',
+    body: 'Cisco switches, routers, wireless access points and network equipment. Request help matching specifications to the office or engineering environment.',
   },
   {
     icon: '🧍',
@@ -56,7 +56,7 @@ const partnerships: Partnership[] = [
   {
     icon: '📦',
     title: 'TD SYNNEX Authorized Reseller',
-    body: 'Broad-line distribution access across thousands of manufacturers, giving CivicSpan the reach to source and fulfill hardware needs beyond our core partner lines, without adding vendors to your accounts payable list.',
+    body: 'Access additional commercial hardware and software through TD SYNNEX distribution, subject to product availability and authorization for the specific line.',
   },
 ]
 
@@ -68,26 +68,26 @@ const reasons = [
   },
   {
     icon: '🏛️',
-    title: 'Built for eVA & SAM.gov Environments',
-    body: 'As a Virginia SWaM-certified, eVA Registered, and SAM.gov Registered vendor, CivicSpan fits directly into government and government-adjacent procurement processes.',
+    title: 'Public-Sector Purchasing',
+    body: 'Virginia SWaM certification and eVA and SAM.gov registrations support eligible purchasing and teaming opportunities. Confirm requirements with the contracting agency.',
   },
   {
     icon: '📋',
     title: 'Documentation Included',
-    body: 'Every hardware deployment comes with the same documentation standard CivicSpan applies across all engagements, asset records, configuration notes, and handoff-ready runbooks.',
+    body: 'Deployment proposals can include asset records, configuration notes and administrator guides, with the documentation scope confirmed in the quote.',
   },
   {
     icon: '🤝',
-    title: 'Right-Sized for Small Teams',
-    body: "No minimum order thresholds or enterprise-only account requirements, CivicSpan brings authorized procurement access to engineering firms, nonprofits, and small businesses that don't have in-house purchasing power.",
+    title: 'Equipment Quotes for Small Organizations',
+    body: "Engineering firms, nonprofits and small businesses can request quotes for individual devices or larger deployments. Order minimums, availability and lead times depend on the product and supplier.",
   },
 ]
 
 const procurementSteps = [
   { step: 'Assess', body: 'We understand your hardware needs, budget, and timeline.' },
   { step: 'Source', body: 'We quote through the right authorized channel, Dell, Epson, Cisco, or TD SYNNEX, for the best fit.' },
-  { step: 'Deploy', body: 'Hardware arrives configured, imaged, and ready for your environment.' },
-  { step: 'Document', body: 'You receive clear asset records and configuration documentation.' },
+  { step: 'Deploy', body: 'When deployment is included, we agree on imaging, configuration and delivery requirements before work begins.' },
+  { step: 'Document', body: 'Receive the asset and configuration records specified in your quote.' },
 ]
 
 const partnerServicePackages = [
@@ -141,7 +141,7 @@ export default function PartnersPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mb-16">
             <p className="text-neutral-light text-base sm:text-lg leading-relaxed">
-              CivicSpan is directly authorized across the manufacturers and distributors that infrastructure, engineering, and government-adjacent teams already depend on. That means procurement, deployment, and support don&apos;t get scattered across resellers, they stay with one accountable, SWaM-certified vendor who understands your environment.
+              Request equipment quotations across Dell, Cisco, Epson, Ergotron and TD SYNNEX channels. We coordinate specifications, warranty options, availability and delivery through one point of contact. Authorization and product availability are confirmed for each request.
             </p>
           </div>
 
@@ -226,7 +226,7 @@ export default function PartnersPage() {
 
           <div className="mb-20 rounded-3xl border border-green-500/15 bg-dark-secondary/60 p-8 sm:p-12">
             <p className="text-primary font-bold text-xs sm:text-sm tracking-wider uppercase mb-3">Why This Matters for Your Organization</p>
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-white mb-10">Procurement without reseller sprawl</h2>
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-white mb-10">Coordinate equipment purchases through one contact</h2>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {reasons.map((reason) => (
@@ -260,15 +260,15 @@ export default function PartnersPage() {
           </div>
 
           <div className="rounded-3xl border border-green-500/20 bg-gradient-to-r from-green-500/10 to-blue-500/10 p-8 sm:p-12 text-center">
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-white mb-4">Start a Procurement Conversation</h2>
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-white mb-4">Request a Hardware Quote</h2>
             <p className="text-neutral-light max-w-2xl mx-auto mb-8 leading-relaxed">
               Tell us what you need to source, deploy, or standardize, and CivicSpan will help route the procurement through the right authorized channel.
             </p>
             <Link
-              href="/contact"
+              href="/hardware-quote"
               className="inline-flex items-center justify-center px-8 py-3.5 bg-primary hover:bg-primary-dark text-dark rounded-lg font-bold transition-all duration-300 hover:-translate-y-0.5"
             >
-              Start a Procurement Conversation →
+              Request a Hardware Quote →
             </Link>
           </div>
         </div>

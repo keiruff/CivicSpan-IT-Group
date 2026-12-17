@@ -29,7 +29,7 @@ export default function Microsoft365MigrationPackage() {
     <>
       <Hero
         title="Microsoft 365 Migration Package"
-        description="Move your team to Microsoft 365 cleanly, securely, and with zero disruption to your daily operations."
+        description="Plan and migrate email, files and collaboration tools to Microsoft 365 with testing, documented settings and a scheduled cutover."
       />
 
       <main className="relative overflow-hidden py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
@@ -78,6 +78,7 @@ export default function Microsoft365MigrationPackage() {
                 *Final pricing depends on number of users, mailbox sizes, and source environment complexity.
               </p>
 
+              <p className="mb-4 text-xs leading-relaxed text-neutral-muted">Confirm quantities, included equipment and licensing, travel, and any scope exclusions in your written quote before work begins.</p>
               <div className="border-t border-white/5 pt-6 mb-6">
                 <h4 className="text-xs font-extrabold text-white uppercase tracking-wider mb-3">Perfect For:</h4>
                 <ul className="space-y-2 text-xs text-slate-300">

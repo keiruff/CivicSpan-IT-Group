@@ -3,7 +3,7 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 import Hero from '@/components/Hero'
 
-export const metadata: Metadata = pageMetadata("Infrastructure & Technology Operations | CivicSpan IT Group", "CivicSpan’s cornerstone philosophy page for operating, modernizing, securing, documenting, and supporting the technology that keeps organizations running.", "/infrastructure-technology-operations")
+export const metadata: Metadata = pageMetadata("Infrastructure & Technology Operations | CivicSpan IT Group", "Plan, procure, configure, secure, document, maintain and upgrade business technology with CivicSpan IT Group.", "/infrastructure-technology-operations")
 
 const lifecycleSteps = [
   { step: 'Plan', body: 'Assess the environment, identify risk, and create practical roadmaps.' },
@@ -45,13 +45,13 @@ export default function InfrastructureTechnologyOperationsPage() {
       <main className="max-w-7xl mx-auto px-6 py-20 space-y-20">
         <section className="rounded-[32px] border border-green-500/15 bg-dark-secondary/80 p-8 sm:p-12">
           <p className="text-primary uppercase tracking-[0.16em] text-xs sm:text-sm font-extrabold mb-5">
-            Cornerstone Positioning
+            Technology Planning & Support
           </p>
           <h2 className="text-3xl sm:text-5xl font-extrabold text-white leading-tight mb-6">
-            CivicSpan helps organizations operate and modernize the technology that keeps their business running.
+            Plan, deploy and maintain your technology.
           </h2>
           <p className="text-neutral-light text-sm sm:text-lg leading-relaxed max-w-3xl">
-            That means understanding the environment, solving immediate issues, documenting what matters, and improving the system over time. It is not a commodity help desk model. It is an operations partnership.
+            Start with the systems and devices your staff depend on. We identify configuration issues, review replacement needs, recommend improvements and document the agreed work.
           </p>
         </section>
 
@@ -61,10 +61,10 @@ export default function InfrastructureTechnologyOperationsPage() {
               What Operations Means
             </p>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-white mb-4">
-              The goal is operational resilience.
+              Reduce downtime and improve supportability.
             </h2>
             <p className="text-neutral-light text-sm sm:text-base leading-relaxed">
-              Reliable operations come from lifecycle planning, secure identities, clean documentation, modernization roadmaps, governed cloud tools, and infrastructure that users can trust every day.
+              Review account permissions, asset records, patch schedules, backup procedures and equipment replacement plans to identify gaps and prioritize improvements.
             </p>
           </div>
 
@@ -113,7 +113,7 @@ export default function InfrastructureTechnologyOperationsPage() {
                 AI starts with good infrastructure.
               </h2>
               <p className="text-neutral-light text-sm sm:text-base leading-relaxed">
-                CivicSpan does not position AI as a magic layer on top of messy systems. Organizations get more value from AI when the foundation is organized, secure, documented, and governable.
+                Before adopting AI tools that search company data, review permissions, sharing links, accounts, devices and data access procedures.
               </p>
             </div>
             <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -129,7 +129,7 @@ export default function InfrastructureTechnologyOperationsPage() {
 
         <section className="text-center rounded-[28px] border border-slate-400/15 bg-[radial-gradient(circle_at_50%_0%,rgba(34,197,94,0.15),transparent_40%),rgba(15,23,42,0.85)] p-10 sm:p-14 shadow-xl">
           <h2 className="text-3xl sm:text-4xl font-extrabold text-white leading-tight">
-            Move from support tickets to operational resilience.
+            Request an IT Assessment or Deployment Plan
           </h2>
           <p className="max-w-2xl mx-auto mt-4 text-slate-300 text-sm sm:text-base leading-relaxed">
             Start with the lifecycle stage that needs attention: planning, procurement, deployment, security, documentation, operations, modernization, or AI readiness.

@@ -29,7 +29,7 @@ export default function SmallBusinessStartupPackage() {
     <>
       <Hero
         title="Small Business Startup Package"
-        description="Everything your business needs to get up and running with secure, professional technology."
+        description="Configure a business laptop, Microsoft 365 email and file storage, security settings, and startup IT documentation."
       />
 
       <main className="relative overflow-hidden py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
@@ -79,6 +79,7 @@ export default function SmallBusinessStartupPackage() {
                 *Final pricing depends on hardware choices and specific Microsoft licensing requirements.
               </p>
 
+              <p className="mb-4 text-xs leading-relaxed text-neutral-muted">Confirm quantities, included equipment and licensing, travel, and any scope exclusions in your written quote before work begins.</p>
               <div className="border-t border-white/5 pt-6 mb-6">
                 <h4 className="text-xs font-extrabold text-white uppercase tracking-wider mb-3">Perfect For:</h4>
                 <ul className="space-y-2 text-xs text-slate-300">

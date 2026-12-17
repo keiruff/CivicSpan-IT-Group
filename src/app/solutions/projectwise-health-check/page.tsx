@@ -29,7 +29,7 @@ export default function ProjectWiseHealthCheckPackage() {
     <>
       <Hero
         title="ProjectWise Health Check"
-        description="Audit, clean up, and optimize your Bentley ProjectWise environment to eliminate delays and configuration errors."
+        description="Review ProjectWise client configuration, local cache, workspace paths and datasources to identify errors and recommend fixes."
       />
 
       <main className="relative overflow-hidden py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
@@ -78,6 +78,7 @@ export default function ProjectWiseHealthCheckPackage() {
                 *Final pricing depends on number of workstations and environment complexity.
               </p>
 
+              <p className="mb-4 text-xs leading-relaxed text-neutral-muted">Confirm quantities, included equipment and licensing, travel, and any scope exclusions in your written quote before work begins.</p>
               <div className="border-t border-white/5 pt-6 mb-6">
                 <h4 className="text-xs font-extrabold text-white uppercase tracking-wider mb-3">Perfect For:</h4>
                 <ul className="space-y-2 text-xs text-slate-300">

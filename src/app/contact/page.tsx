@@ -49,7 +49,7 @@ export default function ContactPage() {
     <>
       <Hero
         title="Get In Touch"
-        description="Let's discuss how we can help transform your IT infrastructure."
+        description="Request ProjectWise support, Microsoft 365 consulting, hardware deployment, a technology project proposal or government subcontracting information."
       />
 
       <section className="pt-20 sm:pt-32 pb-8">
@@ -66,7 +66,7 @@ export default function ContactPage() {
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 lg:gap-8">
             <article className="bg-dark-secondary/60 border border-green-500/15 rounded-xl p-7 text-center">
               <span className="block font-extrabold text-primary text-3xl mb-3">01</span>
-              <h3 className="text-white font-bold text-lg mb-2">Discuss Your Needs</h3>
+              <h3 className="text-white font-bold text-lg mb-2">Describe Your Project</h3>
               <p className="text-neutral-muted text-sm leading-relaxed">
                 Send a message or request a call to talk through your systems, challenges, and goals.
               </p>
@@ -177,7 +177,7 @@ export default function ContactPage() {
               <div>
                 <h3 className="text-2xl font-bold text-white mb-4">Contact Information</h3>
                 <p className="text-neutral-light mb-6">
-                  Have questions? We&apos;d love to hear from you. Send us a message and we&apos;ll respond as soon as possible.
+                  Include the systems involved, your requirements, desired timeline and any relevant procurement details. We will review your inquiry and follow up.
                 </p>
               </div>
 

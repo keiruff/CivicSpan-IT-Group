@@ -19,12 +19,12 @@ const lifecycleSteps = [
 const outcomeCards = [
   {
     title: 'Modern Workplace Deployment',
-    body: 'Microsoft 365, endpoint deployment, identity, security baselines, and user-ready documentation.',
+    body: 'Configure Microsoft 365, SharePoint, Teams, OneDrive, user accounts, MFA and Windows devices.',
     href: '/services#managed-infrastructure-services',
   },
   {
-    title: 'Engineering Technology Operations',
-    body: 'Specialized support for production engineering workflows.',
+    title: 'Engineering Technology Support',
+    body: 'Troubleshoot ProjectWise access, managed workspaces, cache problems, missing references and Bentley software configuration.',
     bullets: ['Bentley ProjectWise Datasource & User Permission Configuration', 'Managed ProjectWise Workspace Automation & Bentley Support', 'CADD Workstation Optimization & OpenRoads Designer Support', 'GIS Data Integration & Infrastructure Document Structuring'],
     href: '/topics/projectwise',
   },
@@ -34,19 +34,19 @@ const outcomeCards = [
     href: '/services#infrastructure-technology-operations',
   },
   {
-    title: 'Knowledge Management',
+    title: 'IT Documentation & Training',
     body: 'SOPs, runbooks, onboarding guides, knowledge bases, CMDB planning, and recovery documentation.',
     href: '/services#training',
   },
   {
     title: 'Managed Infrastructure',
-    body: 'Monitoring, lifecycle management, patch planning, documentation, and long-term operational support.',
+    body: 'Ongoing device maintenance, Microsoft 365 administration, patch planning and asset records.',
     href: '/services#managed-infrastructure-services',
   },
   {
-    title: 'Technology Lifecycle Management',
-    body: 'Plan, procure, deploy, secure, document, operate, modernize, and repeat with fewer surprises.',
-    href: '/pillars/technology-lifecycle-management',
+    title: 'Hardware Procurement',
+    body: 'Source engineering workstations, laptops, network equipment, printers and ergonomic accessories with itemized quotes.',
+    href: '/hardware-quote',
   },
 ]
 
@@ -75,33 +75,33 @@ export default function HomePage() {
         <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(ellipse_80%_50%_at_50%_-10%,rgba(34,197,94,0.12),transparent)]" />
         <div className="max-w-4xl mx-auto flex flex-col items-center relative z-10">
           <p className="text-primary font-bold text-xs sm:text-sm tracking-wider uppercase mb-4 animate-fade-in">
-            Infrastructure &amp; Technology Operations
+            Virginia SWaM-Certified Technology Partner
           </p>
 
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white mb-6 leading-tight max-w-5xl tracking-tight drop-shadow-[0_4px_18px_rgba(0,0,0,0.45)]">
-            Smart IT Operations &amp; Specialized Infrastructure Tech
+            Specialized IT for the Organizations Building America&apos;s Infrastructure
           </h1>
 
           <p className="text-base sm:text-lg md:text-xl text-neutral-light max-w-3xl leading-relaxed mb-8 drop-shadow-[0_2px_10px_rgba(0,0,0,0.35)]">
-            CivicSpan is a Virginia SWaM-certified IT partner for engineering firms, prime contractors, and public-sector teams. We administer Bentley ProjectWise, modernize IT systems, and offer editable IT SOP bundles for instant download.
+            CivicSpan supports engineering firms, government contractors, and public agencies with Bentley ProjectWise administration, Microsoft 365, cloud infrastructure, engineering workstation deployment, and multi-vendor hardware procurement.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <Link
-              href="/hardware-quote"
+              href="/services"
               className="px-8 py-3.5 bg-primary hover:bg-primary-dark text-dark font-bold rounded-lg transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-green-500/25 w-full sm:w-auto text-center"
             >
-              Request a Business Hardware Quote
+              Explore IT Services
             </Link>
             <Link
-              href="https://shop.civicspanitgroup.com/collections/digital-it-templates"
+              href="/hardware-quote"
               className="px-8 py-3.5 bg-transparent border-2 border-primary hover:bg-primary/10 text-primary rounded-lg font-bold transition-all duration-300 hover:-translate-y-0.5 w-full sm:w-auto text-center"
             >
-              Browse IT SOP Templates
+              Request a Procurement Quote
             </Link>
           </div>
           <Link href="/capabilities" className="mt-6 text-sm font-semibold text-primary hover:underline">
-            View Capabilities &amp; Teaming Information
+            View Government Contracting &amp; Teaming Capabilities
           </Link>
         </div>
       </section>
@@ -109,7 +109,7 @@ export default function HomePage() {
       {/* Trust Bar */}
       <section className="border-y border-white/5 bg-dark/30 py-8 px-4">
         <p className="text-neutral-light max-w-4xl mx-auto text-sm sm:text-base font-medium text-center mb-6">
-          CivicSpan helps organizations operate and modernize the technology that keeps their business running.
+          Founded by a transportation technology specialist, CivicSpan understands the systems behind engineering project delivery.
         </p>
         <p className="text-neutral-muted text-xs sm:text-sm text-center mb-6">
           Headquartered in Fredericksburg, Virginia, serving clients across the Mid-Atlantic region.
@@ -140,15 +140,16 @@ export default function HomePage() {
             Multi-Vendor Procurement, One Point of Contact
           </h2>
           <p className="text-neutral-light text-sm sm:text-base leading-relaxed mb-6">
-            CivicSpan is an authorized partner across the vendors engineering and government-adjacent teams already rely on, Dell, Epson, Cisco, and TD SYNNEX, so procurement, deployment, and support stay under one accountable vendor of record instead of scattered across resellers.
+            Send us a bill of materials or equipment requirements. We coordinate available products, configurations, warranties, lead times, and itemized quotes through Dell, Cisco, Epson, Ergotron, and TD SYNNEX channels. Authorization and availability are confirmed for each opportunity.
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-8">
             {[
-              { icon: '🖥️', title: 'Dell Technologies Partner', body: 'Endpoint procurement & deployment' },
-              { icon: '🖨️', title: 'Epson Authorized Partner', body: 'Print, scan & imaging hardware', logo: '/epson-logo.svg' },
-              { icon: '🌐', title: 'Cisco Partner', body: 'Networking & infrastructure hardware', logo: '/cisco-partner-logo.svg' },
-              { icon: '📦', title: 'TD SYNNEX Authorized Reseller', body: 'Broad-line distribution access' },
+              { icon: '🖥️', title: 'Dell Technologies Partner', body: 'Business laptops, workstations, docks, monitors and servers' },
+              { icon: '🖨️', title: 'Epson Authorized Partner', body: 'Business printers, scanners and large-format imaging', logo: '/epson-logo.svg' },
+              { icon: '🌐', title: 'Cisco Partner', body: 'Switches, routers and wireless networking equipment', logo: '/cisco-partner-logo.svg' },
+              { icon: '🧍', title: 'Ergotron Partner', body: 'Monitor arms, mobile carts and ergonomic workspace equipment' },
+              { icon: '📦', title: 'TD SYNNEX Authorized Reseller', body: 'Additional commercial hardware and software sourcing' },
             ].map((item) => (
               <div key={item.title} className="flex items-start gap-4">
                 {item.logo ? (
@@ -178,22 +179,29 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Stats Row */}
-      <section className="py-14 px-6 max-w-5xl mx-auto">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-          {[
-            { value: '8', label: 'Lifecycle Stages' },
-            { value: '6', label: 'Operations Pillars' },
-            { value: 'Mid-Atlantic', label: 'Regional Coverage' },
-            { value: '3', label: 'Core Engagement Models' },
-          ].map((stat) => (
-            <div
-              key={stat.label}
-              className="rounded-2xl border border-green-500/15 bg-dark-secondary/60 py-8 px-4 hover:border-primary/40 transition-colors duration-300"
-            >
-              <p className="text-3xl sm:text-4xl font-extrabold text-primary mb-1">{stat.value}</p>
-              <p className="text-xs sm:text-sm text-neutral-muted font-medium">{stat.label}</p>
-            </div>
+      {/* Outcomes */}
+      <section id="outcomes" className="py-20 px-6 max-w-7xl mx-auto border-t border-white/5">
+        <div className="text-center mb-12">
+          <p className="text-primary font-bold text-xs sm:text-sm tracking-wider uppercase mb-2">Business Outcomes</p>
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-white">IT Services for Engineering and Business Teams</h2>
+          <p className="text-neutral-muted text-sm sm:text-base max-w-3xl mx-auto leading-relaxed mt-4">
+            Choose support for a specific application, a deployment project, or ongoing maintenance. Each engagement is scoped to the systems, users and deliverables involved.
+          </p>
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {outcomeCards.map((card) => (
+            <Link key={card.title} href={card.href} className="group">
+              <article className="h-full rounded-2xl border border-green-500/15 bg-dark-secondary/80 p-8 hover:border-primary hover:-translate-y-1 transition-all duration-300">
+                <h3 className="text-2xl font-extrabold text-white mb-3 group-hover:text-primary transition-colors">{card.title}</h3>
+                <p className="text-neutral-muted text-sm leading-6">{card.body}</p>
+                {'bullets' in card && card.bullets && (
+                  <ul className="mt-4 space-y-2 list-disc pl-5 text-neutral-light text-sm leading-6">
+                    {card.bullets.map((task) => <li key={task}>{task}</li>)}
+                  </ul>
+                )}
+                <span className="text-primary font-bold text-sm mt-5 inline-block">View service →</span>
+              </article>
+            </Link>
           ))}
         </div>
       </section>
@@ -201,10 +209,10 @@ export default function HomePage() {
       {/* CivicSpan Technology Lifecycle */}
       <section id="technology-lifecycle" className="py-20 px-6 max-w-7xl mx-auto">
         <div className="text-center mb-12">
-          <p className="text-primary font-bold text-xs sm:text-sm tracking-wider uppercase mb-2">Signature Framework</p>
+          <p className="text-primary font-bold text-xs sm:text-sm tracking-wider uppercase mb-2">How We Work</p>
           <h2 className="text-3xl sm:text-5xl font-extrabold text-white mb-4">The CivicSpan Technology Lifecycle</h2>
           <p className="text-neutral-muted text-sm sm:text-base max-w-3xl mx-auto leading-relaxed">
-            We focus on understanding the environment, solving immediate issues, documenting what matters, and improving the system over time.
+            From reviewing your current systems to equipment purchasing, deployment, security, maintenance and replacement, we document decisions so your team can manage the technology after the engagement.
           </p>
         </div>
 
@@ -223,45 +231,6 @@ export default function HomePage() {
           ))}
         </div>
 
-        <div className="mt-10 rounded-2xl border border-green-500/20 bg-dark-secondary/70 overflow-hidden">
-          <div className="grid grid-cols-1 md:grid-cols-[0.7fr_1.3fr] border-b border-white/8 text-left">
-            <div className="px-6 py-4 text-primary font-bold uppercase tracking-wider text-xs">Lifecycle</div>
-            <div className="px-6 py-4 text-primary font-bold uppercase tracking-wider text-xs border-t md:border-t-0 md:border-l border-white/8">CivicSpan Service</div>
-          </div>
-          {lifecycleSteps.map((item) => (
-            <Link key={item.step} href={item.href} className="grid grid-cols-1 md:grid-cols-[0.7fr_1.3fr] border-b border-white/5 last:border-b-0 hover:bg-white/[0.03] transition-colors">
-              <div className="px-6 py-4 text-white font-semibold">{item.step}</div>
-              <div className="px-6 py-4 text-neutral-light md:border-l border-white/8">{item.service}</div>
-            </Link>
-          ))}
-        </div>
-      </section>
-
-      {/* Outcomes */}
-      <section id="outcomes" className="py-20 px-6 max-w-7xl mx-auto border-t border-white/5">
-        <div className="text-center mb-12">
-          <p className="text-primary font-bold text-xs sm:text-sm tracking-wider uppercase mb-2">Business Outcomes</p>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white">People buy outcomes, not generic IT support.</h2>
-          <p className="text-neutral-muted text-sm sm:text-base max-w-3xl mx-auto leading-relaxed mt-4">
-            CivicSpan organizes services around operational resilience: reliable workplaces, managed infrastructure, documented knowledge, and technology that improves over time.
-          </p>
-        </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {outcomeCards.map((card) => (
-            <Link key={card.title} href={card.href} className="group">
-              <article className="h-full rounded-2xl border border-green-500/15 bg-dark-secondary/80 p-8 hover:border-primary hover:-translate-y-1 transition-all duration-300">
-                <h3 className="text-2xl font-extrabold text-white mb-3 group-hover:text-primary transition-colors">{card.title}</h3>
-                <p className="text-neutral-muted text-sm leading-6">{card.body}</p>
-                {'bullets' in card && card.bullets && (
-                  <ul className="mt-4 space-y-2 list-disc pl-5 text-neutral-light text-sm leading-6">
-                    {card.bullets.map((task) => <li key={task}>{task}</li>)}
-                  </ul>
-                )}
-                <span className="text-primary font-bold text-sm mt-5 inline-block">Explore outcome →</span>
-              </article>
-            </Link>
-          ))}
-        </div>
       </section>
 
       {/* SEO Topic Clusters */}
@@ -275,17 +244,17 @@ export default function HomePage() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
           {[
-            { title: 'Expertise Pillars', body: 'Hubs for Infrastructure Modernization, Microsoft 365, Engineering Technology, Cloud Operations, IT Documentation, and Technology Lifecycle Management.', href: '/pillars' },
-            { title: 'Product Shop', body: 'Downloads and merchandise only. Consulting, support, and hardware deployment stay in Services.', href: '/products' },
-            { title: 'Microsoft, Dell & ProjectWise Topics', body: 'Deep pages for high-intent Microsoft 365, SharePoint, Intune, Dell, and ProjectWise searches.', href: '/topics' },
-            { title: 'Location-Based IT Support', body: 'Useful regional pages for Fredericksburg, Richmond, Northern Virginia, Maryland, Pennsylvania, and ProjectWise support.', href: '/locations' },
-            { title: 'Problem-Led IT Guides', body: 'Guides for email access issues, slow ProjectWise, laptop deployments, Microsoft 365 security, and Windows 11 upgrades.', href: '/blog' },
+            { title: 'Areas of Expertise', body: 'Guides to Microsoft 365, engineering software, cloud infrastructure, IT documentation and technology planning.', href: '/pillars' },
+            { title: 'IT Templates & Shop', body: 'Explore editable IT SOP templates and workplace products.', href: '/products' },
+            { title: 'Microsoft, Dell & ProjectWise Topics', body: 'Troubleshooting and purchasing guides for Microsoft 365, SharePoint, Intune, Dell and ProjectWise.', href: '/topics' },
+            { title: 'Location-Based IT Support', body: 'Support options for Fredericksburg, Richmond, Northern Virginia, Maryland, Pennsylvania, and ProjectWise support.', href: '/locations' },
+            { title: 'Troubleshooting Guides', body: 'Guides for email access issues, slow ProjectWise, laptop deployments, Microsoft 365 security, and Windows 11 upgrades.', href: '/blog' },
           ].map((item) => (
             <Link key={item.href} href={item.href} className="group">
               <article className="h-full rounded-2xl border border-green-500/15 bg-dark-secondary/80 p-8 hover:border-primary hover:-translate-y-1 transition-all duration-300">
                 <h3 className="text-2xl font-extrabold text-white mb-3 group-hover:text-primary transition-colors">{item.title}</h3>
                 <p className="text-neutral-muted text-sm leading-6">{item.body}</p>
-                <span className="text-primary font-bold text-sm mt-5 inline-block">Explore pages →</span>
+                <span className="text-primary font-bold text-sm mt-5 inline-block">View resources →</span>
               </article>
             </Link>
           ))}
@@ -298,9 +267,9 @@ export default function HomePage() {
           <div className="grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-10 items-start">
             <div>
               <p className="text-primary font-bold text-xs sm:text-sm tracking-wider uppercase mb-3">AI Readiness</p>
-              <h2 className="text-3xl sm:text-4xl font-extrabold text-white mb-4">AI starts with good infrastructure.</h2>
+              <h2 className="text-3xl sm:text-4xl font-extrabold text-white mb-4">Prepare Microsoft 365 for AI Adoption</h2>
               <p className="text-neutral-light text-sm sm:text-base leading-relaxed mb-6">
-                Organizations get the most from AI when Microsoft 365 is organized, identities and permissions are secure, documentation is clean, infrastructure is reliable, and data is managed well. CivicSpan helps build that foundation before teams invest in AI.
+                Before enabling AI tools that can search company files, review who can access sensitive information. CivicSpan helps identify overly broad permissions, outdated accounts, unmanaged devices and missing documentation.
               </p>
               <Link href="/services#ai-readiness-foundations" className="inline-flex items-center gap-1.5 text-primary font-bold text-sm hover:underline">
                 Explore AI readiness foundations <span>&rarr;</span>
@@ -308,12 +277,12 @@ export default function HomePage() {
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {[
-                'Organized Microsoft 365 environments',
-                'Secure identities and permissions',
-                'Clean documentation and runbooks',
-                'Reliable infrastructure and endpoints',
-                'Well-managed data and knowledge',
-                'Governance that reduces operational risk',
+                'Microsoft 365 configuration review',
+                'Account and permissions review',
+                'Administrator procedures and recovery guides',
+                'Device and infrastructure readiness',
+                'SharePoint and Teams sharing review',
+                'Prioritized configuration recommendations',
               ].map((item) => (
                 <div key={item} className="rounded-xl border border-green-500/15 bg-dark-secondary/80 p-4 text-neutral-light text-sm flex items-start gap-3">
                   <span className="text-primary font-bold">✓</span>
@@ -323,46 +292,14 @@ export default function HomePage() {
             </div>
           </div>
           <div className="mt-10 pt-10 border-t border-green-500/20">
-            <h3 className="text-2xl sm:text-3xl font-extrabold text-white mb-4">Partner-Led Identity Governance Focus</h3>
-            <p className="text-neutral-light leading-relaxed mb-6">Enterprise AI deployment demands rigid data boundaries. CivicSpan bridges the gap between massive cloud licensing volume and exact, boots-on-the-ground endpoint security. We prepare your tenant environment so that advanced automated systems can be deployed without introducing operational or data exposure risks.</p>
+            <h3 className="text-2xl sm:text-3xl font-extrabold text-white mb-4">Microsoft 365 Security &amp; Access Review</h3>
+            <p className="text-neutral-light leading-relaxed mb-6">A review can identify where staff, guests or automated tools have access beyond their roles. We document findings and recommend corrective actions; implementation depends on licensing, permissions and the agreed scope.</p>
             <ul className="grid grid-cols-1 md:grid-cols-2 gap-5">
-              <li className="rounded-xl border border-green-500/15 bg-dark-secondary/80 p-5"><h4 className="text-primary font-bold mb-3">Microsoft Entra ID &amp; Lifecycle Governance</h4><p className="text-neutral-light text-sm leading-relaxed">Rigid management of user lifecycles, administrative roles, and external identities. We clean up over-privileged accounts and stale access permissions to guarantee a verified baseline before AI indexing begins.</p></li>
-              <li className="rounded-xl border border-green-500/15 bg-dark-secondary/80 p-5"><h4 className="text-primary font-bold mb-3">Advanced Tenant &amp; Workspace Auditing</h4><p className="text-neutral-light text-sm leading-relaxed">Deep-dive sweeps of Microsoft 365 environments, SharePoint structures, and data repositories. We map, restructure, and restrict access paths so corporate data remains segmented tightly by department and security tier.</p></li>
-              <li className="rounded-xl border border-green-500/15 bg-dark-secondary/80 p-5"><h4 className="text-primary font-bold mb-3">Multi-Factor Authentication (MFA) &amp; Conditional Access Reset</h4><p className="text-neutral-light text-sm leading-relaxed">Hardening authentication frameworks by eliminating legacy protocols, untangling complex tenant authentication paths, and establishing strict location-based conditional access baselines.</p></li>
-              <li className="rounded-xl border border-green-500/15 bg-dark-secondary/80 p-5"><h4 className="text-primary font-bold mb-3">Zero-Trust Account Management for Alliances</h4><p className="text-neutral-light text-sm leading-relaxed">Frictionless identity provisioning for joint-venture engineering teams, contractors, and public sector stakeholders needing secure, time-bound access to shared project resources.</p></li>
+              <li className="rounded-xl border border-green-500/15 bg-dark-secondary/80 p-5"><h4 className="text-primary font-bold mb-3">Microsoft Entra ID &amp; Account Management</h4><p className="text-neutral-light text-sm leading-relaxed">Review administrative roles, inactive accounts and guest access. Document recommended changes before introducing AI tools.</p></li>
+              <li className="rounded-xl border border-green-500/15 bg-dark-secondary/80 p-5"><h4 className="text-primary font-bold mb-3">SharePoint &amp; Teams Permissions Review</h4><p className="text-neutral-light text-sm leading-relaxed">Review site ownership, sharing links and group permissions to identify sensitive content with excessive access.</p></li>
+              <li className="rounded-xl border border-green-500/15 bg-dark-secondary/80 p-5"><h4 className="text-primary font-bold mb-3">Multi-Factor Authentication (MFA) &amp; Conditional Access</h4><p className="text-neutral-light text-sm leading-relaxed">Review authentication methods and Conditional Access policies, identify gaps, and plan changes with testing and rollback considerations.</p></li>
+              <li className="rounded-xl border border-green-500/15 bg-dark-secondary/80 p-5"><h4 className="text-primary font-bold mb-3">Contractor &amp; Guest Access</h4><p className="text-neutral-light text-sm leading-relaxed">Plan role-based, time-limited access for contractors and joint-venture project teams, with documented onboarding and access removal procedures.</p></li>
             </ul>
-          </div>
-        </div>
-      </section>
-
-      {/* How We Work Process Flow */}
-      <section className="py-20 px-6 bg-gradient-to-b from-transparent to-dark/50">
-        <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-16">
-            <p className="text-primary font-bold text-xs sm:text-sm tracking-wider uppercase mb-2">
-              How We Work
-            </p>
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-white mb-4">
-              A clear, repeatable approach to technology operations.
-            </h2>
-            <p className="text-neutral-light text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
-              We focus on understanding the environment, solving immediate issues, documenting what matters, and improving the system over time.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
-            {[
-              { num: '01', title: 'Assess', body: 'Understand your systems, workflows, users, and where friction is slowing things down.' },
-              { num: '02', title: 'Support', body: 'Stabilize the technical issues affecting day-to-day work and operational continuity.' },
-              { num: '03', title: 'Document', body: 'Create clear records, instructions, and handoffs so knowledge stays with the organization.' },
-              { num: '04', title: 'Improve', body: 'Refine workflows, reduce repeat issues, and make support easier to manage over time.' },
-            ].map((step) => (
-              <article key={step.num} className="bg-dark-secondary/60 border border-green-500/15 rounded-xl p-8 text-center hover:border-primary/50 hover:shadow-lg hover:shadow-green-500/10 hover:-translate-y-1.5 transition-all duration-300">
-                <span className="block font-extrabold text-primary text-3xl sm:text-4xl mb-4">{step.num}</span>
-                <h3 className="text-white font-bold text-lg mb-2">{step.title}</h3>
-                <p className="text-neutral-muted text-sm sm:text-base leading-relaxed">{step.body}</p>
-              </article>
-            ))}
           </div>
         </div>
       </section>
@@ -377,20 +314,20 @@ export default function HomePage() {
                 Why CivicSpan
               </p>
               <h2 className="text-3xl sm:text-4xl font-extrabold text-white mb-4 leading-tight">
-                An operations partner, not a commodity help desk.
+                Transportation Technology Experience. Practical IT Support.
               </h2>
               <p className="text-neutral-light text-sm sm:text-base leading-relaxed">
-                CivicSpan is built for organizations that need operational continuity, lifecycle management, governance, documentation, modernization, and accountable technology support.
+                Founded by Keisha Ruffner, CivicSpan draws on her professional experience supporting public-sector transportation and engineering technology, including ProjectWise, application support and technical documentation.
               </p>
             </div>
 
             {/* Right column, differentiators */}
             <div className="p-10 sm:p-14 space-y-6">
               {[
-                { icon: '⚡', title: 'Fast, Direct Communication', body: 'No ticket maze. You reach a real person who understands your environment.' },
-                { icon: '🏛️', title: 'Government & Engineering Aware', body: 'We bridge the gap between enterprise cloud infrastructure and specialized civil engineering workflows. We ensure your data permission tiers, software workspaces, and public sector compliance metrics align perfectly.' },
-                { icon: '📋', title: 'Documentation Included', body: 'Every engagement produces clear records your team actually keeps and uses.' },
-                { icon: '🛡️', title: 'A Vendor of Record, Not a Chatbot', body: 'SWaM-certified, accountable support that can work inside the systems AI can only describe.' },
+                { icon: '⚡', title: 'Fast, Direct Communication', body: 'Discuss your technical issue, equipment requirements or project scope directly with CivicSpan.' },
+                { icon: '🏛️', title: 'Engineering & Public-Sector Experience', body: 'Experience with Bentley workflows, project file access, workstation standards and public-sector technology requirements informs our recommendations.' },
+                { icon: '📋', title: 'Documentation Included', body: 'Agree on the documents needed for your engagement, such as configuration notes, findings reports, asset records or administrator guides.' },
+                { icon: '🛡️', title: 'SWaM-Certified Procurement Partner', body: 'Request multi-vendor quotations or discuss eligible subcontracting opportunities with a Virginia-certified woman-owned small business.' },
               ].map((item) => (
                 <div key={item.title} className="flex items-start gap-4">
                   <span className="text-2xl flex-shrink-0">{item.icon}</span>
@@ -400,6 +337,7 @@ export default function HomePage() {
                   </div>
                 </div>
               ))}
+              <div className="mt-6 flex flex-wrap gap-4"><Link href="/why-civicspan" className="text-primary text-sm font-bold hover:underline">About CivicSpan</Link><Link href="/tools-and-utilities" className="text-primary text-sm font-bold hover:underline">View our software tools</Link></div>
             </div>
           </div>
         </div>
@@ -412,7 +350,7 @@ export default function HomePage() {
           Who We Support
         </h2>
         <p className="text-neutral-muted text-sm sm:text-base max-w-3xl mx-auto leading-relaxed mb-12">
-          CivicSpan leads with engineering environments where access, permissions, procurement requirements, and accountability matter, then supports the surrounding digital operations.
+          We support engineering and public-sector project teams as well as small organizations needing Microsoft 365, hardware and IT administration.
         </p>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-12 text-left">
@@ -425,8 +363,8 @@ export default function HomePage() {
             },
             {
               icon: '🏛️',
-              title: 'Government-Adjacent Teams',
-              body: 'Contractors and vendors operating in eVA, SAM.gov, and government procurement environments.',
+              title: 'Government Agencies & Contractors',
+              body: 'Prime contractors, state and local agencies, and vendors needing equipment quotes, engineering IT or subcontracted technical services.',
               href: '/who-we-support',
             },
             {
@@ -459,7 +397,7 @@ export default function HomePage() {
           href="/who-we-support"
           className="inline-block px-8 py-3 bg-transparent border-2 border-primary hover:bg-primary/10 text-primary rounded-lg font-bold transition-all duration-300 hover:-translate-y-0.5"
         >
-          View Audience Details
+          See Who We Support
         </Link>
       </section>
 
@@ -469,25 +407,25 @@ export default function HomePage() {
           <div className="max-w-2xl">
             <p className="text-primary font-bold text-xs tracking-wider uppercase mb-2">Early Career</p>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-white mb-3">Spring 2027 Technology Internship Program</h2>
-            <p className="text-neutral-light text-sm sm:text-base leading-relaxed">CivicSpan is building its Spring 2027 internship cohort for students interested in technology, cloud, cybersecurity, software, analytics, business operations, and government technology.</p>
+            <p className="text-neutral-light text-sm sm:text-base leading-relaxed">Students develop and test diagnostic utilities, cloud security configurations, documentation and business analysis projects in a supervised educational sandbox. Explore cohort details, academic credit and employer partnership opportunities.</p>
           </div>
-          <Link href="/internships" className="inline-flex shrink-0 items-center justify-center px-6 py-3 bg-primary hover:bg-primary-dark text-dark font-bold rounded-lg transition-all duration-300 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-dark">Explore Internships <span aria-hidden="true" className="ml-1">→</span></Link>
+          <Link href="/internships" className="inline-flex shrink-0 items-center justify-center px-6 py-3 bg-primary hover:bg-primary-dark text-dark font-bold rounded-lg transition-all duration-300 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-dark">Explore Internships &amp; Partnerships <span aria-hidden="true" className="ml-1">→</span></Link>
         </div>
       </section>
 
       {/* CTA Section */}
       <section className="py-20 px-6 text-center border-t border-white/5 bg-gradient-to-t from-dark/60 to-transparent">
         <h2 className="text-3xl sm:text-4xl font-extrabold text-white mb-4">
-          Ready to improve the technology your organization runs on?
+          Have an IT Project, ProjectWise Issue or Equipment Request?
         </h2>
         <p className="text-neutral-light text-sm sm:text-base leading-relaxed mb-8 max-w-xl mx-auto">
-          Start with the environment, the operational risk, or the modernization goal. CivicSpan will help map the path forward.
+          Tell us which systems you use, the issue or project requirements, and your timeline. We will review your needs and discuss the appropriate service or quote.
         </p>
         <Link
           href="/contact"
           className="inline-block px-8 py-4 bg-primary hover:bg-primary-dark text-dark font-bold rounded-lg transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-green-500/25"
         >
-          Discuss Your Needs
+          Request IT Consulting
         </Link>
       </section>
     </>

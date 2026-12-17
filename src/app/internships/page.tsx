@@ -2,50 +2,21 @@ import { pageMetadata } from '@/lib/seo'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 
-export const metadata: Metadata = pageMetadata("Remote Computer Science Internship | CivicSpan IT Group", "Bellevue College Spring 2027: build and test a PowerShell diagnostic tool remotely. Unpaid, 12 hours per week for academic credit. Apply by March 1.", "/internships")
+export const metadata: Metadata = pageMetadata("Technology Internships & Workforce Partnerships | CivicSpan IT Group", "Remote academic-credit technology internships: PowerShell software testing, engineering IT, cloud security and business analysis. Spring 2027 cohort and Bellevue College computer science placement.", "/internships")
 
-const supportAreas = [
-  'Information Technology',
-  'Cloud Computing',
-  'Cybersecurity',
-  'Software & Web Development',
-  'Business Analysis',
-  'Data & Reporting',
-  'Technical Documentation',
-  'Workflow & Process Improvement',
-  'Government Technology',
-  'IT Support & Operations',
-  'Marketing & Business Operations',
-  'Research & Emerging Technology',
+const tracks = [
+  { title: 'IT, Cloud & Software Development', body: 'Develop PowerShell diagnostics, test simulated engineering workspaces, review sample cloud security configurations and produce technical guides.' },
+  { title: 'Technology Business Analysis & Operations', body: 'Map a simulated IT process, write requirements and acceptance criteria, analyze test findings, and prepare recommendations and reports.' },
+  { title: 'Marketing & Communications', body: 'Practice audience research, technical communication and accessible educational materials using approved sample scenarios and mentor feedback.' },
 ]
 
 const expectations = [
-  'Real-world project assignments',
-  'Defined objectives and deliverables',
-  'Direct feedback and mentorship',
-  'Professional documentation and project experience',
-  'Exposure to technology operations and government contracting',
-  'Opportunities to produce portfolio-ready work',
-  'Independent work with structured guidance',
-  'Remote collaboration where appropriate',
-]
-
-const candidateQualities = [
-  'Current college or university students',
-  'Technology, cybersecurity, computer science, information systems, analytics, business, marketing, or related fields',
-  'Strong written and verbal communication',
-  'Ability to manage assignments and meet deadlines',
-  'Professionalism and reliability',
-  'Willingness to research and solve unfamiliar problems',
-  'Ability to work independently and ask questions when needed',
-  'Relevant coursework, projects, certifications, employment, volunteer work, or personal projects may all demonstrate potential',
-]
-
-const selectionSteps = [
-  ['Apply', 'Follow the application instructions for your specific posting. Bellevue CS applicants apply by email.'],
-  ['Review', 'Applications are reviewed for relevant skills, projects, communication, initiative, learning potential, and alignment with available assignments.'],
-  ['Interview', 'Selected applicants may be invited to a brief interview to discuss interests, experience, availability, and potential project areas.'],
-  ['Onboarding', 'Selected interns receive program expectations, project information, communication procedures, and onboarding materials before beginning work.'],
+  'Weekly group meetings and individual check-ins every other week',
+  'Learning objectives, defined milestones and documented feedback',
+  'GitHub collaboration, version control and review of technical work',
+  'Supervised educational sandbox with fabricated data; no production access',
+  'Weekly hour and progress tracking for academic coordination',
+  'Final demonstration, reflection and evaluation',
 ]
 
 function CheckList({ items }: { items: string[] }) {
@@ -66,10 +37,80 @@ export default function InternshipsPage() {
 
   return (
     <>
+      <section className="relative overflow-hidden px-6 py-20 sm:py-28 text-center">
+        <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(ellipse_70%_45%_at_50%_0%,rgba(34,197,94,0.16),transparent)]" />
+        <div className="relative z-10 mx-auto max-w-5xl">
+          <p className="mb-4 text-xs font-bold uppercase tracking-widest text-primary">CivicSpan Technology Workforce Development</p>
+          <h1 className="text-4xl font-extrabold leading-tight text-white sm:text-5xl md:text-6xl">Building the Next Generation of Infrastructure Technology Professionals</h1>
+          <p className="mx-auto mt-6 max-w-3xl text-base leading-8 text-neutral-light sm:text-lg">Students learn how technology supports engineering, transportation and public infrastructure by developing software utilities, testing configurations, documenting technical processes and presenting their findings in a supervised remote sandbox.</p>
+          <div className="mt-8 flex flex-wrap justify-center gap-4">
+            <a href="#spring-cohort" className={primaryButtonClass}>Spring 2027 Cohort</a>
+            <a href="#bellevue-cs" className="rounded-lg border border-primary/50 px-6 py-3.5 font-bold text-primary hover:bg-primary/10">Bellevue CS Posting</a>
+            <a href="#partnerships" className="rounded-lg border border-primary/50 px-6 py-3.5 font-bold text-primary hover:bg-primary/10">Partner With CivicSpan</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="spring-cohort" className="scroll-mt-24 border-y border-white/5 bg-dark-secondary/30 px-6 py-16">
+        <div className="mx-auto max-w-6xl">
+          <p className="text-xs font-bold uppercase tracking-widest text-primary">General Spring 2027 cohort · Applications closed</p>
+          <h2 className="mt-3 text-3xl font-extrabold text-white sm:text-4xl">A guided, academic-credit learning experience</h2>
+          <p className="mt-4 max-w-3xl text-base leading-8 text-neutral-light">The general Spring 2027 cohort is preparing for a remote, unpaid, credit-only internship. Participants will work toward defined learning objectives through simulated projects, weekly collaboration, individual feedback and a final evaluation. Academic credit is determined by each student&apos;s institution.</p>
+          <dl className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {[['16 weeks', 'Planned duration'], ['120 hours', 'Planned learning hours'], ['Remote', 'Supervised collaboration'], ['Academic credit', 'Unpaid; institution approval required']].map(([value, label]) => (
+              <div key={label} className="rounded-xl border border-green-500/20 bg-dark-secondary/80 p-5">
+                <dt className="text-xs font-bold uppercase tracking-wider text-primary">{label}</dt>
+                <dd className="mt-2 text-xl font-extrabold text-white">{value}</dd>
+              </div>
+            ))}
+          </dl>
+          <p className="mt-5 text-sm text-neutral-muted">The October 2, 2026 application deadline for this cohort has passed. The Bellevue College posting below is a separate opportunity with its own dates and requirements.</p>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-6 py-16">
+        <h2 className="text-3xl font-extrabold text-white sm:text-4xl">Three learning tracks</h2>
+        <div className="mt-8 grid gap-5 lg:grid-cols-3">
+          {tracks.map((track) => (
+            <article key={track.title} className="rounded-2xl border border-green-500/20 bg-dark-secondary/80 p-6">
+              <h3 className="text-xl font-bold text-primary">{track.title}</h3>
+              <p className="mt-4 text-sm leading-7 text-neutral-light">{track.body}</p>
+            </article>
+          ))}
+        </div>
+        <div className="mt-8 rounded-2xl border border-green-500/20 bg-dark-secondary/80 p-7 sm:p-10">
+          <p className="text-xs font-bold uppercase tracking-widest text-primary">Featured educational project</p>
+          <h3 className="mt-3 text-2xl font-extrabold text-white">ProjectWise Workspace Doctor</h3>
+          <p className="mt-4 max-w-3xl text-sm leading-7 text-neutral-light">How can engineers identify missing folders, invalid configuration values or workspace errors without altering their project files? Students practice building and testing PowerShell diagnostic checks against fabricated workspaces, documenting defects and presenting results. The program uses a restricted cohort repository for collaboration and code review.</p>
+          <div className="mt-6 flex flex-wrap gap-4">
+            <Link href="/tools-and-utilities" className="font-bold text-primary hover:underline">Explore CivicSpan software tools</Link>
+            <a href="https://github.com/keiruff/civicspan-spring-2027-workspace-doctor" className="font-bold text-primary hover:underline" target="_blank" rel="noopener noreferrer">Cohort GitHub repository (authorized participants)</a>
+          </div>
+        </div>
+      </section>
+
+      <section className="border-y border-white/5 bg-dark-secondary/30 px-6 py-16">
+        <div className="mx-auto max-w-7xl">
+          <h2 className="text-3xl font-extrabold text-white sm:text-4xl">Mentorship, milestones and academic coordination</h2>
+          <div className="mt-8"><CheckList items={expectations} /></div>
+        </div>
+      </section>
+
+      <section id="partnerships" className="scroll-mt-24 mx-auto max-w-6xl px-6 py-16">
+        <div className="rounded-2xl border border-green-500/20 bg-dark-secondary/80 p-7 sm:p-10">
+          <h2 className="text-3xl font-extrabold text-white">Partner with CivicSpan</h2>
+          <p className="mt-5 max-w-3xl text-base leading-8 text-neutral-light">We welcome conversations with colleges, universities, high school work-based learning coordinators, workforce development organizations and employers about future academic placements, mentorship, sponsorship and accessible remote learning opportunities. Program arrangements, eligibility, credit and any funding must be coordinated before placement.</p>
+          <div className="mt-6 flex flex-wrap gap-4">
+            <Link href="/contact" className={primaryButtonClass}>Discuss an Academic or Workforce Partnership</Link>
+            <a href="mailto:info@civicspanitgroup.com?subject=Technology%20Workforce%20Partnership" className="rounded-lg border border-primary/50 px-6 py-3.5 font-bold text-primary hover:bg-primary/10">Email CivicSpan</a>
+          </div>
+        </div>
+      </section>
+
       <section id="bellevue-cs" className="px-6 py-16">
         <div className="mx-auto max-w-3xl text-base leading-8 text-neutral-light">
           <p className="font-bold text-primary">Bellevue College · Spring Quarter 2027 · April–June</p>
-          <h1 className="mt-4 text-4xl font-extrabold text-white">Computer Science Intern | Software Development &amp; Testing</h1>
+          <h2 className="mt-4 text-4xl font-extrabold text-white">Computer Science Intern | Software Development &amp; Testing</h2>
           <p className="my-6 rounded-xl border border-green-500/30 bg-dark-secondary p-5">Remote · Unpaid · Academic credit required · 12 hours/week<br />Apply by March 1, 2027 at 5 p.m. Pacific</p>
           <a href="#apply-cs" className={primaryButtonClass}>How to apply</a>
           <h3 className="mt-8 text-xl font-bold text-white">Placement and credit</h3>
@@ -91,78 +132,6 @@ export default function InternshipsPage() {
           <h3 id="apply-cs" className="scroll-mt-28 mt-8 text-xl font-bold text-white">How to apply</h3>
           <p className="mt-3">Email info@civicspanitgroup.com by Monday, March 1, 2027, at 5 p.m. Pacific time. Use the subject “Bellevue CS Internship – Spring 2027” and include your résumé, weekly availability, degree emphasis and a short description of a programming problem you solved, how you tested it and what you hope to learn. A GitHub or portfolio link is optional. Shortlisted applicants will be invited to a brief remote interview.</p>
           <a href="mailto:info@civicspanitgroup.com?subject=Bellevue%20CS%20Internship%20%E2%80%93%20Spring%202027" className={primaryButtonClass + ' mt-6'}>Apply by email</a>
-        </div>
-      </section>
-
-      <section className="border-y border-white/5 bg-dark-secondary/30 px-6 py-20">
-        <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[1.1fr_0.9fr]">
-          <div>
-            <p className="mb-3 text-xs font-bold uppercase tracking-[0.16em] text-primary">Other programs · General overview</p>
-            <h2 className="text-3xl font-extrabold text-white sm:text-4xl">Learn by Working on Real Projects</h2>
-            <p className="mt-6 text-base leading-8 text-neutral-light">CivicSpan Technologies LLC, DBA CivicSpan IT Group, provides technology operations, infrastructure modernization, cloud, engineering technology, documentation, deployment, and support services for organizations operating in business and public-sector environments.</p>
-            <p className="mt-5 text-base leading-8 text-neutral-light">Interns work on defined projects aligned with their skills, academic interests, and CivicSpan&apos;s current business needs. Assignments are designed to produce useful work while giving students practical experience they can discuss in future interviews and professional portfolios.</p>
-          </div>
-          <div className="rounded-2xl border border-green-500/20 bg-dark-secondary/80 p-7 sm:p-8">
-            <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">About the work</p>
-            <p className="mt-4 text-sm leading-7 text-neutral-light">Projects support the systems, documentation, research, workflows, and digital operations that help CivicSpan serve business and public-sector environments.</p>
-            <div className="mt-6 flex flex-wrap gap-4">
-              <Link href="/services" className="font-bold text-primary hover:text-white hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">Explore services</Link>
-              <Link href="/capabilities" className="font-bold text-primary hover:text-white hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">View capabilities</Link>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="mx-auto max-w-7xl px-6 py-20">
-        <p className="mb-3 text-xs font-bold uppercase tracking-[0.16em] text-primary">Explore the work</p>
-        <h2 className="text-3xl font-extrabold text-white sm:text-4xl">Areas Interns May Support</h2>
-        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {supportAreas.map((area) => <article key={area} className="rounded-xl border border-green-500/15 bg-dark-secondary/70 p-5 text-sm font-semibold text-neutral-light transition-colors hover:border-primary/50">{area}</article>)}
-        </div>
-      </section>
-
-      <section className="border-y border-white/5 bg-dark-secondary/30 px-6 py-20">
-        <div className="mx-auto max-w-7xl">
-          <p className="mb-3 text-xs font-bold uppercase tracking-[0.16em] text-primary">Program experience</p>
-          <h2 className="text-3xl font-extrabold text-white sm:text-4xl">What Interns Can Expect</h2>
-          <div className="mt-10"><CheckList items={expectations} /></div>
-        </div>
-      </section>
-
-      <section className="mx-auto max-w-7xl px-6 py-20">
-        <p className="mb-3 text-xs font-bold uppercase tracking-[0.16em] text-primary">Student opportunities</p>
-        <h2 className="text-3xl font-extrabold text-white sm:text-4xl">Who We&apos;re Looking For</h2>
-        <p className="mt-6 max-w-3xl text-base leading-8 text-neutral-light">CivicSpan welcomes students who are curious, dependable, willing to learn, and interested in solving real technology or business problems. Applicants do not need to already be experts.</p>
-        <div className="mt-10"><CheckList items={candidateQualities} /></div>
-        <p className="mt-6 text-sm font-semibold leading-7 text-primary">Prior professional technology experience is not required for every internship assignment.</p>
-      </section>
-
-      <section className="border-y border-white/5 bg-dark-secondary/30 px-6 py-20">
-        <div className="mx-auto max-w-6xl rounded-2xl border border-green-500/20 bg-[radial-gradient(circle_at_top_right,rgba(34,197,94,0.12),transparent_55%),rgba(15,23,42,0.85)] p-7 sm:p-10">
-          <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">Separate cohort · Applications closed</p>
-          <h2 className="mt-3 text-3xl font-extrabold text-white sm:text-4xl">Spring 2027 Technology Internship</h2>
-          <dl className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
-            {[['Cohort size', 'Up to 10 interns'], ['Application method', 'Handshake'], ['Application deadline', 'October 2, 2026'], ['Program format', 'Remote / project-based depending on assignment'], ['Selection', 'Competitive application review']].map(([label, value]) => (
-              <div key={label} className="rounded-xl border border-green-500/15 bg-dark-secondary/80 p-4"><dt className="text-xs font-bold uppercase tracking-wider text-primary">{label}</dt><dd className="mt-2 text-sm font-semibold leading-6 text-white">{value}</dd></div>
-            ))}
-          </dl>
-        </div>
-      </section>
-
-      <section className="mx-auto max-w-7xl px-6 py-20">
-        <p className="mb-3 text-xs font-bold uppercase tracking-[0.16em] text-primary">Application process</p>
-        <h2 className="text-3xl font-extrabold text-white sm:text-4xl">Selection Process</h2>
-        <ol className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {selectionSteps.map(([title, copy], index) => <li key={title} className="rounded-2xl border border-green-500/15 bg-dark-secondary/70 p-6"><span className="text-primary text-sm font-extrabold">0{index + 1}</span><h3 className="mt-4 text-xl font-extrabold text-white">{title}</h3><p className="mt-3 text-sm leading-6 text-neutral-light">{copy}</p></li>)}
-        </ol>
-      </section>
-
-      <section className="border-y border-white/5 bg-dark-secondary/30 px-6 py-20">
-        <div className="mx-auto max-w-6xl">
-          <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">About CivicSpan</p>
-          <h2 className="mt-3 text-3xl font-extrabold text-white sm:text-4xl">Technology Operations for Organizations That Can&apos;t Afford Downtime</h2>
-          <p className="mt-6 max-w-4xl text-base leading-8 text-neutral-light">CivicSpan supports infrastructure and technology operations; Microsoft 365 and cloud; engineering technology; IT documentation and knowledge management; infrastructure modernization; procurement and deployment; and managed support.</p>
-          <div className="mt-6 flex flex-wrap gap-5"><Link href="/services" className="font-bold text-primary hover:text-white hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">Explore CivicSpan services</Link><Link href="/capabilities" className="font-bold text-primary hover:text-white hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">Explore CivicSpan capabilities</Link></div>
         </div>
       </section>
 

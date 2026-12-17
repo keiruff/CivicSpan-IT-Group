@@ -8,28 +8,28 @@ export const metadata: Metadata = pageMetadata("ProjectWise and IT Support Servi
 
 const operationsPillars = [
   {
-    title: 'Infrastructure Operations',
-    items: ['Endpoint deployment', 'Dell procurement', 'Microsoft 365', 'Cloud support'],
-  },
-  {
-    title: 'Infrastructure Modernization',
-    items: ['Windows 11', 'Azure migration', 'Microsoft 365 migration', 'Technology refreshes'],
-  },
-  {
     title: 'Engineering Technology',
-    items: ['ProjectWise', 'Bentley', 'CAD', 'GIS'],
+    items: ['ProjectWise administration', 'Managed workspaces', 'Bentley software', 'CADD and GIS support'],
   },
   {
-    title: 'Managed Infrastructure',
-    items: ['Monitoring', 'Lifecycle management', 'Documentation', 'Patch management'],
+    title: 'Cloud & Infrastructure',
+    items: ['Windows 11 readiness', 'Azure and AWS planning', 'Microsoft 365 migration', 'Hardware refreshes'],
   },
   {
-    title: 'Security & Governance',
-    items: ['Cloud security', 'Identity', 'Compliance', 'Risk reduction'],
+    title: 'Microsoft 365 Administration',
+    items: ['SharePoint and Teams', 'OneDrive', 'Intune', 'Entra ID and MFA'],
   },
   {
-    title: 'Knowledge & Operations',
-    items: ['SOPs', 'Runbooks', 'CMDB', 'Onboarding', 'Disaster recovery documentation'],
+    title: 'Hardware Procurement',
+    items: ['Dell workstations and laptops', 'Cisco network equipment', 'Epson printers and scanners', 'Ergotron workspace products'],
+  },
+  {
+    title: 'Managed IT Support',
+    items: ['Device setup and maintenance', 'Account administration', 'Patch planning', 'Security configuration reviews'],
+  },
+  {
+    title: 'Automation & Documentation',
+    items: ['PowerShell scripts', 'SOPs and runbooks', 'Onboarding guides', 'Recovery and asset documentation'],
   },
 ]
 
@@ -40,11 +40,11 @@ const services = [
     imageUrl: '/images/services/engineering-support.png',
     icon: '⚙️',
     title: 'Engineering Technology Support',
-    overview: 'Practical support for infrastructure, transportation, and engineering technology environments.',
+    overview: 'Resolve ProjectWise access problems, managed workspace configuration errors, cache issues and missing CAD references that interrupt engineering production.',
     details: [
       'Bentley ProjectWise user support',
       'Workspace and configuration troubleshooting',
-      'Engineering software assistance',
+      'MicroStation and OpenRoads Designer configuration support',
       'CADD support coordination',
       'User onboarding and access support',
       'Technical issue documentation and reporting',
@@ -55,15 +55,15 @@ const services = [
     anchorId: 'it-support',
     imageUrl: '/images/services/it-support.png',
     icon: '🖥️',
-    title: 'Engineering Systems Support',
-    overview: 'Accountable support for ProjectWise, Bentley, CAD, permissions, and access problems that block engineering teams.',
+    title: 'Engineering Workstation & Software Deployment',
+    overview: 'Plan consistent installations and configuration for Bentley applications and CADD workstations, including prerequisites, licensing, workspace paths and administrator handoff.',
     details: [
-      'ProjectWise datasource and access troubleshooting',
-      'Bentley workspace configuration support',
-      'Folder and permission structure review',
-      'CADD workflow integration support',
-      'Engineering-user onboarding and access support',
-      'Issue documentation for administrators and project teams',
+      'Review workstation requirements and software dependencies',
+      'Bentley installation and configuration support',
+      'Workspace path and standards validation',
+      'License and prerequisite review',
+      'Deployment testing and rollback planning',
+      'Installation guide and administrator handoff',
     ],
   },
   {
@@ -72,14 +72,14 @@ const services = [
     imageUrl: '/images/services/cloud-support.png',
     icon: '☁️',
     title: 'Microsoft 365 & Cloud Support',
-    overview: 'Support for modern collaboration, cloud-based workflows, and organized digital workspaces.',
+    overview: 'Set up or maintain Microsoft 365, SharePoint, Teams, OneDrive, user accounts and device policies. Plan migrations and document administrative changes.',
     details: [
-      'Microsoft 365 support',
+      'Microsoft 365 administration and migration planning',
       'SharePoint organization and cleanup',
       'Teams and OneDrive support',
       'Cloud storage structure planning',
       'User permissions and access review',
-      'Basic Azure and cloud environment assistance',
+      'Azure and AWS environment reviews and migration planning',
     ],
   },
   {
@@ -88,7 +88,7 @@ const services = [
     imageUrl: '/images/services/it-support.png',
     icon: '🛠️',
     title: 'Managed Infrastructure Services',
-    overview: 'Lifecycle-focused infrastructure support that helps organizations standardize devices, cloud tools, security, and procurement.',
+    overview: 'Maintain business computers and cloud services through an agreed monthly support scope, with device records, account administration, patch planning and hardware refresh recommendations.',
     details: [
       'Device lifecycle management',
       'Endpoint deployment',
@@ -106,14 +106,14 @@ const services = [
     imageUrl: '/images/services/cloud-support.png',
     icon: '▣',
     title: 'AI Readiness Foundations',
-    overview: 'Practical infrastructure, governance, documentation, identity, and data-readiness work that prepares organizations to use AI responsibly.',
+    overview: 'Before deploying AI tools, review account permissions, SharePoint sharing, device readiness and sensitive-data access. Receive documented findings and prioritized recommendations.',
     details: [
-      'Organized Microsoft 365 environments',
-      'Secure identities and permissions',
-      'Clean documentation and runbooks',
-      'Reliable infrastructure and endpoints',
-      'Well-managed data and knowledge',
-      'Governance for operational risk reduction',
+      'Microsoft 365 and Entra ID configuration review',
+      'MFA, Conditional Access and privilege review',
+      'SharePoint and Teams sharing assessment',
+      'Device readiness and access inventories',
+      'Sensitive-data access findings',
+      'Prioritized recommendations and administrator guides',
     ],
   },
   {
@@ -122,7 +122,7 @@ const services = [
     imageUrl: '/images/services/workflow-automation.png',
     icon: '🔁',
     title: 'Workflow Automation & Process Improvement',
-    overview: 'Cleaner workflows, repeatable processes, and automation that reduces manual effort.',
+    overview: 'Automate repetitive administration and reporting tasks with scoped PowerShell scripts, process maps and documented input and output requirements.',
     details: [
       'PowerShell scripting support',
       'Process mapping and cleanup',
@@ -154,12 +154,12 @@ const services = [
     imageUrl: '/images/services/digital-solutions.png',
     icon: '🌐',
     title: 'Digital & Web Services',
-    overview: 'Right-sized digital support for small businesses, nonprofits, and public-facing teams.',
+    overview: 'Update business websites, contact forms, business email and online intake processes for small organizations.',
     details: [
       'Website updates and maintenance',
       'Basic web content organization',
       'Form and intake workflow setup',
-      'Digital presence cleanup',
+      'Website content and contact information updates',
       'Business email and contact flow support',
       'Small business technology setup assistance',
     ],
@@ -291,31 +291,31 @@ const servicesJsonLd = {
 
 const advancedCapabilities = [
   {
-    title: 'Heavy-Duty Cybersecurity',
-    subtitle: 'Engineering IP Protection & Zero-Trust CAD Environments',
+    title: 'Engineering File Access & Security',
+    subtitle: 'ProjectWise, identity and file sharing',
     description:
-      'We protect the core assets of infrastructure firms. Instead of standard corporate antivirus, we secure multi-agency collaboration spaces, enforce zero-trust identity controls around heavy engineering file repositories, and deploy strict data-loss prevention to keep proprietary CAD models and BIM data locked down.',
+      'Review ProjectWise and Microsoft 365 access, guest accounts, sharing rules and administrative roles. Document excessive permissions and recommend options for protecting CAD and project files.',
     icon: 'shield',
   },
   {
-    title: 'Defensive Network Architecture',
-    subtitle: 'High-Availability Edge Operations for Heavy Database Streams',
+    title: 'Network Readiness & Equipment Planning',
+    subtitle: 'Connectivity for engineering applications',
     description:
-      "Engineers working remotely or on-site cannot afford latency when pulling from massive database clusters. We architect encrypted SD-WAN routing pipelines and segmented networks that isolate production ProjectWise and SQL traffic, ensuring robust perimeter defense without sacrificing synchronization speed.",
+      "Assess connectivity requirements, identify possible sources of slow ProjectWise access, and coordinate network equipment specifications. Advanced network design or implementation is scoped separately with qualified resources.",
     icon: 'network',
   },
   {
-    title: 'Enterprise-Scale Modernization',
-    subtitle: 'Cloud Migration Pipelines for Complex Engineering Apps',
+    title: 'Cloud & Workstation Modernization',
+    subtitle: 'Azure, AWS and Windows 11 planning',
     description:
-      'Aging on-premise infrastructure should not create operational bottlenecks. We manage the secure migration of legacy database servers and heavy applications into unified hybrid cloud environments across Azure and AWS. From Windows 11 enterprise readiness to seamless workspace path configuration, we eliminate physical hardware risks.',
+      'Inventory aging systems, review application dependencies and licensing, plan migration and workstation replacements, and document test and rollback requirements.',
     icon: 'refresh',
   },
   {
-    title: 'Strategic Risk Management',
-    subtitle: 'Information Governance, CMDB Auditing & Business Continuity',
+    title: 'IT Records & Recovery Planning',
+    subtitle: 'Asset inventory, backup procedures and documentation',
     description:
-      'Firms handling major transportation and public works projects face immense liability under state and federal records acts. We establish rigorous configuration management, build precise data-audit trails to verify access history, and deliver immutable backup architectures to keep operations resilient during an event.',
+      'Document assets, configuration owners, access procedures and backup and recovery requirements. Identify gaps to address with your IT team; regulatory requirements and specialized backup implementations are reviewed separately.',
     icon: 'file-check',
   },
 ]
@@ -373,10 +373,10 @@ function AdvancedCapabilities() {
             Advanced Capabilities
           </p>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-white mb-4">
-            Enterprise security and governance, built for engineering environments.
+            Security, network and modernization planning
           </h2>
           <p className="text-neutral-light text-sm sm:text-base leading-relaxed">
-            Accountable technical execution designed to protect high-stakes infrastructure workflows from external disruption and compliance risk.
+            Identify configuration risks, document requirements, and plan implementation with your administrators or qualified partners. Scope, licensing and project resources determine which changes can be delivered.
           </p>
         </div>
 
@@ -424,7 +424,7 @@ const representativeEngagements = [
   {
     title: 'Microsoft 365 Security & Tenant Review',
     challenge:
-      "An organization wants to improve its Microsoft 365 security posture and ensure tenant configuration aligns with operational needs.",
+      "An organization needs to identify risky Microsoft 365 permissions, authentication settings and licensing gaps.",
     approach: [
       'Review Entra ID configuration',
       'Evaluate MFA and Conditional Access',
@@ -439,7 +439,7 @@ const representativeEngagements = [
       'Implementation roadmap',
     ],
     outcome:
-      'Organizations gain a clearer picture of tenant security posture and a prioritized path to closing configuration gaps.',
+      'The findings report identifies configuration risks and prioritizes remediation decisions.',
   },
   {
     title: 'Engineering Software Deployment',
@@ -472,20 +472,20 @@ export default function ServicesPage() {
       />
       <Hero
         title="ProjectWise and IT Support Services in Fredericksburg"
-        description="CivicSpan helps engineering, government-adjacent, and small business teams build, modernize, secure, document, and support the technology operations that keep work moving."
+        description="Consulting and technical support for engineering firms, government contractors, agencies and businesses: Bentley ProjectWise, Microsoft 365, cloud migration, hardware deployment and IT documentation."
       />
 
       <section className="py-20 sm:py-28 border-b border-white/5" id="infrastructure-technology-operations">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mb-12">
             <p className="text-primary font-bold text-xs sm:text-sm tracking-wider uppercase mb-3">
-              One Operating Story
+              Service Areas
             </p>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-white mb-4">
-              Everything fits under Infrastructure &amp; Technology Operations.
+              Find the right technology service for your project.
             </h2>
             <p className="text-neutral-light text-sm sm:text-base leading-relaxed">
-              The service areas below are not separate ideas. They are the connected work required to keep devices, cloud platforms, engineering tools, security controls, and operational knowledge reliable over time.
+              Request an assessment, project proposal or ongoing support agreement based on your systems, equipment, timeline and required deliverables.
             </p>
           </div>
 
@@ -510,10 +510,10 @@ export default function ServicesPage() {
               How to choose
             </p>
             <h3 className="text-2xl font-extrabold text-white mb-3">
-              Services are scoped work. Packages are common starting points. Shop is for downloads and merchandise.
+              Choose a service package or request a custom proposal.
             </h3>
             <p className="text-neutral-light text-sm sm:text-base leading-relaxed mb-5 max-w-4xl">
-              Start here when you need consulting, support, implementation, procurement, deployment, documentation, or ongoing operations. Use Service Packages when your need matches a fixed-scope outcome. Use Shop only for digital templates and merchandise.
+              Compare starting prices for workstation deployment, Microsoft 365 migration, new employee setup and ProjectWise health checks, or request a tailored proposal. Editable IT SOP templates are available in the shop.
             </p>
             <div className="flex flex-col sm:flex-row gap-3">
               <Link href="/solutions" className="btn text-center">
@@ -598,9 +598,7 @@ export default function ServicesPage() {
               Engagement Options
             </h2>
             <p className="text-neutral-light text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
-              Different organizations buy technology support differently, especially in government and
-              engineering environments. CivicSpan works across three engagement models to fit how your
-              team operates.
+              Choose hourly consulting for a specific issue, a fixed-price proposal for a defined project, or a monthly agreement for ongoing support.
             </p>
           </div>
 
@@ -702,7 +700,7 @@ export default function ServicesPage() {
                 </ul>
 
                 <p className="text-neutral-light text-sm leading-relaxed mt-auto pt-5 border-t border-white/8">
-                  <span className="text-primary font-semibold">Typical Outcome: </span>
+                  <span className="text-primary font-semibold">Intended Outcome: </span>
                   {item.outcome}
                 </p>
               </article>

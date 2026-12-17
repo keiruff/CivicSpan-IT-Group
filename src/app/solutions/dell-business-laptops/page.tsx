@@ -29,7 +29,7 @@ export default function DellBusinessLaptopsPackage() {
     <>
       <Hero
         title="Dell Business Laptop Setup"
-        description="Enterprise-grade Dell laptops provisioned, secured, and deployment-ready through our Dell Technologies Partner ecosystem."
+        description="Dell business laptop configuration, Windows deployment, encryption and asset documentation. Purchase hardware separately or request a combined quote."
       />
 
       <main className="relative overflow-hidden py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
@@ -71,20 +71,20 @@ export default function DellBusinessLaptopsPackage() {
                 <span className="text-primary">🛡️</span> The Dell Partner Advantage: Why We Quote Custom Bundles
               </h3>
               <p className="text-sm text-neutral-light leading-relaxed">
-                Rather than putting standard off-the-shelf hardware into a generic shopping cart, we leverage our <strong>Dell Partner status</strong> to deliver maximum value on every procurement:
+                Through our Dell Technologies Partner relationship, we can review your device requirements and request pricing for a configured bundle:
               </p>
               <ul className="space-y-3 text-xs sm:text-sm text-slate-300">
                 <li className="flex items-start gap-2">
                   <span className="text-primary font-bold mt-0.5">•</span>
-                  <span><strong>Dell Deal Registration Pricing:</strong> We submit your opportunity directly into the Dell Partner Portal to lock in special bid concessions and tier-1 partner discounts that aren&apos;t available at retail.</span>
+                  <span><strong>Dell Deal Registration Pricing:</strong> When eligible, we request deal registration and partner pricing. Discounts depend on approval, product availability and quote terms.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-primary font-bold mt-0.5">•</span>
-                  <span><strong>Turnkey Bundle Integration:</strong> Hardware, imaging, security hardening, and ongoing managed support are bundled into a single invoice,eliminating payment processing waste and retail markup.</span>
+                  <span><strong>Combined Equipment and Setup:</strong> Request a quote that separates hardware, setup, security configuration and optional ongoing support.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-primary font-bold mt-0.5">•</span>
-                  <span><strong>Architecture & Workload Matching:</strong> We validate memory, processor, and display requirements against your team&apos;s actual daily software stack before placing the order.</span>
+                  <span><strong>Equipment Specifications:</strong> We validate memory, processor, and display requirements against your team&apos;s actual daily software stack before placing the order.</span>
                 </li>
               </ul>
             </div>
@@ -105,6 +105,7 @@ export default function DellBusinessLaptopsPackage() {
                 *Per device. Volume pricing available for 3+ units. Hardware cost is separate.
               </p>
 
+              <p className="mb-4 text-xs leading-relaxed text-neutral-muted">Confirm quantities, included equipment and licensing, travel, and any scope exclusions in your written quote before work begins.</p>
               <div className="border-t border-white/5 pt-6 mb-6">
                 <h4 className="text-xs font-extrabold text-white uppercase tracking-wider mb-3">Perfect For:</h4>
                 <ul className="space-y-2 text-xs text-slate-300">

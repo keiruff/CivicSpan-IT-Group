@@ -9,7 +9,7 @@ const packages = [
   {
     slug: 'small-business-startup-package',
     title: 'Small Business Startup Package',
-    description: 'Everything your business needs to get up and running with secure, professional technology.',
+    description: 'A business laptop, Microsoft 365 setup, security configuration and startup IT documentation.',
     pricing: 'Starting at $2,500',
     perfectFor: 'New businesses, home offices, and small offices (1–10 employees).',
     icon: '🚀',
@@ -20,7 +20,7 @@ const packages = [
     title: 'Engineering Workstation Package',
     description: 'High-performance workstation configuration and deployment designed for CAD, GIS, and engineering professionals.',
     pricing: 'Starting at $4,500',
-    perfectFor: 'CAD designers, GIS coordinators, and engineers needing optimized local power.',
+    perfectFor: 'CAD designers, GIS coordinators and engineers who need workstations sized for their software requirements.',
     icon: '⚙️',
     highlights: ['Dell Precision Workstation', 'Bentley Software Install', 'GPU Optimization'],
   },
@@ -54,7 +54,7 @@ const packages = [
   {
     slug: 'dell-business-laptops',
     title: 'Dell Business Laptops Setup',
-    description: 'Provisioning and deployment of enterprise Dell laptops through our OEM Partner Ecosystem.',
+    description: 'Configure and deploy Dell business laptops with agreed Windows settings, security controls and asset records.',
     pricing: 'Starting at $495',
     perfectFor: 'Businesses needing standardized hardware and security hardening (laptop purchase separate).',
     icon: '💻',
@@ -76,7 +76,7 @@ export default function SolutionsPage() {
     <>
       <Hero
         title="Service Packages"
-        description="Fixed-scope service options for teams that know the outcome they need and want a clearer starting point."
+        description="Compare starting prices and deliverables for ProjectWise, Microsoft 365, engineering workstations, new employees and office IT setup."
       />
 
       <main className="relative overflow-hidden py-20 px-6 max-w-7xl mx-auto">
@@ -85,10 +85,10 @@ export default function SolutionsPage() {
             Fixed-Scope Services
           </p>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-white mb-4">
-            Packages are services with a clearer starting scope.
+            Compare services and starting prices.
           </h2>
           <p className="text-neutral-light text-sm sm:text-base leading-relaxed max-w-3xl">
-            These packages do not replace the Services page or the Shop. They are common service starting points with a defined outcome, a starting price, and a clearer path to a quote.
+            Each package lists a starting price and example deliverables. Confirm quantities, included hardware, software licenses, migration size, travel and any exclusions in a written quote before purchasing.
           </p>
         </section>
         <div className="absolute inset-0 pointer-events-none bg-[linear-gradient(90deg,rgba(34,197,94,0.03)_1px,transparent_1px),linear-gradient(rgba(34,197,94,0.02)_1px,transparent_1px)] bg-[size:48px_48px] [mask-image:linear-gradient(to_bottom,black,transparent_80%)]" />
@@ -123,7 +123,7 @@ export default function SolutionsPage() {
                 </div>
 
                 <div className="border-t border-white/5 pt-3">
-                  <p className="text-xs text-neutral-muted mb-1">Perfect for:</p>
+                  <p className="text-xs text-neutral-muted mb-1">Best for:</p>
                   <p className="text-xs text-neutral-light leading-relaxed">{pkg.perfectFor}</p>
                 </div>
               </div>

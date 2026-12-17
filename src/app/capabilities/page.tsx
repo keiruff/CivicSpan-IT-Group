@@ -4,8 +4,8 @@ import Hero from '@/components/Hero'
 import Image from 'next/image'
 
 export const metadata: Metadata = pageMetadata(
-  'Government Hardware Procurement & SWaM Teaming | CivicSpan',
-  'Virginia SWaM #845315 hardware procurement subcontractor for government primes. Source Dell workstations, Cisco networking, Epson imaging and multi-vendor IT equipment in VA, MD and PA.',
+  'Government IT Procurement, Engineering Technology & SWaM Teaming | CivicSpan',
+  'Virginia SWaM #845315 subcontracting for government primes: hardware procurement, Bentley ProjectWise, engineering software deployment, Microsoft 365, cloud and IT documentation in VA, MD and PA.',
   '/capabilities',
 )
 
@@ -86,8 +86,8 @@ export default function CapabilitiesPage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(procurementSchema) }} />
       <Hero
-        title="Government Hardware Procurement & SWaM Teaming"
-        description="Virginia SWaM-certified IT hardware sourcing for government prime contractors, engineering firms, and public-sector infrastructure projects."
+        title="Government IT Procurement, Engineering Technology & SWaM Teaming"
+        description="Virginia SWaM-certified technology procurement, engineering IT and infrastructure support for prime contractors, public agencies and infrastructure projects."
       />
 
       <main className="relative overflow-hidden">
@@ -101,14 +101,11 @@ export default function CapabilitiesPage() {
               </p>
 
               <h2 className="text-5xl sm:text-6xl lg:text-7xl font-extrabold text-white leading-tight mb-8">
-                Your certified hardware procurement subcontractor.
+                A technology subcontractor for infrastructure projects.
               </h2>
 
               <p className="text-blue-100 text-lg leading-8 max-w-3xl">
-                CivicSpan IT Group helps prime contractors and public-sector buyers source specialized
-                technology infrastructure across multiple vendors. Bring us your bill of materials,
-                delivery requirements, or equipment category; we will help organize the sourcing and
-                quote path through one responsive point of contact.
+                CivicSpan IT Group considers subcontracting opportunities in hardware procurement, Bentley ProjectWise administration, Microsoft 365, engineering software deployment, cloud planning and technical documentation. Send your statement of work or bill of materials, schedule and technical requirements for a scoped response.
               </p>
 
               <strong className="inline-flex mt-7 rounded-full border-2 border-primary bg-primary/15 px-6 py-3 text-primary text-lg shadow-lg">
@@ -117,12 +114,10 @@ export default function CapabilitiesPage() {
 
               <div className="mt-8 rounded-2xl border border-primary/25 bg-primary/10 p-5">
                 <p className="text-primary uppercase tracking-[0.16em] text-xs font-extrabold mb-2">
-                  Procurement Subcontracting Path
+                  Hardware Procurement
                 </p>
                 <p className="text-blue-100 leading-7 mb-4">
-                  Consolidate multi-vendor requirements, quantities, warranty, deployment, and delivery
-                  details through one accountable partner. Pricing and product availability are confirmed
-                  for each opportunity.
+                  Request equipment quantities, specifications, warranties, delivery and any deployment services in one itemized quote. Pricing, availability and scope are confirmed for each opportunity.
                 </p>
                 <a
                   href={shopifyUrl}
@@ -188,7 +183,7 @@ export default function CapabilitiesPage() {
                 {[
                   ['One contact', 'Coordinate multi-vendor sourcing and quote details'],
                   ['Certified', 'Virginia SWaM woman-owned small business'],
-                  ['Technical fit', 'Engineering workstations, networks, and imaging'],
+                  ['Technical services', 'ProjectWise, Microsoft 365 and deployment'],
                 ].map(([title, text]) => (
                   <div
                     key={title}
@@ -209,7 +204,7 @@ export default function CapabilitiesPage() {
               {[
                 ['One procurement contact', 'Coordinate multi-vendor requirements, quantities, lead times, and quote details through CivicSpan.'],
                 ['Certified teaming', 'Virginia SWaM-certified, woman-owned small business for eligible supplier-diversity and subcontracting plans.'],
-                ['Technical fit', 'Translate engineering and infrastructure requirements into suitable endpoint, network, and imaging options.'],
+                ['Engineering requirements', 'Match equipment specifications to ProjectWise, CADD and GIS application needs.'],
                 ['Documented handoff', 'Align equipment, licensing, deployment needs, and asset documentation with the prime’s delivery plan.'],
               ].map(([title, description]) => <article key={title} className="rounded-2xl border border-primary/25 bg-slate-900 p-6"><h3 className="text-xl font-bold text-white mb-3">{title}</h3><p className="text-slate-300 leading-7">{description}</p></article>)}
             </div>
@@ -313,9 +308,9 @@ export default function CapabilitiesPage() {
           </section>
 
           <section id="core-capabilities" className="mb-24">
-            <p className="text-primary uppercase tracking-widest text-sm font-extrabold mb-4">Technical fit</p>
-            <h2 className="text-4xl sm:text-5xl font-extrabold text-white mb-6">Procurement informed by real infrastructure work.</h2>
-            <p className="text-blue-100 text-lg leading-8 max-w-3xl mb-9">Our engineering technology experience helps translate requirements into equipment choices and practical implementation handoffs.</p>
+            <p className="text-primary uppercase tracking-widest text-sm font-extrabold mb-4">Engineering IT Services</p>
+            <h2 className="text-4xl sm:text-5xl font-extrabold text-white mb-6">Engineering IT &amp; Infrastructure Subcontracting</h2>
+            <p className="text-blue-100 text-lg leading-8 max-w-3xl mb-9">Beyond sourcing equipment, CivicSpan offers scoped technical services for engineering project teams and the IT systems they depend on.</p>
             <div className="grid sm:grid-cols-2 gap-5">
               {[
                 ['Hardware procurement & distribution', 'Business endpoints, CADD workstations, network equipment, print and scan devices, peripherals, and associated licensing.'],
@@ -382,11 +377,11 @@ export default function CapabilitiesPage() {
             </p>
 
             <h2 className="text-4xl sm:text-5xl font-extrabold text-white leading-tight">
-              Bring CivicSpan into the procurement plan.
+              Discuss IT Procurement or a Technology Subcontract
             </h2>
 
             <p className="max-w-2xl mx-auto mt-6 text-slate-300 text-lg leading-8">
-              Send the equipment category, quantity, delivery location, schedule, and any supplier-diversity requirements. We will review fit and coordinate next steps for a documented quote.
+              Send your statement of work, equipment list, required deliverables, delivery location, schedule and supplier-diversity requirements. We will review the project scope and coordinate a proposal or itemized quote.
             </p>
 
             <a href="/contact" className="btn mt-8">

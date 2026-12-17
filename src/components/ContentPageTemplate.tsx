@@ -26,7 +26,7 @@ export default function ContentPageTemplate({ page, category, jsonLd }: Props) {
       : category === 'Location'
         ? [
             { label: 'regional IT consulting', href: '/services' },
-            { label: 'local IT support and help desk services', href: '/services#it-support' },
+            { label: 'engineering workstation and software deployment', href: '/services#it-support' },
             { label: 'infrastructure managed services', href: '/services#consulting' },
           ]
         : []
@@ -80,7 +80,7 @@ export default function ContentPageTemplate({ page, category, jsonLd }: Props) {
               <section className="rounded-3xl border border-green-500/15 bg-slate-950/80 p-8 sm:p-10 backdrop-blur">
                 <h2 className="text-2xl sm:text-3xl font-extrabold text-white mb-4">Related CivicSpan services</h2>
                 <p className="text-neutral-light leading-7 mb-5">
-                  Connect this page to CivicSpan&apos;s core service offerings for practical next steps.
+                  If your team needs help applying these recommendations, explore the related consulting and support services.
                 </p>
                 <div className="flex flex-wrap gap-3">
                   {serviceLinks.map((link) => (
@@ -130,7 +130,7 @@ export default function ContentPageTemplate({ page, category, jsonLd }: Props) {
             <div className="rounded-3xl border border-green-500/20 bg-primary/10 p-7">
               <h2 className="text-xl font-extrabold text-white mb-3">Need help with this?</h2>
               <p className="text-sm text-slate-200 leading-6 mb-5">
-                Share what is happening in your environment and CivicSpan can recommend a practical next step.
+                Tell us which application or equipment is affected, what you are seeing and when you need assistance.
               </p>
               <Link href="/contact" className="inline-block px-5 py-3 bg-primary hover:bg-primary-dark text-dark font-bold rounded-lg transition-colors">
                 Contact CivicSpan
