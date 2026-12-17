@@ -26,7 +26,7 @@ export type ContentPage = {
   }
 }
 
-export const siteUrl = 'https://civicspanitgroup.com'
+export { siteUrl } from '@/lib/seo'
 
 export const topicPages: ContentPage[] = [
   {
@@ -557,7 +557,7 @@ export const locationPages: ContentPage[] = [
       openGraph: {
         title: 'Richmond Engineering IT & ProjectWise Operations | CivicSpan',
         description: 'Accountable technical execution and secure cloud modernizations for infrastructure firms and state agency partners in Richmond, VA.',
-        url: 'https://civicspanitgroup.com/locations/it-consulting-richmond-va',
+        url: 'https://www.civicspanitgroup.com/locations/it-consulting-richmond-va',
       },
     },
     sections: [
@@ -642,7 +642,7 @@ export const locationPages: ContentPage[] = [
       openGraph: {
         title: 'Northern Virginia Enterprise IT & Infrastructure Security | CivicSpan',
         description: 'High-availability edge operations and zero-trust engineering environments for federal and municipal contractors in Northern Virginia.',
-        url: 'https://civicspanitgroup.com/locations/microsoft-365-northern-virginia',
+        url: 'https://www.civicspanitgroup.com/locations/microsoft-365-northern-virginia',
       },
     },
     sections: [
@@ -797,7 +797,7 @@ export const blogPages: ContentPage[] = [
       openGraph: {
         title: 'Troubleshooting Slow ProjectWise File Syncing Across Distant Networks',
         description: 'Stop losing billable design hours to freezing synchronization bars. Read the technical breakdown and solutions to stabilize your engineering environment.',
-        url: 'https://civicspanitgroup.com/blog/slow-projectwise-sync',
+        url: 'https://www.civicspanitgroup.com/blog/slow-projectwise-sync',
         type: 'article',
       },
     },
@@ -821,9 +821,9 @@ export const blogPages: ContentPage[] = [
       description: 'A troubleshooting guide to resolve delta file transfer freezing, application-level lag, and database latency in ProjectWise environments over wide-area networks.',
       totalTime: 'PT30M',
       steps: [
-        { name: 'Deploy Dedicated Network Segmentation and SD-WAN', text: 'Isolate production ProjectWise database and CAD application traffic from general corporate web traffic. Implement encrypted SD-WAN routing pipelines to prioritize high-overhead engineering file streams and reduce packet congestion.', url: 'https://civicspanitgroup.com/blog/slow-projectwise-sync#action-1-deploy-encrypted-sd-wan-and-dedicated-network-segmentation' },
-        { name: 'Architect High-Availability Edge Database Operations', text: 'Reduce WAN handshaking latency between distant field sites and central integration servers. Plan high-availability edge operations or hybrid cloud database placement closer to active engineering environments to speed up checkout validation.', url: 'https://civicspanitgroup.com/blog/slow-projectwise-sync#action-2-architect-high-availability-edge-database-operations' },
-        { name: 'Optimize Workstation Workspace Caching Schemas', text: 'Review local workstation performance, update outdated configurations, and force heavy managed workspace directories, seed files, and design standards to cache on fast local storage rather than pulling repeatedly over high-latency network paths.', url: 'https://civicspanitgroup.com/blog/slow-projectwise-sync#action-3-modernize-workstation-configurations-and-workspace-caching' },
+        { name: 'Deploy Dedicated Network Segmentation and SD-WAN', text: 'Isolate production ProjectWise database and CAD application traffic from general corporate web traffic. Implement encrypted SD-WAN routing pipelines to prioritize high-overhead engineering file streams and reduce packet congestion.', url: 'https://www.civicspanitgroup.com/blog/slow-projectwise-sync#action-1-deploy-encrypted-sd-wan-and-dedicated-network-segmentation' },
+        { name: 'Architect High-Availability Edge Database Operations', text: 'Reduce WAN handshaking latency between distant field sites and central integration servers. Plan high-availability edge operations or hybrid cloud database placement closer to active engineering environments to speed up checkout validation.', url: 'https://www.civicspanitgroup.com/blog/slow-projectwise-sync#action-2-architect-high-availability-edge-database-operations' },
+        { name: 'Optimize Workstation Workspace Caching Schemas', text: 'Review local workstation performance, update outdated configurations, and force heavy managed workspace directories, seed files, and design standards to cache on fast local storage rather than pulling repeatedly over high-latency network paths.', url: 'https://www.civicspanitgroup.com/blog/slow-projectwise-sync#action-3-modernize-workstation-configurations-and-workspace-caching' },
       ],
     },
     related: [

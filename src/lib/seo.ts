@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 
-export const siteUrl = 'https://civicspanitgroup.com'
+export const siteUrl = 'https://www.civicspanitgroup.com'
 
 /** One canonical and matching sharing metadata for each public page. */
 export function pageMetadata(title: string, description: string, path: string): Metadata {

@@ -1,4 +1,4 @@
-import { pageMetadata } from '@/lib/seo'
+import { pageMetadata, siteUrl } from '@/lib/seo'
 import type { Metadata } from 'next'
 import Hero from '@/components/Hero'
 import Image from 'next/image'
@@ -204,7 +204,6 @@ const engagementOptions = [
   },
 ]
 
-const siteUrl = 'https://civicspanitgroup.com'
 const businessName = 'CivicSpan IT Group'
 
 const servicesJsonLd = {

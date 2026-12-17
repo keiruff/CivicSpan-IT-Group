@@ -1,10 +1,9 @@
-import { pageMetadata } from '@/lib/seo'
+import { pageMetadata, siteUrl } from '@/lib/seo'
 import { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { findPillar, pillarPages } from '@/data/pillarContent'
 
-const siteUrl = 'https://civicspanitgroup.com'
 
 type Props = { params: Promise<{ slug: string }> }
 
