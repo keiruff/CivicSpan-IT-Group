@@ -29,7 +29,7 @@ export default function NewEmployeeTechnologyPackage() {
     <>
       <Hero
         title="New Employee Technology Package"
-        description="Onboard new hires with a fully configured, secure workstation, ready to work on Day One."
+        description="Configure a new employee’s device, Microsoft 365 account, email, application access and agreed security policies."
       />
 
       <main className="relative overflow-hidden py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
@@ -78,6 +78,7 @@ export default function NewEmployeeTechnologyPackage() {
                 *Per employee. Volume pricing available for 3+ simultaneous onboards.
               </p>
 
+              <p className="mb-4 text-xs leading-relaxed text-neutral-muted">Confirm quantities, included equipment and licensing, travel, and any scope exclusions in your written quote before work begins.</p>
               <div className="border-t border-white/5 pt-6 mb-6">
                 <h4 className="text-xs font-extrabold text-white uppercase tracking-wider mb-3">Perfect For:</h4>
                 <ul className="space-y-2 text-xs text-slate-300">

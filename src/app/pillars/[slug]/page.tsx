@@ -33,7 +33,7 @@ export default async function PillarPage({ params }: Props) {
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: siteUrl },
-      { '@type': 'ListItem', position: 2, name: 'Pillars', item: `${siteUrl}/pillars` },
+      { '@type': 'ListItem', position: 2, name: 'Areas of Expertise', item: `${siteUrl}/pillars` },
       { '@type': 'ListItem', position: 3, name: page.title, item: `${siteUrl}/pillars/${page.slug}` },
     ],
   }
@@ -51,7 +51,7 @@ export default async function PillarPage({ params }: Props) {
         <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(ellipse_70%_45%_at_50%_0%,rgba(34,197,94,0.16),transparent)]" />
         <div className="relative z-10 max-w-4xl mx-auto">
           <p className="text-primary font-bold text-xs sm:text-sm tracking-[0.18em] uppercase mb-4">
-            Pillar / {page.eyebrow}
+            Expertise / {page.eyebrow}
           </p>
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white mb-6 leading-tight">
             {page.title}
@@ -93,7 +93,7 @@ export default async function PillarPage({ params }: Props) {
             <section className="rounded-3xl border border-green-500/15 bg-slate-950/80 p-8 sm:p-10 backdrop-blur">
               <h2 className="text-2xl sm:text-3xl font-extrabold text-white mb-4">Supporting content cluster</h2>
               <p className="text-neutral-light leading-7 mb-6">
-                This pillar connects related CivicSpan topics, blog posts, solutions, locations, FAQ entries, and service pages so the full expertise area is easier to navigate.
+                Find related troubleshooting articles, service packages and consulting options.
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
                 {Object.entries(groupedLinks).map(([group, links]) => (
@@ -114,8 +114,8 @@ export default async function PillarPage({ params }: Props) {
 
           <aside className="space-y-6 lg:sticky lg:top-28 self-start">
             <div className="rounded-3xl border border-green-500/20 bg-slate-950/90 p-7 shadow-xl">
-              <p className="text-primary uppercase tracking-[0.16em] text-xs font-extrabold mb-3">Pillar Pages</p>
-              <nav className="space-y-3" aria-label="Pillar pages">
+              <p className="text-primary uppercase tracking-[0.16em] text-xs font-extrabold mb-3">Areas of Expertise</p>
+              <nav className="space-y-3" aria-label="Areas of expertise">
                 {pillarPages.map((pillar) => (
                   <Link key={pillar.slug} href={`/pillars/${pillar.slug}`} className={`block rounded-xl border px-4 py-3 text-sm font-semibold transition-colors ${pillar.slug === page.slug ? 'border-primary bg-primary/10 text-primary' : 'border-white/10 bg-white/[0.03] text-slate-100 hover:border-primary hover:text-primary'}`}>
                     {pillar.title}
@@ -125,7 +125,7 @@ export default async function PillarPage({ params }: Props) {
             </div>
 
             <div className="rounded-3xl border border-green-500/20 bg-primary/10 p-7">
-              <h2 className="text-xl font-extrabold text-white mb-3">Need help with this pillar?</h2>
+              <h2 className="text-xl font-extrabold text-white mb-3">Need help with this technology?</h2>
               <p className="text-sm text-slate-200 leading-6 mb-5">
                 Share the environment, risk, or modernization goal and CivicSpan can recommend a practical next step.
               </p>

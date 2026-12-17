@@ -11,10 +11,10 @@ export default function PillarsPage() {
       <section className="relative overflow-hidden px-6 py-20 sm:py-28 text-center">
         <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(ellipse_70%_45%_at_50%_0%,rgba(34,197,94,0.16),transparent)]" />
         <div className="relative z-10 max-w-4xl mx-auto">
-          <p className="text-primary font-bold text-xs sm:text-sm tracking-[0.18em] uppercase mb-4">Pillar Pages</p>
-          <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white mb-6 leading-tight">CivicSpan Expertise Hubs</h1>
+          <p className="text-primary font-bold text-xs sm:text-sm tracking-[0.18em] uppercase mb-4">Technical Guides</p>
+          <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white mb-6 leading-tight">Areas of Expertise</h1>
           <p className="text-blue-100 text-base sm:text-lg md:text-xl leading-relaxed max-w-3xl mx-auto">
-            These pillars connect topics, blog posts, solutions, locations, FAQ, and services so visitors can understand CivicSpan&apos;s full expertise structure.
+            Explore technical articles, troubleshooting guides and service options by the technology you use.
           </p>
         </div>
       </section>
@@ -33,7 +33,7 @@ export default function PillarsPage() {
                 </p>
               </div>
               <Link href={`/pillars/${pillar.slug}`} className="mt-6 text-primary font-bold text-sm hover:underline">
-                Explore pillar →
+                View guide →
               </Link>
             </article>
           ))}

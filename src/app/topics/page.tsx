@@ -4,7 +4,7 @@ import Link from 'next/link'
 import { topicPages } from '@/data/seoContent'
 import { pillarPages } from '@/data/pillarContent'
 
-export const metadata: Metadata = pageMetadata("ProjectWise, Microsoft 365 & Engineering IT Resources | CivicSpan IT Group", "Explore CivicSpan topic clusters for ProjectWise support, Microsoft 365 governance, Dell endpoint deployment, and infrastructure operations. Start with the pillar hubs.", "/topics")
+export const metadata: Metadata = pageMetadata("ProjectWise, Microsoft 365 & Engineering IT Resources | CivicSpan IT Group", "Technical guides for ProjectWise troubleshooting, Microsoft 365 administration, Dell workstation deployment and infrastructure planning.", "/topics")
 
 const topicClusters = [
   {
@@ -48,10 +48,10 @@ export default function TopicsPage() {
       <section className="relative overflow-hidden px-6 py-20 sm:py-28 text-center">
         <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(ellipse_70%_45%_at_50%_0%,rgba(34,197,94,0.16),transparent)]" />
         <div className="relative z-10 max-w-4xl mx-auto">
-          <p className="text-primary font-bold text-xs sm:text-sm tracking-[0.18em] uppercase mb-4">Topic Clusters</p>
+          <p className="text-primary font-bold text-xs sm:text-sm tracking-[0.18em] uppercase mb-4">Technical Resource Library</p>
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white mb-6 leading-tight">ProjectWise, Microsoft 365, and Dell Operations Guides</h1>
           <p className="text-blue-100 text-base sm:text-lg md:text-xl leading-relaxed max-w-3xl mx-auto">
-            These guides are organized as clusters so visitors and search engines can understand the full CivicSpan story: reliable infrastructure and technology operations.
+            Find answers to common ProjectWise errors, Microsoft 365 configuration questions, workstation purchasing decisions and IT deployment challenges.
           </p>
         </div>
       </section>
@@ -59,8 +59,8 @@ export default function TopicsPage() {
       <main className="max-w-7xl mx-auto px-6 pb-24 space-y-16">
         <section>
           <div className="mb-8">
-            <p className="text-primary font-bold text-xs sm:text-sm tracking-wider uppercase mb-2">Pillar Hubs</p>
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-white">Start with the main expertise areas</h2>
+            <p className="text-primary font-bold text-xs sm:text-sm tracking-wider uppercase mb-2">Areas of Expertise</p>
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-white">Guides by Technology Area</h2>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
             {pillarPages.map((pillar) => (
@@ -69,7 +69,7 @@ export default function TopicsPage() {
                   <p className="text-primary uppercase tracking-[0.16em] text-xs font-extrabold mb-3">{pillar.eyebrow}</p>
                   <h3 className="text-2xl font-extrabold text-white mb-3 group-hover:text-primary transition-colors">{pillar.title}</h3>
                   <p className="text-neutral-light text-sm leading-6">{pillar.description}</p>
-                  <span className="text-primary font-bold text-sm mt-5 inline-block">Explore pillar →</span>
+                  <span className="text-primary font-bold text-sm mt-5 inline-block">View guide →</span>
                 </article>
               </Link>
             ))}
@@ -96,7 +96,7 @@ export default function TopicsPage() {
 
         <section>
           <div className="mb-8">
-            <p className="text-primary font-bold text-xs sm:text-sm tracking-wider uppercase mb-2">All Topic Guides</p>
+            <p className="text-primary font-bold text-xs sm:text-sm tracking-wider uppercase mb-2">All Technical Guides</p>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-white">Explore the full library</h2>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">

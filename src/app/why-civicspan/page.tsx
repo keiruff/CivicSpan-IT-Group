@@ -38,19 +38,19 @@ export default function WhyCivicSpanPage() {
     <>
       <Hero
         title="Why CivicSpan IT Group"
-        description="Technology is not the goal. Reliable operations are."
+        description="Transportation technology experience, engineering IT support and documented technical services."
       />
 
       <main className="max-w-7xl mx-auto px-6 py-20 space-y-20">
         <section className="rounded-[32px] border border-green-500/15 bg-dark-secondary/80 p-8 sm:p-12">
           <p className="text-primary uppercase tracking-[0.16em] text-xs sm:text-sm font-extrabold mb-5">
-            The Philosophy
+            About the Founder
           </p>
           <h2 className="text-3xl sm:text-5xl font-extrabold text-white leading-tight mb-6">
-            CivicSpan helps organizations build, modernize, secure, document, and support the technology that keeps their business running.
+            Founded by Keisha Ruffner, a transportation technology specialist.
           </h2>
           <p className="text-neutral-light text-sm sm:text-lg leading-relaxed max-w-3xl">
-            The work is not just hardware, software, migrations, or help desk support. The work is creating dependable infrastructure and technology operations that people can trust every day.
+            Her professional background includes public-sector engineering technology, Bentley ProjectWise, enterprise application support, software deployment, technical documentation and business operations. CivicSpan was established to bring that experience to engineering firms, contractors, agencies and businesses.
           </p>
         </section>
 
@@ -66,13 +66,13 @@ export default function WhyCivicSpanPage() {
         <section className="grid grid-cols-1 lg:grid-cols-[0.85fr_1.15fr] gap-10 items-start">
           <div>
             <p className="text-primary uppercase tracking-[0.16em] text-xs sm:text-sm font-extrabold mb-4">
-              One Operating Story
+              Technical Capabilities
             </p>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-white mb-4">
-              Separate services become one connected operating model.
+              From ProjectWise support to equipment deployment.
             </h2>
             <p className="text-neutral-light text-sm sm:text-base leading-relaxed">
-              CivicSpan connects infrastructure, endpoints, cloud platforms, engineering systems, security, governance, and documentation so the environment becomes easier to support over time.
+              Review our technical services, including configuration troubleshooting, cloud and device administration, equipment sourcing, automation and technical documentation.
             </p>
           </div>
 
@@ -90,10 +90,10 @@ export default function WhyCivicSpanPage() {
 
         <section className="text-center rounded-[28px] border border-slate-400/15 bg-[radial-gradient(circle_at_50%_0%,rgba(34,197,94,0.15),transparent_40%),rgba(15,23,42,0.85)] p-10 sm:p-14 shadow-xl">
           <h2 className="text-3xl sm:text-4xl font-extrabold text-white leading-tight">
-            Ready to make the environment easier to operate?
+            Discuss Your Technology Requirements
           </h2>
           <p className="max-w-2xl mx-auto mt-4 text-slate-300 text-sm sm:text-base leading-relaxed">
-            Start with the outcome: stabilize, modernize, secure, document, or support the technology that keeps the organization moving.
+            Send your application, equipment list, current issue or statement of work to discuss the appropriate scope.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/solutions" className="px-8 py-3 bg-primary hover:bg-primary-dark text-dark font-bold rounded-lg transition-all duration-300">
