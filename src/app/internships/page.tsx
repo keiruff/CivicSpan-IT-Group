@@ -41,12 +41,12 @@ export default function InternshipsPage() {
         <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(ellipse_70%_45%_at_50%_0%,rgba(34,197,94,0.16),transparent)]" />
         <div className="relative z-10 mx-auto max-w-5xl">
           <p className="mb-4 text-xs font-bold uppercase tracking-widest text-primary">CivicSpan Technology Workforce Development</p>
-          <h1 className="text-4xl font-extrabold leading-tight text-white sm:text-5xl md:text-6xl">Building the Next Generation of Infrastructure Technology Professionals</h1>
+          <h1 className="text-4xl font-extrabold leading-tight text-white sm:text-5xl md:text-6xl">Build skills by solving engineering technology problems</h1>
           <p className="mx-auto mt-6 max-w-3xl text-base leading-8 text-neutral-light sm:text-lg">Students learn how technology supports engineering, transportation and public infrastructure by developing software utilities, testing configurations, documenting technical processes and presenting their findings in a supervised remote sandbox.</p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <a href="#spring-cohort" className={primaryButtonClass}>Spring 2027 Cohort</a>
             <a href="#bellevue-cs" className="rounded-lg border border-primary/50 px-6 py-3.5 font-bold text-primary hover:bg-primary/10">Bellevue CS Posting</a>
-            <a href="#partnerships" className="rounded-lg border border-primary/50 px-6 py-3.5 font-bold text-primary hover:bg-primary/10">Partner With CivicSpan</a>
+            <Link href="/workforce-development" className="rounded-lg border border-primary/50 px-6 py-3.5 font-bold text-primary hover:bg-primary/10">Workforce Development</Link>
           </div>
         </div>
       </section>
@@ -55,9 +55,9 @@ export default function InternshipsPage() {
         <div className="mx-auto max-w-6xl">
           <p className="text-xs font-bold uppercase tracking-widest text-primary">General Spring 2027 cohort · Applications closed</p>
           <h2 className="mt-3 text-3xl font-extrabold text-white sm:text-4xl">A guided, academic-credit learning experience</h2>
-          <p className="mt-4 max-w-3xl text-base leading-8 text-neutral-light">The general Spring 2027 cohort is preparing for a remote, unpaid, credit-only internship. Participants will work toward defined learning objectives through simulated projects, weekly collaboration, individual feedback and a final evaluation. Academic credit is determined by each student&apos;s institution.</p>
+          <p className="mt-4 max-w-3xl text-base leading-8 text-neutral-light">The general Spring 2027 cohort is preparing for a remote, unpaid, credit-only internship, averaging approximately eight hours a week. Participants will work toward defined learning objectives through simulated projects, weekly collaboration, individual feedback and a final evaluation. Academic credit is determined by each student&apos;s institution.</p>
           <dl className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {[['16 weeks', 'Planned duration'], ['120 hours', 'Planned learning hours'], ['Remote', 'Supervised collaboration'], ['Academic credit', 'Unpaid; institution approval required']].map(([value, label]) => (
+            {[['Jan 11 – Apr 23', 'Planned 2027 dates'], ['120 hours', 'Planned learning hours'], ['Remote', 'Supervised collaboration'], ['Academic credit', 'Unpaid; institution approval required']].map(([value, label]) => (
               <div key={label} className="rounded-xl border border-green-500/20 bg-dark-secondary/80 p-5">
                 <dt className="text-xs font-bold uppercase tracking-wider text-primary">{label}</dt>
                 <dd className="mt-2 text-xl font-extrabold text-white">{value}</dd>
@@ -96,13 +96,32 @@ export default function InternshipsPage() {
         </div>
       </section>
 
-      <section id="partnerships" className="scroll-mt-24 mx-auto max-w-6xl px-6 py-16">
+      <section id="academic-credit" className="scroll-mt-32 mx-auto max-w-6xl px-6 py-16">
+        <h2 className="text-3xl font-extrabold text-white sm:text-4xl">Academic credit: what students and coordinators should know</h2>
+        <p className="mt-4 max-w-3xl text-base leading-8 text-neutral-light">College requirements differ. CivicSpan coordinates the learning plan with each student and institution before a placement begins.</p>
+        <div className="mt-7 divide-y divide-green-500/20 rounded-2xl border border-green-500/20 bg-dark-secondary/80 px-6 sm:px-8">
+          {[
+            ['Does the internship guarantee college credit?', 'No. The institution decides whether the project, supervision and hours qualify for its specific internship course. Students must obtain approval and enroll in the required course before beginning.'],
+            ['What if my major requires more than 120 hours?', 'Ask your academic adviser or internship coordinator to verify the required hours and whether a different credit or experiential learning option is available. Do not assume that transcript recognition or general elective credit satisfies a major requirement. Any different placement schedule would need prior agreement.'],
+            ['How are academic hours and progress documented?', 'Students track hours and progress weekly. CivicSpan provides regular feedback and a final evaluation. Confirm with your school which activities count toward required hours, which forms are needed, and submission deadlines.'],
+            ['Will there be future cohorts or paid internships?', 'Future cohorts are being explored. The general Spring 2027 cohort is closed and unpaid. Separate sponsored placements are proposed, subject to funding and eligibility. No paid placement is guaranteed.'],
+            ['Do I need professional experience or certifications?', 'No professional certification is required for the general cohort. Students should be ready to learn, meet deadlines, communicate reliably and participate remotely. Specific postings may have their own academic or technical prerequisites.'],
+          ].map(([question, answer]) => (
+            <details key={question} className="group py-5">
+              <summary className="cursor-pointer font-bold leading-6 text-white hover:text-primary">{question}</summary>
+              <p className="mt-3 max-w-3xl text-sm leading-7 text-neutral-light">{answer}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+
+      <section id="partnerships" className="scroll-mt-32 mx-auto max-w-6xl px-6 pb-16">
         <div className="rounded-2xl border border-green-500/20 bg-dark-secondary/80 p-7 sm:p-10">
-          <h2 className="text-3xl font-extrabold text-white">Partner with CivicSpan</h2>
-          <p className="mt-5 max-w-3xl text-base leading-8 text-neutral-light">We welcome conversations with colleges, universities, high school work-based learning coordinators, workforce development organizations and employers about future academic placements, mentorship, sponsorship and accessible remote learning opportunities. Program arrangements, eligibility, credit and any funding must be coordinated before placement.</p>
+          <h2 className="text-3xl font-extrabold text-white">Beyond college internships</h2>
+          <p className="mt-5 max-w-3xl text-base leading-8 text-neutral-light">CivicSpan is developing additional learning opportunities through proposed high school work-based learning, employer-sponsored placements, micro-internships and community career exploration. Educators and employers can work with us to define learning goals and review proposed placements.</p>
           <div className="mt-6 flex flex-wrap gap-4">
-            <Link href="/contact" className={primaryButtonClass}>Discuss an Academic or Workforce Partnership</Link>
-            <a href="mailto:info@civicspanitgroup.com?subject=Technology%20Workforce%20Partnership" className="rounded-lg border border-primary/50 px-6 py-3.5 font-bold text-primary hover:bg-primary/10">Email CivicSpan</a>
+            <Link href="/workforce-development" className={primaryButtonClass}>Explore Workforce Development</Link>
+            <Link href="/workforce-development#sponsorship" className="rounded-lg border border-primary/50 px-6 py-3.5 font-bold text-primary hover:bg-primary/10">Discuss Student Sponsorship</Link>
           </div>
         </div>
       </section>
