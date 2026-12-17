@@ -244,17 +244,17 @@ export default function HomePage() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
           {[
-            { title: 'Areas of Expertise', body: 'Guides to Microsoft 365, engineering software, cloud infrastructure, IT documentation and technology planning.', href: '/pillars' },
-            { title: 'IT Templates & Shop', body: 'Explore editable IT SOP templates and workplace products.', href: '/products' },
-            { title: 'Microsoft, Dell & ProjectWise Topics', body: 'Troubleshooting and purchasing guides for Microsoft 365, SharePoint, Intune, Dell and ProjectWise.', href: '/topics' },
-            { title: 'Location-Based IT Support', body: 'Support options for Fredericksburg, Richmond, Northern Virginia, Maryland, Pennsylvania, and ProjectWise support.', href: '/locations' },
-            { title: 'Troubleshooting Guides', body: 'Guides for email access issues, slow ProjectWise, laptop deployments, Microsoft 365 security, and Windows 11 upgrades.', href: '/blog' },
+            { title: 'Areas of Expertise', body: 'Guides to Microsoft 365, engineering software, cloud infrastructure, IT documentation and technology planning.', href: '/pillars', action: 'Browse IT Guides' },
+            { title: 'IT Templates & Shop', body: 'Explore editable IT SOP templates for common IT tasks and procedures.', href: 'https://shop.civicspanitgroup.com/collections/digital-it-templates', action: 'Shop SOP Templates' },
+            { title: 'Microsoft, Dell & ProjectWise Topics', body: 'Troubleshooting and purchasing guides for Microsoft 365, SharePoint, Intune, Dell and ProjectWise.', href: '/topics', action: 'Explore Platform Topics' },
+            { title: 'Location-Based IT Support', body: 'Support options for Fredericksburg, Richmond, Northern Virginia, Maryland, Pennsylvania, and ProjectWise support.', href: '/locations', action: 'Check Service Areas' },
+            { title: 'Troubleshooting Guides', body: 'Guides for email access issues, slow ProjectWise, laptop deployments, Microsoft 365 security, and Windows 11 upgrades.', href: '/blog', action: 'View Troubleshooting' },
           ].map((item) => (
             <Link key={item.href} href={item.href} className="group">
               <article className="h-full rounded-2xl border border-green-500/15 bg-dark-secondary/80 p-8 hover:border-primary hover:-translate-y-1 transition-all duration-300">
                 <h3 className="text-2xl font-extrabold text-white mb-3 group-hover:text-primary transition-colors">{item.title}</h3>
                 <p className="text-neutral-muted text-sm leading-6">{item.body}</p>
-                <span className="text-primary font-bold text-sm mt-5 inline-block">View resources →</span>
+                <span className="text-primary font-bold text-sm mt-5 inline-block">{item.action} →</span>
               </article>
             </Link>
           ))}
@@ -407,7 +407,7 @@ export default function HomePage() {
           <div className="max-w-2xl">
             <p className="text-primary font-bold text-xs tracking-wider uppercase mb-2">Early Career</p>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-white mb-3">From the classroom to a career in technology</h2>
-            <p className="text-neutral-light text-sm sm:text-base leading-relaxed">Students learn to troubleshoot engineering technology, test software and document their findings through supervised projects. Explore college internships, proposed high school work-based learning, employer sponsorship and local career exploration.</p>
+            <p className="text-neutral-light text-sm sm:text-base leading-relaxed">Students learn to troubleshoot engineering technology, test software and document their findings through supervised projects. Explore college internships, high school work-based learning, employer sponsorship and local career exploration.</p>
           </div>
           <Link href="/workforce-development" className="inline-flex shrink-0 items-center justify-center px-6 py-3 bg-primary hover:bg-primary-dark text-dark font-bold rounded-lg transition-all duration-300 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-dark">Explore Workforce Development <span aria-hidden="true" className="ml-1">→</span></Link>
         </div>
