@@ -29,5 +29,6 @@ export const staticRoutes = [
   "/tools-and-utilities",
   "/topics",
   "/who-we-support",
+  "/workforce-development",
   "/why-civicspan"
 ] as const

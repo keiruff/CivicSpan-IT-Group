@@ -17,11 +17,12 @@ export default function Header() {
     { href: '/products', label: 'Shop' },
     { href: 'https://shop.civicspanitgroup.com/collections/digital-it-templates', label: 'Shop IT SOP Templates', external: true },
     { href: '/topics', label: 'Resources' },
-    { href: '/internships', label: 'Internships' },
+    { href: '/workforce-development', label: 'Workforce' },
     { href: '/contact', label: 'Contact' },
   ]
 
   const menuLinks = [
+    { href: '/internships', label: 'College Internships' },
     { href: '/infrastructure-technology-operations', label: 'Operations' },
     { href: '/locations', label: 'Regional Services' },
     { href: '/blog', label: 'Blog' },

@@ -56,6 +56,9 @@ export default function Footer() {
             <Link href="/capabilities" className="hover:text-primary transition-colors">
               Capabilities
             </Link>
+            <Link href="/workforce-development" className="hover:text-primary transition-colors">
+              Workforce Development
+            </Link>
             <Link href="/internships" className="hover:text-primary transition-colors">
               Internships
             </Link>

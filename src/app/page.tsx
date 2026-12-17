@@ -406,10 +406,10 @@ export default function HomePage() {
         <div className="rounded-2xl border border-green-500/20 bg-[radial-gradient(circle_at_top_right,rgba(34,197,94,0.12),transparent_52%),rgba(15,23,42,0.8)] p-7 sm:p-10 flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
           <div className="max-w-2xl">
             <p className="text-primary font-bold text-xs tracking-wider uppercase mb-2">Early Career</p>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-white mb-3">Spring 2027 Technology Internship Program</h2>
-            <p className="text-neutral-light text-sm sm:text-base leading-relaxed">Students develop and test diagnostic utilities, cloud security configurations, documentation and business analysis projects in a supervised educational sandbox. Explore cohort details, academic credit and employer partnership opportunities.</p>
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-white mb-3">From the classroom to a career in technology</h2>
+            <p className="text-neutral-light text-sm sm:text-base leading-relaxed">Students learn to troubleshoot engineering technology, test software and document their findings through supervised projects. Explore college internships, proposed high school work-based learning, employer sponsorship and local career exploration.</p>
           </div>
-          <Link href="/internships" className="inline-flex shrink-0 items-center justify-center px-6 py-3 bg-primary hover:bg-primary-dark text-dark font-bold rounded-lg transition-all duration-300 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-dark">Explore Internships &amp; Partnerships <span aria-hidden="true" className="ml-1">→</span></Link>
+          <Link href="/workforce-development" className="inline-flex shrink-0 items-center justify-center px-6 py-3 bg-primary hover:bg-primary-dark text-dark font-bold rounded-lg transition-all duration-300 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-dark">Explore Workforce Development <span aria-hidden="true" className="ml-1">→</span></Link>
         </div>
       </section>
 
