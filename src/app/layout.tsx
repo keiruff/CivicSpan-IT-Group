@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { pageMetadata } from '@/lib/seo'
+import { pageMetadata, siteUrl } from '@/lib/seo'
 import { Inter } from 'next/font/google'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
@@ -14,7 +14,7 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://civicspanitgroup.com'),
+  metadataBase: new URL(siteUrl),
   title: 'ProjectWise, SharePoint, Website & Shopify IT Support | CivicSpan IT Group',
   description: 'CivicSpan IT Group provides ProjectWise support, SharePoint setup, website creation, Shopify store setup, Microsoft 365 consulting, cybersecurity, and multi-vendor procurement for infrastructure and public-sector teams.',
   keywords: [
@@ -60,12 +60,12 @@ export default function RootLayout({
       '@context': 'https://schema.org',
       '@type': 'WebSite',
       name: 'CivicSpan IT Group',
-      url: 'https://civicspanitgroup.com/',
+      url: `${siteUrl}/`,
     },
     {
       '@context': 'https://schema.org',
       '@type': 'Organization',
-      '@id': 'https://civicspanitgroup.com/#organization',
+      '@id': `${siteUrl}/#organization`,
       legalName: 'CivicSpan Technologies LLC',
       alternateName: 'CivicSpan Technologies LLC dba CivicSpan IT Group',
       identifier: [
@@ -74,16 +74,16 @@ export default function RootLayout({
         { '@type': 'PropertyValue', propertyID: 'Virginia SWaM', value: '845315' },
       ],
       name: 'CivicSpan IT Group',
-      url: 'https://civicspanitgroup.com/',
-      logo: 'https://civicspanitgroup.com/civicspan-logo-mark.svg',
+      url: `${siteUrl}/`,
+      logo: `${siteUrl}/civicspan-logo-mark.svg`,
       description: 'Infrastructure and technology operations support, Microsoft 365 consulting, ProjectWise support, Dell procurement, endpoint deployment, documentation, and governance.',
     },
     {
       '@context': 'https://schema.org',
       '@type': 'LocalBusiness',
       name: 'CivicSpan IT Group',
-      url: 'https://civicspanitgroup.com/',
-      image: 'https://civicspanitgroup.com/civicspan-logo-mark.svg',
+      url: `${siteUrl}/`,
+      image: `${siteUrl}/civicspan-logo-mark.svg`,
       telephone: '+1-540-760-2020',
       email: 'info@civicspanitgroup.com',
       priceRange: '$$',

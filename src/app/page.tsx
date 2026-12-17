@@ -60,7 +60,7 @@ export default function HomePage() {
               Bidding on Infrastructure or Public-Sector Contracts?
             </h2>
             <p className="mt-1 max-w-2xl text-sm leading-relaxed text-slate-200">
-              Request itemized quotes for Dell, Cisco, Epson, and Ergotron hardware. Share your project specifications, delivery timeline, and any Virginia SWaM participation goals.
+              Request itemized hardware quotes for Dell, Cisco, Epson, and Ergotron, plus additional products sourced through TD SYNNEX. Share your specifications, delivery timeline, and Virginia SWaM participation goals.
             </p>
           </div>
           <Link href="/hardware-quote" className="w-full shrink-0 rounded-lg bg-blue-700 px-5 py-3 text-center text-sm font-bold text-white transition hover:bg-blue-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:w-auto">
@@ -145,10 +145,10 @@ export default function HomePage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-8">
             {[
-              { icon: '🖥️', title: 'Dell Technologies Partner', body: 'Business laptops, workstations, docks, monitors and servers' },
+              { icon: '🖥️', title: 'Dell Technologies Partner', body: 'Business laptops, workstations, docks, monitors and servers', logo: '/dell-technologies-authorized-partner.svg' },
               { icon: '🖨️', title: 'Epson Authorized Partner', body: 'Business printers, scanners and large-format imaging', logo: '/epson-logo.svg' },
               { icon: '🌐', title: 'Cisco Partner', body: 'Switches, routers and wireless networking equipment', logo: '/cisco-partner-logo.svg' },
-              { icon: '🧍', title: 'Ergotron Partner', body: 'Monitor arms, mobile carts and ergonomic workspace equipment' },
+              { icon: '🧍', title: 'Ergotron Partner', body: 'Monitor arms, mobile carts and ergonomic workspace equipment', logo: '/ergotron-logo.svg' },
               { icon: '📦', title: 'TD SYNNEX Authorized Reseller', body: 'Additional commercial hardware and software sourcing' },
             ].map((item) => (
               <div key={item.title} className="flex items-start gap-4">

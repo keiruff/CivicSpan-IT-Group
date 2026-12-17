@@ -9,7 +9,8 @@
     "lint": "eslint src scripts/test-form-delivery.ts",
     "type-check": "tsc --noEmit",
     "optimize-images": "python3 optimize_images.py",
-    "test:forms": "node --import tsx --test scripts/test-form-delivery.ts"
+    "test:forms": "node --import tsx --test scripts/test-form-delivery.ts",
+    "test:routes": "node scripts/test-public-routes.cjs"
   },
   "dependencies": {
     "@sendgrid/mail": "^8.1.6",

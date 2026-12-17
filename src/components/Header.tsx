@@ -105,6 +105,7 @@ export default function Header() {
               hidden={!menuOpen}
               className="absolute right-4 top-full mt-2 w-72 max-w-[calc(100vw-2rem)] max-h-[60vh] overflow-y-auto rounded-2xl border border-green-500/20 bg-dark-secondary p-3 shadow-xl shadow-black/40 z-[1100] text-left"
             >
+              {menuOpen && <>
               <div className="grid gap-1 lg:hidden border-b border-green-500/15 pb-2 mb-2">
                 {primaryLinks.map((link) => (
                   <Link
@@ -130,6 +131,7 @@ export default function Header() {
                   </Link>
                 ))}
               </div>
+              </>}
             </div>
           </div>
         </div>
