@@ -2,6 +2,7 @@ import { pageMetadata } from '@/lib/seo'
 import { Metadata } from 'next'
 import Link from 'next/link'
 import Hero from '@/components/Hero'
+import FounderYearReview from '@/components/FounderYearReview'
 
 export const metadata: Metadata = pageMetadata("Why CivicSpan IT Group | Documented IT Operations Support", "See how CivicSpan IT Group delivers documented IT operations support for ProjectWise, Microsoft 365, Dell procurement, and infrastructure teams that need accountable help.", "/why-civicspan")
 
@@ -53,6 +54,8 @@ export default function WhyCivicSpanPage() {
             Her professional background includes public-sector engineering technology, Bentley ProjectWise, enterprise application support, software deployment, technical documentation and business operations. CivicSpan was established to bring that experience to engineering firms, contractors, agencies and businesses.
           </p>
         </section>
+
+        <FounderYearReview />
 
         <section className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
           {principles.map((principle) => (

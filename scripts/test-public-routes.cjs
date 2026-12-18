@@ -30,7 +30,7 @@ async function main() {
     }
     assert(ready, 'Production server did not become ready')
 
-    for (const path of ['/', '/internships', '/workforce-development', '/partners', '/topics']) {
+    for (const path of ['/', '/internships', '/workforce-development', '/partners', '/topics', '/why-civicspan', '/year-in-review']) {
       const res = await fetch(base + path, { redirect: 'manual' })
       assert.equal(res.status, 200, path)
       const html = await res.text()
@@ -50,8 +50,17 @@ async function main() {
       console.log('308 ' + source + ' -> ' + destination + ' -> 200')
     }
 
+    const founder = await (await fetch(base + '/why-civicspan')).text()
+    assert(founder.includes('The Year I Bet on Myself'), 'Founder story card missing')
+    assert(founder.includes('https://app.joinhandshake.com/ai-showcase/projects/3970596'), 'Handshake showcase link missing')
+    for (const asset of ['style.css', 'app.js', 'cover.jpg', 'tide.jpg']) {
+      const res = await fetch(base + '/year-in-review/' + asset)
+      assert.equal(res.status, 200, 'Year in review asset missing: ' + asset)
+      await res.body.cancel()
+    }
+
     const sitemap = await (await fetch(base + '/sitemap.xml')).text()
-    for (const path of ['/internships', '/workforce-development', '/partners', '/topics']) {
+    for (const path of ['/internships', '/workforce-development', '/partners', '/topics', '/year-in-review']) {
       assert(sitemap.includes('<loc>' + canonical + path + '</loc>'), 'Missing sitemap page: ' + path)
     }
     assert(!sitemap.includes('https://civicspanitgroup.com/'), 'Sitemap uses redirecting host')

@@ -1,4 +1,4 @@
-// Public static pages; keep in sync with App Router page files.
+// Public static pages and the first-party founder year-in-review rewrite.
 export const staticRoutes = [
   "/cookies",
   "/disclaimer",
@@ -30,5 +30,6 @@ export const staticRoutes = [
   "/topics",
   "/who-we-support",
   "/workforce-development",
-  "/why-civicspan"
+  "/why-civicspan",
+  "/year-in-review"
 ] as const

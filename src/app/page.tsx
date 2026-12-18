@@ -337,7 +337,7 @@ export default function HomePage() {
                   </div>
                 </div>
               ))}
-              <div className="mt-6 flex flex-wrap gap-4"><Link href="/why-civicspan" className="text-primary text-sm font-bold hover:underline">About CivicSpan</Link><Link href="/tools-and-utilities" className="text-primary text-sm font-bold hover:underline">View our software tools</Link></div>
+              <div className="mt-6 flex flex-wrap gap-4"><Link href="/why-civicspan" className="text-primary text-sm font-bold hover:underline">About CivicSpan</Link><a href="/year-in-review" className="text-amber-300 text-sm font-bold hover:underline">Founder’s 2026 Year in Review</a><Link href="/tools-and-utilities" className="text-primary text-sm font-bold hover:underline">View our software tools</Link></div>
             </div>
           </div>
         </div>

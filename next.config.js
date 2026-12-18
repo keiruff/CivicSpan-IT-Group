@@ -1,6 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  async rewrites() {
+    return [{ source: '/year-in-review', destination: '/year-in-review/index.html' }]
+  },
   async redirects() {
     return [
       { source: '/internship', destination: '/internships', permanent: true },

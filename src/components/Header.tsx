@@ -25,6 +25,7 @@ const menuLinks = [
   { href: '/blog', label: 'Blog' },
   { href: '/faq', label: 'FAQ' },
   { href: '/why-civicspan', label: 'Why CivicSpan' },
+  { href: '/why-civicspan#founder-review-title', label: 'Founder Year in Review' },
   { href: '/who-we-support', label: 'Who We Support' },
   { href: '/tools-and-utilities', label: 'Tools & Utilities' },
 ]
