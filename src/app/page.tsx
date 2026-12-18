@@ -106,6 +106,34 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Founder Year in Review */}
+      <section aria-labelledby="home-year-review-title" className="px-5 pb-10 sm:px-6">
+        <div className="mx-auto grid max-w-6xl overflow-hidden rounded-2xl border border-amber-200/25 bg-[#10261e] shadow-lg shadow-black/20 sm:grid-cols-[11rem_1fr] lg:grid-cols-[15rem_1fr_auto] lg:items-center">
+          <Image
+            src="/year-in-review/cover.jpg"
+            alt="Golden-wave cover for Keisha Ruffner’s 2026 Year in Review"
+            width={1536}
+            height={1024}
+            sizes="(min-width: 1024px) 15rem, (min-width: 640px) 11rem, 100vw"
+            className="h-auto w-full object-cover sm:aspect-[3/2]"
+          />
+          <div className="px-6 pb-1 pt-5 sm:py-5">
+            <p className="mb-1 text-xs font-bold uppercase tracking-[0.14em] text-amber-300">A Message from the Founder</p>
+            <h2 id="home-year-review-title" className="text-2xl font-extrabold leading-tight text-white">
+              2026: The Year I Bet on Myself
+            </h2>
+            <p className="mt-2 text-sm leading-relaxed text-slate-200">
+              Discover the journey behind CivicSpan—from engineering technology and entrepreneurship to education, mentorship, and the future we&apos;re building.
+            </p>
+          </div>
+          <div className="px-6 pb-5 pt-3 sm:col-start-2 sm:pt-0 lg:col-start-auto lg:p-6">
+            <a href="/year-in-review" className="inline-flex w-full items-center justify-center rounded-lg bg-amber-300 px-5 py-3 text-center text-sm font-bold text-slate-950 transition hover:bg-amber-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-300 lg:w-auto">
+              Explore the Year in Review
+            </a>
+          </div>
+        </div>
+      </section>
+
       {/* Trust Bar */}
       <section className="border-y border-white/5 bg-dark/30 py-8 px-4">
         <p className="text-neutral-light max-w-4xl mx-auto text-sm sm:text-base font-medium text-center mb-6">
