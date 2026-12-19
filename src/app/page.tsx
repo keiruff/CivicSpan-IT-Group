@@ -211,9 +211,9 @@ export default function HomePage() {
       <section aria-labelledby="av-readiness-heading" className="px-5 py-12 sm:px-6">
         <div className="mx-auto max-w-6xl rounded-2xl border border-green-500/25 bg-dark-secondary/80 p-6 sm:p-9">
           <p className="mb-2 text-xs font-bold uppercase tracking-wider text-primary">CivicSpan Research &amp; Engineering</p>
-          <h2 id="av-readiness-heading" className="text-2xl font-extrabold text-white sm:text-3xl">Mid-Atlantic Autonomous Mobility Readiness</h2>
+          <h2 id="av-readiness-heading" className="text-2xl font-extrabold text-white sm:text-3xl">Autonomous Mobility &amp; Infrastructure Readiness</h2>
           <p className="mt-3 max-w-3xl text-sm leading-relaxed text-neutral-light sm:text-base">
-            Explore CivicSpan&apos;s independent, source-linked prototype for fleet and policy teams: Virginia, D.C., Maryland and Pennsylvania operating-authority research, municipal curb and right-of-way evidence, depot power, connectivity and reporting dependencies. Built from public sources by our Virginia-based engineering IT practice.
+            Explore CivicSpan&apos;s independent, source-linked prototype for fleet, infrastructure and policy teams. The v1.0.0 Mid-Atlantic Baseline contains 32 evidence records covering Virginia, D.C., Maryland and Pennsylvania: operating authority, municipal curb and right-of-way research, depot power, connectivity and reporting dependencies. Built from public sources by our Virginia-based engineering IT practice.
           </p>
           <p className="mt-3 text-sm text-neutral-muted">Research only; no operator affiliation, deployment approval or site readiness is implied.</p>
           <div className="mt-6 flex flex-wrap items-center gap-4">
@@ -221,6 +221,7 @@ export default function HomePage() {
               Explore the live readiness tracker <span aria-hidden="true" className="ml-2">→</span>
             </a>
             <a href="https://github.com/keiruff/mid-atlantic-av-readiness" className="text-sm font-semibold text-primary hover:underline">View evidence data and source code</a>
+            <a href="https://github.com/keiruff/mid-atlantic-av-readiness/releases/tag/v1.0.0" className="text-sm font-semibold text-primary hover:underline">View v1.0.0 release and field packet</a>
           </div>
         </div>
       </section>
