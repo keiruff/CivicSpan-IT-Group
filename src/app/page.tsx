@@ -213,7 +213,7 @@ export default function HomePage() {
           <p className="mb-2 text-xs font-bold uppercase tracking-wider text-primary">CivicSpan Research &amp; Engineering</p>
           <h2 id="av-readiness-heading" className="text-2xl font-extrabold text-white sm:text-3xl">Mid-Atlantic Autonomous Mobility Readiness</h2>
           <p className="mt-3 max-w-3xl text-sm leading-relaxed text-neutral-light sm:text-base">
-            Explore CivicSpan&apos;s independent, source-linked prototype for fleet and policy teams: Virginia, D.C. and Maryland operating-authority research, municipal curb and right-of-way evidence, depot power, connectivity and reporting dependencies. Built from public sources by our Virginia-based engineering IT practice.
+            Explore CivicSpan&apos;s independent, source-linked prototype for fleet and policy teams: Virginia, D.C., Maryland and Pennsylvania operating-authority research, municipal curb and right-of-way evidence, depot power, connectivity and reporting dependencies. Built from public sources by our Virginia-based engineering IT practice.
           </p>
           <p className="mt-3 text-sm text-neutral-muted">Research only; no operator affiliation, deployment approval or site readiness is implied.</p>
           <div className="mt-6 flex flex-wrap items-center gap-4">
