@@ -17,7 +17,7 @@ async function copy(text){if(navigator.clipboard&&window.isSecureContext){await 
 q('#copy-word').addEventListener('click',async()=>{try{await copy('My word for 2027: '+selectedWord+'. '+affirmations[selectedWord]);q('#copy-word').textContent='Copied!'}catch{q('#copy-word').textContent='Copy unavailable — select the text above'}})
 q('#share-site').addEventListener('click',async()=>{const url=location.origin+"/year-in-review";try{if(navigator.share){await navigator.share({title:document.title,text:'The year I bet on myself — a 2026 year in review.',url});return}await copy(url);q('#share-status').textContent='Story link copied.'}catch(e){if(e.name!=='AbortError')q('#share-status').textContent='Share this address: '+url}})
 const slides=[
-['THE LEAP · AUGUST','A year of <em>professional change.</em>','My employment with VDOT ended in August 2026.','threshold'],
+['A TURNING POINT · AUGUST','Life looks a little <em>different now.</em>','August marked the end of my time at VDOT. If you had asked me in January what my December would look like, I never would have imagined this.','threshold'],
 ['THE FOUNDER · MAY','I started my <em>own IT company.</em>','In May, I started CivicSpan to serve businesses, engineering firms and government agencies.','founder'],
 ['THE BUILDER','Ideas became <em>real things.</em>','I built software, created IT guides and entered AI competitions to challenge myself.','builder'],
 ['THE SCHOLAR · FALL','Never too late to <em>learn.</em>','At 43, I went back to college. I still have things I want to learn.','scholar'],
