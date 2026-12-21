@@ -17,13 +17,13 @@ async function copy(text){if(navigator.clipboard&&window.isSecureContext){await 
 q('#copy-word').addEventListener('click',async()=>{try{await copy('My word for 2027: '+selectedWord+'. '+affirmations[selectedWord]);q('#copy-word').textContent='Copied!'}catch{q('#copy-word').textContent='Copy unavailable — select the text above'}})
 q('#share-site').addEventListener('click',async()=>{const url=location.origin+"/year-in-review";try{if(navigator.share){await navigator.share({title:document.title,text:'The year I bet on myself — a 2026 year in review.',url});return}await copy(url);q('#share-status').textContent='Story link copied.'}catch(e){if(e.name!=='AbortError')q('#share-status').textContent='Share this address: '+url}})
 const slides=[
-['THE LEAP · AUGUST','Some endings are <em>beginnings.</em>','I stepped into a new chapter, bringing years of technical and leadership experience with me.','threshold'],
-['THE FOUNDER · MAY','From vision to <em>venture.</em>','I established CivicSpan Technologies LLC and laid the foundations for a public-sector IT business.','founder'],
-['THE BUILDER','Ideas became <em>real things.</em>','I built open-source projects, seven editable IT SOPs, and a connected technology service portfolio.','builder'],
-['THE SCHOLAR · FALL','Never too late to <em>learn.</em>','I returned to college, received 27 transfer credits at UMW, and kept building my technical knowledge.','scholar'],
+['THE LEAP · AUGUST','Leaving VDOT <em>and starting over.</em>','In August, I left VDOT and decided to see what I could build on my own.','threshold'],
+['THE FOUNDER · MAY','I started my <em>own IT company.</em>','In May, I started CivicSpan to serve businesses, engineering firms and government agencies.','founder'],
+['THE BUILDER','Ideas became <em>real things.</em>','I built software, created IT guides and entered AI competitions to challenge myself.','builder'],
+['THE SCHOLAR · FALL','Never too late to <em>learn.</em>','At 43, I went back to college. I still have things I want to learn.','scholar'],
 ['THE MENTOR','Open a door. <em>Hold it open.</em>','46 applicants expressed interest in the spring internship program I designed.','mentor'],
-['THE ROOTS · DECEMBER','Before me. <em>Beyond me.</em>','Exploring my Virginia family history reminded me that the future I am building belongs to more than me.','roots'],
-['THE LEGACY · 2027','I’m just getting <em>started.</em>','Next: build, learn, and lift the next generation.','future']
+['THE ROOTS · DECEMBER','One Ancestry hint. <em>Hundreds of years of history.</em>','An Ancestry.com hint suggested Pocahontas could be my 11th great-grandmother. I wanted to find out if it was true, and that led me to create Blood Remembers.','roots'],
+['THE LEGACY · 2027','I’m just getting <em>started.</em>','I want to grow my business, continue school, work with my interns and keep researching my family.','future']
 ];
 let idx=0;const film=q('#film');
 function renderFilm(){const slide=slides[idx];q('#film-kicker').textContent=slide[0];q('#film-title').innerHTML=slide[1];q('#film-copy').textContent=slide[2];q('#film-count').textContent=(idx+1)+' of '+slides.length;q('#film-prev').disabled=idx===0;q('#film-next').textContent=idx===slides.length-1?'Finish':'Next';q('#film-chapter').href='#'+slide[3];q('#film-progress').replaceChildren(...slides.map((_,i)=>{const bar=document.createElement('i');if(i<=idx)bar.className='active';return bar}))}
