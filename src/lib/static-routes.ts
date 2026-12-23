@@ -9,6 +9,7 @@ export const staticRoutes = [
   "/contact",
   "/faq",
   "/get-started",
+  "/quick-start",
   "/hardware-quote",
   "/infrastructure-technology-operations",
   "/internships",

@@ -30,7 +30,7 @@ async function main() {
     }
     assert(ready, 'Production server did not become ready')
 
-    for (const path of ['/', '/internships', '/workforce-development', '/partners', '/topics', '/why-civicspan', '/year-in-review']) {
+    for (const path of ['/', '/internships', '/workforce-development', '/partners', '/topics', '/quick-start', '/why-civicspan', '/year-in-review']) {
       const res = await fetch(base + path, { redirect: 'manual' })
       assert.equal(res.status, 200, path)
       const html = await res.text()
@@ -50,6 +50,19 @@ async function main() {
       console.log('308 ' + source + ' -> ' + destination + ' -> 200')
     }
 
+    const quickStart = await (await fetch(base + '/quick-start')).text()
+    for (const heading of ['ProjectWise Datasource', 'Public-Sector IT Procurement Quotes', 'Microsoft 365']) {
+      assert(quickStart.includes(heading), 'Quick Start offer missing: ' + heading)
+    }
+    for (const path of ['/solutions/projectwise-health-check', '/hardware-quote', '/contact']) {
+      assert(quickStart.includes('href="' + path + '"'), 'Quick Start link missing: ' + path)
+      const res = await fetch(base + path, { redirect: 'manual' })
+      assert.equal(res.status, 200, 'Quick Start destination: ' + path)
+      await res.body.cancel()
+    }
+    assert(!quickStart.includes('\u2014'), 'Quick Start includes an em dash')
+    console.log('Quick Start offers, contact destinations and copy checks passed.')
+
     const founder = await (await fetch(base + '/why-civicspan')).text()
     assert(founder.includes('The Year I Bet on Myself'), 'Founder story card missing')
     assert(founder.includes('https://app.joinhandshake.com/ai-showcase/projects/3970596'), 'Handshake showcase link missing')
@@ -60,7 +73,7 @@ async function main() {
     }
 
     const sitemap = await (await fetch(base + '/sitemap.xml')).text()
-    for (const path of ['/internships', '/workforce-development', '/partners', '/topics', '/year-in-review']) {
+    for (const path of ['/internships', '/workforce-development', '/partners', '/topics', '/quick-start', '/year-in-review']) {
       assert(sitemap.includes('<loc>' + canonical + path + '</loc>'), 'Missing sitemap page: ' + path)
     }
     assert(!sitemap.includes('https://civicspanitgroup.com/'), 'Sitemap uses redirecting host')
