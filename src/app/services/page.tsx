@@ -4,7 +4,7 @@ import Hero from '@/components/Hero'
 import Image from 'next/image'
 import Link from 'next/link'
 
-export const metadata: Metadata = pageMetadata("ProjectWise and IT Support Services in Fredericksburg | CivicSpan IT Group", "Get ProjectWise support, Microsoft 365 and SharePoint, Excel VBA automation, Section 508 accessibility support, hardware procurement and IT operations support from CivicSpan IT Group.", "/services")
+export const metadata: Metadata = pageMetadata("IT Consulting, ProjectWise & Microsoft 365 in Virginia | CivicSpan", "Virginia IT consulting for public-sector and business teams: ProjectWise, Microsoft 365, SharePoint, Excel VBA, Section 508 accessibility and hardware quotes.", "/services")
 
 const operationsPillars = [
   {
@@ -581,6 +581,12 @@ export default function ServicesPage() {
 
                   {service.anchorId === 'cloud-support' && (
                     <Link href="/solutions/sharepoint-development" className="mb-6 inline-block rounded-lg border border-primary/40 px-5 py-2.5 font-semibold text-primary hover:bg-primary/10">Explore SharePoint development and demos</Link>
+                  )}
+                  {service.anchorId === 'workflow-automation' && (
+                    <Link href="/solutions/excel-vba-automation" className="mb-6 inline-block rounded-lg border border-primary/40 px-5 py-2.5 font-semibold text-primary hover:bg-primary/10">Explore Excel VBA development and reporting automation</Link>
+                  )}
+                  {service.anchorId === 'digital-accessibility' && (
+                    <Link href="/solutions/section-508-accessibility" className="mb-6 inline-block rounded-lg border border-primary/40 px-5 py-2.5 font-semibold text-primary hover:bg-primary/10">Explore Section 508 and document accessibility support</Link>
                   )}
                   <div className="space-y-3">
                     <h3 className="text-primary font-semibold uppercase text-sm tracking-widest">
