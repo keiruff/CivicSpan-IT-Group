@@ -30,7 +30,7 @@ async function main() {
     }
     assert(ready, 'Production server did not become ready')
 
-    for (const path of ['/', '/internships', '/workforce-development', '/partners', '/topics', '/quick-start', '/why-civicspan', '/year-in-review']) {
+    for (const path of ['/', '/internships', '/workforce-development', '/partners', '/topics', '/quick-start', '/solutions/sharepoint-development', '/why-civicspan', '/year-in-review']) {
       const res = await fetch(base + path, { redirect: 'manual' })
       assert.equal(res.status, 200, path)
       const html = await res.text()
@@ -63,6 +63,18 @@ async function main() {
     assert(!quickStart.includes('\u2014'), 'Quick Start includes an em dash')
     console.log('Quick Start offers, contact destinations and copy checks passed.')
 
+    const sharePoint = await (await fetch(base + '/solutions/sharepoint-development')).text()
+    for (const label of ['SharePoint packages', 'List Makeover', 'Intranet Starter', 'Illustrative demo', '$165', 'fictional data']) {
+      assert(sharePoint.includes(label), 'SharePoint page missing: ' + label)
+    }
+    assert(sharePoint.includes('href="/contact"'), 'SharePoint contact link missing')
+    const servicesPage = await (await fetch(base + '/services')).text()
+    const solutionsPage = await (await fetch(base + '/solutions')).text()
+    for (const html of [servicesPage, solutionsPage]) {
+      assert(html.includes('href="/solutions/sharepoint-development"'), 'SharePoint discovery link missing')
+    }
+    console.log('SharePoint page, pricing, demo and discovery links passed.')
+
     const founder = await (await fetch(base + '/why-civicspan')).text()
     assert(founder.includes('The Year I Bet on Myself'), 'Founder story card missing')
     assert(founder.includes('https://app.joinhandshake.com/ai-showcase/projects/3970596'), 'Handshake showcase link missing')
@@ -73,7 +85,7 @@ async function main() {
     }
 
     const sitemap = await (await fetch(base + '/sitemap.xml')).text()
-    for (const path of ['/internships', '/workforce-development', '/partners', '/topics', '/quick-start', '/year-in-review']) {
+    for (const path of ['/internships', '/workforce-development', '/partners', '/topics', '/quick-start', '/solutions/sharepoint-development', '/year-in-review']) {
       assert(sitemap.includes('<loc>' + canonical + path + '</loc>'), 'Missing sitemap page: ' + path)
     }
     assert(!sitemap.includes('https://civicspanitgroup.com/'), 'Sitemap uses redirecting host')

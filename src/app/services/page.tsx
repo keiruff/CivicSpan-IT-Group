@@ -17,7 +17,7 @@ const operationsPillars = [
   },
   {
     title: 'Microsoft 365 Administration',
-    items: ['SharePoint and Teams', 'OneDrive', 'Intune', 'Entra ID and MFA'],
+    items: ['SharePoint development and Teams', 'OneDrive', 'Intune', 'Entra ID and MFA'],
   },
   {
     title: 'Hardware Procurement',
@@ -75,7 +75,7 @@ const services = [
     overview: 'Set up or maintain Microsoft 365, SharePoint, Teams, OneDrive, user accounts and device policies. Plan migrations and document administrative changes.',
     details: [
       'Microsoft 365 administration and migration planning',
-      'SharePoint organization and cleanup',
+      'SharePoint organization, JSON list formatting and cleanup',
       'Teams and OneDrive support',
       'Cloud storage structure planning',
       'User permissions and access review',
@@ -518,6 +518,9 @@ export default function ServicesPage() {
               <Link href="/solutions" className="btn text-center">
                 View Service Packages
               </Link>
+              <Link href="/solutions/sharepoint-development" className="px-6 py-3 border border-primary/40 text-primary hover:bg-primary/10 font-bold rounded-lg transition-all duration-300 text-center">
+                SharePoint Development &amp; Pricing
+              </Link>
               <Link href="/products" className="px-6 py-3 border border-primary/40 text-primary hover:bg-primary/10 font-bold rounded-lg transition-all duration-300 text-center">
                 Shop Downloads &amp; Merch
               </Link>
@@ -550,6 +553,9 @@ export default function ServicesPage() {
                     {service.overview}
                   </p>
 
+                  {service.anchorId === 'cloud-support' && (
+                    <Link href="/solutions/sharepoint-development" className="mb-6 inline-block rounded-lg border border-primary/40 px-5 py-2.5 font-semibold text-primary hover:bg-primary/10">Explore SharePoint development and demos</Link>
+                  )}
                   <div className="space-y-3">
                     <h3 className="text-primary font-semibold uppercase text-sm tracking-widest">
                       Key Features

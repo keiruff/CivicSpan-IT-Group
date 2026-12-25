@@ -7,6 +7,15 @@ export const metadata: Metadata = pageMetadata("Service Packages | CivicSpan IT 
 
 const packages = [
   {
+    slug: 'sharepoint-development',
+    title: 'SharePoint Development & Modernization',
+    description: 'Custom JSON-formatted lists, project trackers, team workspaces and internal sites. Explore interactive examples and scoped pricing.',
+    pricing: 'Starting at $650',
+    perfectFor: 'Organizations already using SharePoint Online that need more useful business tools.',
+    icon: '▣',
+    highlights: ['JSON List Formatting', 'Project & Operations Trackers', 'Department Workspaces'],
+  },
+  {
     slug: 'small-business-startup-package',
     title: 'Small Business Startup Package',
     description: 'A business laptop, Microsoft 365 setup, security configuration and startup IT documentation.',

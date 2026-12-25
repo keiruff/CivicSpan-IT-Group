@@ -22,6 +22,7 @@ export const staticRoutes = [
   "/solutions/dell-business-laptops",
   "/solutions/engineering-workstation-package",
   "/solutions/microsoft-365-migration",
+  "/solutions/sharepoint-development",
   "/solutions/new-employee-technology",
   "/solutions/new-office-it-setup",
   "/solutions",
