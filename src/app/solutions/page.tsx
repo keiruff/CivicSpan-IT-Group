@@ -3,9 +3,27 @@ import Link from 'next/link'
 import Hero from '@/components/Hero'
 import { Metadata } from 'next'
 
-export const metadata: Metadata = pageMetadata("Service Packages | CivicSpan IT Group", "Explore fixed-scope CivicSpan service packages for startup technology, engineering workstations, office moves, Microsoft 365 migrations, and onboarding.", "/solutions")
+export const metadata: Metadata = pageMetadata("Service Packages | CivicSpan IT Group", "Explore CivicSpan service packages for SharePoint, Excel VBA automation, Section 508 accessibility, ProjectWise, Microsoft 365 and technology deployment.", "/solutions")
 
 const packages = [
+  {
+    slug: 'excel-vba-automation',
+    title: 'Excel VBA Development & Automation',
+    description: 'Custom Excel macros, reporting automation, workbook troubleshooting and documented workflow handoffs.',
+    pricing: 'Request a quote',
+    perfectFor: 'Teams that spend too much time repeating spreadsheet tasks or maintaining inherited macros.',
+    icon: '▤',
+    highlights: ['Excel VBA Macros', 'Reporting Automation', 'Workbook Testing'],
+  },
+  {
+    slug: 'section-508-accessibility',
+    title: 'Digital Accessibility & Section 508 Support',
+    description: 'Scoped document and website accessibility reviews, remediation support and accessible publishing guidance.',
+    pricing: 'Request a quote',
+    perfectFor: 'Public-sector organizations, contractors and content teams needing accessibility support.',
+    icon: '✓',
+    highlights: ['Document Accessibility', 'Web and SharePoint Content', 'Remediation Support'],
+  },
   {
     slug: 'sharepoint-development',
     title: 'SharePoint Development & Modernization',
@@ -97,7 +115,7 @@ export default function SolutionsPage() {
             Compare services and starting prices.
           </h2>
           <p className="text-neutral-light text-sm sm:text-base leading-relaxed max-w-3xl">
-            Each package lists a starting price and example deliverables. Confirm quantities, included hardware, software licenses, migration size, travel and any exclusions in a written quote before purchasing.
+            Each package lists a starting price or quote-based scope and example deliverables. Confirm quantities, included hardware, software licenses, migration size, travel and any exclusions in a written quote before purchasing.
           </p>
         </section>
         <div className="absolute inset-0 pointer-events-none bg-[linear-gradient(90deg,rgba(34,197,94,0.03)_1px,transparent_1px),linear-gradient(rgba(34,197,94,0.02)_1px,transparent_1px)] bg-[size:48px_48px] [mask-image:linear-gradient(to_bottom,black,transparent_80%)]" />
