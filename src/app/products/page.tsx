@@ -106,7 +106,7 @@ const serviceShopPackages = [
     title: 'SharePoint Setup Package',
     category: 'Microsoft 365',
     platformHref: 'https://www.microsoft.com/en-us/microsoft-365/sharepoint/collaboration',
-    description: 'SharePoint site structure, document libraries, permissions, Teams/OneDrive alignment, and user-ready handoff documentation.',
+    description: 'SharePoint site structure, JSON list formatting, document libraries, permissions, Teams/OneDrive alignment, and user-ready handoff documentation.',
     recommendedFor: ['Document libraries', 'Permissions', 'Teams sites', 'File cleanup'],
     includes: ['Site and library planning', 'Permission and sharing review', 'User handoff guide'],
   },
@@ -125,6 +125,22 @@ const serviceShopPackages = [
     description: 'Shopify storefront setup for service packages, product collections, quote paths, payment readiness, and customer-facing catalog organization.',
     recommendedFor: ['Online stores', 'Quote packages', 'Collections', 'Service catalogs'],
     includes: ['Storefront and collection setup', 'Product/package page structure', 'Launch and handoff documentation'],
+  },
+  {
+    title: 'Excel VBA & Business Automation',
+    category: 'Workflow Automation',
+    platformHref: '/services#workflow-automation',
+    description: 'Custom Excel macros, reporting tools, workbook troubleshooting and repetitive task automation, scoped to your requirements.',
+    recommendedFor: ['Excel reports', 'Data cleanup', 'Macros', 'Business workflows'],
+    includes: ['Requirements review', 'Custom development proposal', 'Testing and handoff plan'],
+  },
+  {
+    title: 'Digital Accessibility & Section 508 Support',
+    category: 'Digital Accessibility',
+    platformHref: '/services#digital-accessibility',
+    description: 'Quote-based accessibility reviews and remediation support for documents and website or SharePoint content. No formal compliance certification or guarantee.',
+    recommendedFor: ['Public-sector content', 'Word and PDF documents', 'Websites', 'SharePoint'],
+    includes: ['Sample content and requirements review', 'Prioritized findings', 'Scoped remediation and training plan'],
   },
 ]
 
@@ -222,10 +238,10 @@ export default function ProductsPage() {
               Service Shop Packages
             </p>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">
-              Fixed-scope packages for collaboration, websites, and online stores.
+              Scoped packages for collaboration, websites, automation and accessibility.
             </h2>
             <p className="text-neutral-light text-sm sm:text-base leading-relaxed max-w-3xl">
-              Start with a focused package for SharePoint, a professional website, or a Shopify storefront. Each package is scoped for clean setup, launch readiness, and customer-facing handoff documentation.
+              Choose a focused package for SharePoint, websites, Shopify, Excel automation or digital accessibility. Each package is scoped around your requirements, deliverables and handoff documentation.
             </p>
           </div>
 
@@ -269,7 +285,7 @@ export default function ProductsPage() {
                       rel={pkg.platformHref.startsWith('http') ? 'noopener noreferrer' : undefined}
                       className="rounded-lg border border-primary/40 px-4 py-2 text-primary font-bold text-sm hover:bg-primary/10 transition-colors text-center"
                     >
-                      {pkg.platformHref.startsWith('http') ? 'View Platform ↗' : 'Discuss Website Package'}
+                      {pkg.platformHref.startsWith('http') ? 'View Platform ↗' : 'Explore Service'}
                     </a>
                     <a
                       href={servicePackageQuoteHref(pkg)}
