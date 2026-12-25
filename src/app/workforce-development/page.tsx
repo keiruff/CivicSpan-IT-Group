@@ -71,7 +71,11 @@ export default function WorkforceDevelopmentPage() {
               <Link href="/internships#bellevue-cs" className={link + ' mt-5 inline-block'}>Read the posting and application instructions →</Link>
             </article>
           </div>
-          <p className="mt-5 text-sm leading-6 text-neutral-light">Future college cohorts are being explored. Dates, eligibility and available placements will be announced when confirmed.</p>
+          <article className={card + ' mt-5'}>
+            <h3 className="text-xl font-bold text-white">Student Innovators: accessibility design challenge</h3>
+            <p className="mt-3 text-sm leading-7 text-neutral-light">A proposed supervised learning activity uses fictional documents and a sandbox website. Students identify accessibility barriers, improve headings, link text, alternative text and keyboard navigation, then explain and test their changes. The optional project can lead to an approved portfolio artifact or GitHub demo, subject to school approval and mentor review. No production systems, client content or compliance certification.</p>
+          </article>
+          <p className="mt-5 text-sm leading-6 text-neutral-light">Future college student groups are being explored. Dates, eligibility and available placements will be announced when confirmed.</p>
         </div>
       </section>
 
