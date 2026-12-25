@@ -4,9 +4,9 @@ import Image from 'next/image'
 import ProductCart from '@/components/ProductCart'
 import { products } from '@/data/products'
 
-export const metadata: Metadata = pageMetadata("Shop Packages: SharePoint, Websites, Shopify & Hardware | CivicSpan IT Group", "Shop CivicSpan quote packages for SharePoint setup, website creation, Shopify store creation, partner hardware, licensing support, and deployment planning.", "/products")
+export const metadata: Metadata = pageMetadata("IT Service Packages & Hardware Quotes | CivicSpan IT Group", "Request quotes for SharePoint development, Excel VBA automation, Section 508 accessibility, business websites, Shopify and hardware procurement.", "/products")
 
-const shopifyUrl = 'https://h1bg1p-j7.myshopify.com/'
+const shopifyUrl = 'https://shop.civicspanitgroup.com/'
 const quoteEmail = 'info@civicspanitgroup.com'
 const workstationBundle = [
   'Dell Precision workstation',
@@ -129,7 +129,7 @@ const serviceShopPackages = [
   {
     title: 'Excel VBA & Business Automation',
     category: 'Workflow Automation',
-    platformHref: '/services#workflow-automation',
+    platformHref: '/solutions/excel-vba-automation',
     description: 'Custom Excel macros, reporting tools, workbook troubleshooting and repetitive task automation, scoped to your requirements.',
     recommendedFor: ['Excel reports', 'Data cleanup', 'Macros', 'Business workflows'],
     includes: ['Requirements review', 'Custom development proposal', 'Testing and handoff plan'],
@@ -137,7 +137,7 @@ const serviceShopPackages = [
   {
     title: 'Digital Accessibility & Section 508 Support',
     category: 'Digital Accessibility',
-    platformHref: '/services#digital-accessibility',
+    platformHref: '/solutions/section-508-accessibility',
     description: 'Quote-based accessibility reviews and remediation support for documents and website or SharePoint content. No formal compliance certification or guarantee.',
     recommendedFor: ['Public-sector content', 'Word and PDF documents', 'Websites', 'SharePoint'],
     includes: ['Sample content and requirements review', 'Prioritized findings', 'Scoped remediation and training plan'],
