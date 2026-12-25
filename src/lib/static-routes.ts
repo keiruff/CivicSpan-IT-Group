@@ -23,6 +23,8 @@ export const staticRoutes = [
   "/solutions/engineering-workstation-package",
   "/solutions/microsoft-365-migration",
   "/solutions/sharepoint-development",
+  "/solutions/excel-vba-automation",
+  "/solutions/section-508-accessibility",
   "/solutions/new-employee-technology",
   "/solutions/new-office-it-setup",
   "/solutions",
