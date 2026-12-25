@@ -4,7 +4,7 @@ import Hero from '@/components/Hero'
 import Image from 'next/image'
 import Link from 'next/link'
 
-export const metadata: Metadata = pageMetadata("ProjectWise and IT Support Services in Fredericksburg | CivicSpan IT Group", "Get ProjectWise support, Microsoft 365 consulting, Dell procurement, endpoint deployment, and documented IT operations support from CivicSpan IT Group. Start a service conversation today.", "/services")
+export const metadata: Metadata = pageMetadata("ProjectWise and IT Support Services in Fredericksburg | CivicSpan IT Group", "Get ProjectWise support, Microsoft 365 and SharePoint, Excel VBA automation, Section 508 accessibility support, hardware procurement and IT operations support from CivicSpan IT Group.", "/services")
 
 const operationsPillars = [
   {
@@ -29,7 +29,11 @@ const operationsPillars = [
   },
   {
     title: 'Automation & Documentation',
-    items: ['PowerShell scripts', 'SOPs and runbooks', 'Onboarding guides', 'Recovery and asset documentation'],
+    items: ['PowerShell scripts and Excel VBA', 'Power Apps and Power Automate', 'SOPs and runbooks', 'Recovery and asset documentation'],
+  },
+  {
+    title: 'Digital Accessibility',
+    items: ['Section 508 project support', 'Document accessibility reviews', 'Website and SharePoint content checks', 'Accessible publishing guidance'],
   },
 ]
 
@@ -122,9 +126,11 @@ const services = [
     imageUrl: '/images/services/workflow-automation.png',
     icon: '🔁',
     title: 'Workflow Automation & Process Improvement',
-    overview: 'Automate repetitive administration and reporting tasks with scoped PowerShell scripts, process maps and documented input and output requirements.',
+    overview: 'Automate repetitive administration and reporting tasks with scoped PowerShell scripts, Excel VBA macros, Power Apps and Power Automate workflows. We review input and output requirements before proposing a scope.',
     details: [
       'PowerShell scripting support',
+      'Excel VBA macros, reporting tools and workbook troubleshooting',
+      'Power Apps forms and Power Automate workflows',
       'Process mapping and cleanup',
       'Manual task reduction',
       'Reporting workflow improvement',
@@ -162,6 +168,22 @@ const services = [
       'Website content and contact information updates',
       'Business email and contact flow support',
       'Small business technology setup assistance',
+    ],
+  },
+  {
+    id: 9,
+    anchorId: 'digital-accessibility',
+    imageUrl: '/images/services/digital-solutions.png',
+    icon: '📄',
+    title: 'Digital Accessibility & Section 508 Support',
+    overview: 'Make digital documents and website content easier for people with disabilities to use. CivicSpan’s founder participated in a VDOT Section 508 compliance initiative, including document remediation workflows, website content migration in Terminalfour (T4) and Crownpeak, and group accessibility training leading to the VDOT Web Accessibility for Content Creators Certificate.',
+    details: [
+      'Scoped accessibility reviews and remediation support for Word, Excel, PowerPoint and PDF content',
+      'Website and SharePoint content checks, including headings, alternative text, links and navigation',
+      'Accessible templates and publishing guidance',
+      'Content inventories, remediation priorities and documented findings',
+      'Staff training and accessible-content handoff',
+      'Custom quote based on sample content and requirements; no guarantee or formal certification of compliance',
     ],
   },
 ]
@@ -268,6 +290,10 @@ const servicesJsonLd = {
         'Patch management',
         'Cloud security',
         'Compliance documentation',
+        'Section 508 accessibility support',
+        'Document accessibility remediation',
+        'Excel VBA automation',
+        'SharePoint JSON formatting',
         'CMDB planning',
         'Disaster recovery documentation',
         'AI readiness foundations',
@@ -471,7 +497,7 @@ export default function ServicesPage() {
       />
       <Hero
         title="ProjectWise and IT Support Services in Fredericksburg"
-        description="Consulting and technical support for engineering firms, government contractors, agencies and businesses: Bentley ProjectWise, Microsoft 365, cloud migration, hardware deployment and IT documentation."
+        description="Consulting and technical support for engineering firms, government contractors, agencies and businesses: ProjectWise, Microsoft 365, workflow automation, digital accessibility, cloud migration, hardware deployment and IT documentation."
       />
 
       <section className="py-20 sm:py-28 border-b border-white/5" id="infrastructure-technology-operations">
