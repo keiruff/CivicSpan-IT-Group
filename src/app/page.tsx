@@ -1,3 +1,4 @@
+import HealthCheck from './HealthCheck'
 import { pageMetadata } from '@/lib/seo'
 import type { Metadata } from 'next'
 import Image from 'next/image'
@@ -69,42 +70,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Hero Section */}
-      <section className="relative min-h-[560px] flex flex-col justify-center items-center text-center px-4 py-20 md:py-36 bg-transparent overflow-hidden">
-        {/* Radial glow behind hero text */}
-        <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(ellipse_80%_50%_at_50%_-10%,rgba(34,197,94,0.12),transparent)]" />
-        <div className="max-w-4xl mx-auto flex flex-col items-center relative z-10">
-          <p className="text-primary font-bold text-xs sm:text-sm tracking-wider uppercase mb-4 animate-fade-in">
-            Virginia SWaM-Certified Technology Partner
-          </p>
-
-          <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white mb-6 leading-tight max-w-5xl tracking-tight drop-shadow-[0_4px_18px_rgba(0,0,0,0.45)]">
-            Specialized IT for the Organizations Building America&apos;s Infrastructure
-          </h1>
-
-          <p className="text-base sm:text-lg md:text-xl text-neutral-light max-w-3xl leading-relaxed mb-8 drop-shadow-[0_2px_10px_rgba(0,0,0,0.35)]">
-            CivicSpan supports engineering firms, government contractors, and public agencies with Bentley ProjectWise administration, Microsoft 365, cloud infrastructure, engineering workstation deployment, and multi-vendor hardware procurement.
-          </p>
-
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-            <Link
-              href="/services"
-              className="px-8 py-3.5 bg-primary hover:bg-primary-dark text-dark font-bold rounded-lg transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-green-500/25 w-full sm:w-auto text-center"
-            >
-              Explore IT Services
-            </Link>
-            <Link
-              href="/hardware-quote"
-              className="px-8 py-3.5 bg-transparent border-2 border-primary hover:bg-primary/10 text-primary rounded-lg font-bold transition-all duration-300 hover:-translate-y-0.5 w-full sm:w-auto text-center"
-            >
-              Request a Procurement Quote
-            </Link>
-          </div>
-          <Link href="/capabilities" className="mt-6 text-sm font-semibold text-primary hover:underline">
-            View Government Contracting &amp; Teaming Capabilities
-          </Link>
-        </div>
-      </section>
+      <HealthCheck />
 
       {/* Founder Year in Review */}
       <section aria-labelledby="home-year-review-title" className="px-5 pb-10 sm:px-6">
