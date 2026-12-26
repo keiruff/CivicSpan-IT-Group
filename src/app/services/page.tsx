@@ -4,7 +4,7 @@ import Hero from '@/components/Hero'
 import Image from 'next/image'
 import Link from 'next/link'
 
-export const metadata: Metadata = pageMetadata("IT Consulting, ProjectWise & Microsoft 365 in Virginia | CivicSpan", "Virginia IT consulting for public-sector and business teams: ProjectWise, Microsoft 365, SharePoint, Excel VBA, Section 508 accessibility and hardware quotes.", "/services")
+export const metadata: Metadata = pageMetadata("ProjectWise & IT Consulting in Virginia | CivicSpan", "Virginia IT consulting for public-sector and business teams: ProjectWise, Microsoft 365, SharePoint, Excel VBA, Section 508 accessibility and hardware quotes.", "/services")
 
 const operationsPillars = [
   {
