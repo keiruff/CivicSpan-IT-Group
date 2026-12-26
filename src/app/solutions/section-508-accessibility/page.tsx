@@ -89,7 +89,7 @@ export default function ServicePage() {
           <span aria-current="page">Digital accessibility and Section 508 support</span>
         </nav>
         <h1 className="max-w-4xl text-4xl font-extrabold leading-tight text-white sm:text-5xl">Digital accessibility and Section 508 support</h1>
-        <p className="mt-5 max-w-3xl text-lg leading-8 text-neutral-light">Help make digital documents, websites and SharePoint content easier for people with disabilities to use. CivicSpan's founder participated in VDOT's Section 508 compliance work and completed group web accessibility training for content creators.</p>
+        <p className="mt-5 max-w-3xl text-lg leading-8 text-neutral-light">Help make digital documents, websites and SharePoint content easier for people with disabilities to use. CivicSpan&apos;s founder participated in VDOT&apos;s Section 508 compliance work and completed group web accessibility training for content creators.</p>
         <p className="mt-4 text-sm leading-7 text-neutral-light">Based in Fredericksburg, Virginia. Remote engagements available by scope. Virginia SWaM certified woman-owned small business (#845315).</p>
         <div className="mt-7 flex flex-wrap gap-3">
           <Link href="/contact" className="rounded-lg bg-primary px-5 py-3 font-bold text-dark hover:bg-primary-dark">Request a scope and quote</Link>

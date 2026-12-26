@@ -89,7 +89,7 @@ export default function ServicePage() {
           <span aria-current="page">Excel VBA development and spreadsheet automation</span>
         </nav>
         <h1 className="max-w-4xl text-4xl font-extrabold leading-tight text-white sm:text-5xl">Excel VBA development and spreadsheet automation</h1>
-        <p className="mt-5 max-w-3xl text-lg leading-8 text-neutral-light">Turn repetitive spreadsheet work into reliable, documented processes. CivicSpan develops custom Excel VBA macros and reporting tools, drawing on the founder's hands-on Excel automation experience at VDOT's Culpeper District.</p>
+        <p className="mt-5 max-w-3xl text-lg leading-8 text-neutral-light">Turn repetitive spreadsheet work into reliable, documented processes. CivicSpan develops custom Excel VBA macros and reporting tools, drawing on the founder&apos;s hands-on Excel automation experience at VDOT&apos;s Culpeper District.</p>
         <p className="mt-4 text-sm leading-7 text-neutral-light">Based in Fredericksburg, Virginia. Remote engagements available by scope. Virginia SWaM certified woman-owned small business (#845315).</p>
         <div className="mt-7 flex flex-wrap gap-3">
           <Link href="/contact" className="rounded-lg bg-primary px-5 py-3 font-bold text-dark hover:bg-primary-dark">Request a scope and quote</Link>
