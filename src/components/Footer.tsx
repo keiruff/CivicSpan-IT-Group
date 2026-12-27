@@ -2,7 +2,6 @@ import Link from 'next/link'
 import Image from 'next/image'
 
 export default function Footer() {
-  const currentYear = new Date().getFullYear()
 
   return (
     <footer className="mt-12 border-t border-green-500/15 bg-dark-secondary/60 px-6 py-6 md:py-8 text-neutral-muted text-xs sm:text-sm">
@@ -71,7 +70,7 @@ export default function Footer() {
         {/* Footer Bottom Row */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-light/80">
           <div>
-            &copy; {currentYear} CivicSpan IT Group. All rights reserved.
+            © 2026 CivicSpan Technologies LLC dba CivicSpan IT Group. All Rights Reserved. All website content, engineering IT guides, SOP templates, readiness research, and proprietary frameworks are protected under U.S. copyright law. Unauthorized reproduction, scraping, or commercial redistribution is strictly prohibited.
           </div>
 
           <div className="flex flex-wrap items-center gap-4">

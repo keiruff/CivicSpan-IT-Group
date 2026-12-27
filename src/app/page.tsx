@@ -259,7 +259,7 @@ export default function HomePage() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
           {[
             { title: 'Areas of Expertise', body: 'Guides to Microsoft 365, engineering software, cloud infrastructure, IT documentation and technology planning.', href: '/pillars', action: 'Browse IT Guides' },
-            { title: 'IT Templates & Shop', body: 'Explore editable IT SOP templates for common IT tasks and procedures.', href: 'https://shop.civicspanitgroup.com/collections/digital-it-templates', action: 'Shop SOP Templates' },
+            { title: 'IT Templates & Shop', body: 'Explore editable IT SOP templates for common IT tasks and procedures. Internal Business License: Purchase grants a non-transferable license for internal organizational use by the purchasing entity only. Resale, public posting, or third-party distribution is prohibited.', href: 'https://shop.civicspanitgroup.com/collections/digital-it-templates', action: 'Shop SOP Templates' },
             { title: 'Microsoft, Dell & ProjectWise Topics', body: 'Troubleshooting and purchasing guides for Microsoft 365, SharePoint, Intune, Dell and ProjectWise.', href: '/topics', action: 'Explore Platform Topics' },
             { title: 'Location-Based IT Support', body: 'Support options for Fredericksburg, Richmond, Northern Virginia, Maryland, Pennsylvania, and ProjectWise support.', href: '/locations', action: 'Check Service Areas' },
             { title: 'Troubleshooting Guides', body: 'Guides for email access issues, slow ProjectWise, laptop deployments, Microsoft 365 security, and Windows 11 upgrades.', href: '/blog', action: 'View Troubleshooting' },
