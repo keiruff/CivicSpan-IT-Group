@@ -54,6 +54,7 @@ const outcomeCards = [
 export default function HomePage() {
   return (
     <>
+      <HealthCheck />
       <section aria-labelledby="procurement-banner-heading" className="border-b border-slate-700 bg-slate-900 text-white">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 py-5 text-center md:flex-row md:text-left">
           <div>
@@ -70,7 +71,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <HealthCheck />
+
 
       {/* Founder Year in Review */}
       <section aria-labelledby="home-year-review-title" className="px-5 pb-10 sm:px-6">
