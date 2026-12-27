@@ -6,6 +6,8 @@ const nextConfig = {
   },
   async redirects() {
     return [
+      { source: '/index.html', destination: '/', permanent: true },
+      { source: '/capabilities.html', destination: '/capabilities', permanent: true },
       { source: '/internship', destination: '/internships', permanent: true },
       { source: '/resources', destination: '/topics', permanent: true },
       { source: '/workforce', destination: '/workforce-development', permanent: true },

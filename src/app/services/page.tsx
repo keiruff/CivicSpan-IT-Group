@@ -4,7 +4,7 @@ import Hero from '@/components/Hero'
 import Image from 'next/image'
 import Link from 'next/link'
 
-export const metadata: Metadata = pageMetadata("ProjectWise & IT Consulting in Virginia | CivicSpan", "Virginia IT consulting for public-sector and business teams: ProjectWise, Microsoft 365, SharePoint, Excel VBA, Section 508 accessibility and hardware quotes.", "/services")
+export const metadata: Metadata = pageMetadata("IT Support in Fredericksburg, VA | Microsoft 365 & ProjectWise", "Get help with Microsoft 365 sign-ins, Entra ID access and Bentley ProjectWise workspaces. Request a quote from CivicSpan IT Group in Fredericksburg, VA.", "/services")
 
 const operationsPillars = [
   {
@@ -496,8 +496,8 @@ export default function ServicesPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesJsonLd) }}
       />
       <Hero
-        title="ProjectWise and IT Support Services in Fredericksburg"
-        description="Consulting and technical support for engineering firms, government contractors, agencies and businesses: ProjectWise, Microsoft 365, workflow automation, digital accessibility, cloud migration, hardware deployment and IT documentation."
+        title="IT Support in Fredericksburg, VA"
+        description="Locked out of Microsoft 365? ProjectWise files slow to open? CivicSpan helps businesses, engineering firms and public agencies resolve access issues and keep projects moving."
       />
 
       <section className="py-20 sm:py-28 border-b border-white/5" id="infrastructure-technology-operations">
@@ -510,7 +510,7 @@ export default function ServicesPage() {
               Find the right technology service for your project.
             </h2>
             <p className="text-neutral-light text-sm sm:text-base leading-relaxed">
-              Request an assessment, project proposal or ongoing support agreement based on your systems, equipment, timeline and required deliverables.
+              <Link href="/contact" className="text-primary font-semibold hover:underline">Request an IT consultation</Link> and tell us which system is affected, how many people need help and your deadline. Buying equipment? <Link href="/hardware-quote" className="text-primary font-semibold hover:underline">Get a hardware quote</Link>.
             </p>
           </div>
 
@@ -677,7 +677,7 @@ export default function ServicesPage() {
               href="/contact"
               className="inline-block px-8 py-3 bg-primary hover:bg-primary-dark text-dark font-bold rounded-lg transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-green-500/25"
             >
-              Discuss Your Needs
+              Request an IT Consultation
             </Link>
           </div>
         </div>
