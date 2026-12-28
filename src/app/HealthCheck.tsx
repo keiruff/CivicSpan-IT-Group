@@ -48,16 +48,16 @@ export default function HealthCheck(){
  `}</style>
  <div className="introGrid"><div>
  <div className="label">Fredericksburg, VA · SWaM certified</div>
- <h1>IT support for the teams building America’s infrastructure</h1>
- <p>CivicSpan helps engineering firms, government contractors and public agencies manage Bentley ProjectWise, Microsoft 365, cloud systems and workstation deployments.</p>
+ <h1>IT support for engineers, agencies and small businesses</h1>
+ <p>Plans due today and ProjectWise won’t open? We’ll help you get back in.</p>
  <div className="controls"><button className="action" aria-expanded={open} onClick={()=>{show(true);requestAnimationFrame(()=>document.getElementById('it-check')?.focus())}}>Free IT health check →</button>
  <Link className="text-primary" href="/hardware-quote" style={{padding:'12px 0',fontWeight:700}}>Request a procurement quote</Link></div>
  </div><nav aria-label="Choose a CivicSpan service"><h2>How can we help?</h2>{routes.map(([title,url])=><Link className="way" key={url} href={url}>{title}<span className="arrow" aria-hidden>↗</span></Link>)}</nav></div>
  {open&&<section id="it-check" tabIndex={-1} className="quiz" aria-label="IT health check">
- <p>12 questions · No sign-in. Answers stay on this page. This self-check measures reported practices and cannot certify security.</p>
+ <p>No sign-in needed, and your answers stay here. These 12 questions don’t certify security.</p>
  <div aria-live="polite">{q?<><div className="label">{q[0]} · Question {n+1} of 12</div><h2>{q[1]}</h2></>:<><div className="label">Your IT health check</div><h2>{yes} of 12 practices confirmed ({Math.round(yes/12*100)}%)</h2>
- <p>Each Yes earns one point. Review missing practices first, then verify anything uncertain.</p>
- {yes===12?<p>Keep a dated record and repeat this check next quarter.</p>:<ul>{[0,2].map(v=>checks.map(([area,,task],i)=>answers[i]===v?<li key={task}><strong>{area} · {v===0?'Action':'Verify'}</strong> — {task}</li>:null))}</ul>}
+ <p>Each “Yes” earns one point. Review “No” first, then “Not sure.”</p>
+ {yes===12?<p>Save your results and check again next quarter.</p>:<ul>{[0,2].map(v=>checks.map(([area,,task],i)=>answers[i]===v?<li key={task}><strong>{area} · {v===0?'Action':'Verify'}</strong> — {task}</li>:null))}</ul>}
  <div className="controls"><Link href="/contact" className="action">Discuss your results</Link><button onClick={()=>window.print()}>Print or save PDF</button></div></>}</div>
  <div className="controls">{q&&['No','Yes','Not sure'].map((a,i)=><button key={a} onClick={()=>set([...answers,i])}>{a}</button>)}
  {n>0&&<button onClick={()=>set(answers.slice(0,-1))}>Back</button>}{n>0&&<button onClick={()=>set([])}>Start over</button>}<button onClick={()=>show(false)}>Close</button></div>
