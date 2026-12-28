@@ -17,7 +17,14 @@ const lifecycleSteps = [
   { step: 'Review', service: 'What still runs slowly?', href: '/infrastructure-technology-operations' },
 ]
 
-const serviceCards = [
+type ServiceCard = {
+  title: string
+  body: string
+  href: string
+  bullets?: string[]
+}
+
+const serviceCards: ServiceCard[] = [
   {
     title: 'ProjectWise & CAD Support',
     body: 'We troubleshoot Bentley files and workspaces.',
@@ -42,7 +49,7 @@ const serviceCards = [
 ]
 
 // Keep both planning links in the existing grid without listing the same services twice.
-const planningQuestions = [
+const planningQuestions: ServiceCard[] = [
   {
     title: 'Can we keep our PCs?',
     body: 'We test your software on existing PCs first.',
@@ -212,7 +219,7 @@ export default function HomePage() {
               <article className="h-full rounded-2xl border border-green-500/15 bg-dark-secondary/80 p-8 hover:border-primary hover:-translate-y-1 transition-all duration-300">
                 <h3 className="text-2xl font-extrabold text-white mb-3 group-hover:text-primary transition-colors">{card.title}</h3>
                 <p className="text-neutral-muted text-sm leading-6">{card.body}</p>
-                {'bullets' in card && card.bullets && (
+                {card.bullets && (
                   <ul className="mt-4 space-y-2 list-disc pl-5 text-neutral-light text-sm leading-6">
                     {card.bullets.map((task) => <li key={task}>{task}</li>)}
                   </ul>
