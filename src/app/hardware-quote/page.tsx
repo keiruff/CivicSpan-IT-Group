@@ -22,6 +22,16 @@ export default function HardwareQuotePage() {
           and deployment timeline. CivicSpan will review your request and follow up about availability,
           configuration, and itemized pricing.
         </p>
+        <aside className="mb-8 rounded-xl border border-primary/40 p-5">
+          <h2 className="text-xl font-semibold">CivicSpan quote portal</h2>
+          <p className="my-3 text-neutral-light">
+            Request pricing from your phone or computer and get a reference number.
+            Already sent a request? Use your work email to open a quote we’ve issued.
+          </p>
+          <a href="https://civicspan-quotes.lovable.app/" className="inline-block py-2 font-semibold text-primary underline underline-offset-4">
+            Open the quote portal
+          </a>
+        </aside>
         <HardwareQuoteForm />
         <p className="mt-8 text-neutral-light">Planning a public-sector bid? Review our <a href="/capabilities" className="font-semibold text-primary underline">SWaM-certified procurement and teaming capabilities</a> before submitting your requirements.</p>
       </section>
