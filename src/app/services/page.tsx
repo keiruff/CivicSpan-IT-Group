@@ -4,12 +4,12 @@ import Hero from '@/components/Hero'
 import Image from 'next/image'
 import Link from 'next/link'
 
-export const metadata: Metadata = pageMetadata("IT Support in Fredericksburg, VA | Microsoft 365 & ProjectWise", "Get help with Microsoft 365 sign-ins, Entra ID access and Bentley ProjectWise workspaces. Request a quote from CivicSpan IT Group in Fredericksburg, VA.", "/services")
+export const metadata: Metadata = pageMetadata("IT Support in Fredericksburg, VA | Microsoft 365 & ProjectWise", "Get help with Microsoft 365, Entra ID, Bentley ProjectWise batch printing and large-format plotter issues. Request a quote in Fredericksburg, VA.", "/services")
 
 const operationsPillars = [
   {
     title: 'Engineering Technology',
-    items: ['ProjectWise administration', 'Managed workspaces', 'Bentley software', 'CADD and GIS support'],
+    items: ['ProjectWise administration', 'Managed workspaces', 'Batch printing and plotter support', 'Bentley software', 'CADD and GIS support'],
   },
   {
     title: 'Cloud & Infrastructure',
@@ -47,6 +47,7 @@ const services = [
     overview: 'Resolve ProjectWise access problems, managed workspace configuration errors, cache issues and missing CAD references that interrupt engineering production.',
     details: [
       'Bentley ProjectWise user support',
+      'Batch printing and large-format plotter troubleshooting',
       'Workspace and configuration troubleshooting',
       'MicroStation and OpenRoads Designer configuration support',
       'CADD support coordination',
@@ -299,6 +300,8 @@ const servicesJsonLd = {
         'AI readiness foundations',
         'Operational resilience',
         'Bentley ProjectWise',
+        'ProjectWise batch printing',
+        'Large-format plotter troubleshooting',
       ],
     },
     ...services.map((service) => ({
@@ -526,6 +529,9 @@ export default function ServicesPage() {
                     </li>
                   ))}
                 </ul>
+                {pillar.title === 'Engineering Technology' && (
+                  <a href="#engineering-print-support" className="inline-block mt-4 text-sm font-semibold text-primary hover:underline">Explore print and plotter support</a>
+                )}
               </article>
             ))}
           </div>
@@ -551,6 +557,37 @@ export default function ServicesPage() {
                 Shop Downloads &amp; Merch
               </Link>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="engineering-print-support" aria-labelledby="print-support-title" className="scroll-mt-28 border-b border-white/5 py-16 sm:py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <p className="text-primary font-bold text-xs sm:text-sm tracking-wider uppercase mb-3">Engineering technology</p>
+          <h2 id="print-support-title" className="text-3xl sm:text-4xl font-extrabold text-white mb-4">
+            Engineering Print &amp; Plotter Support
+          </h2>
+          <p className="max-w-3xl text-lg text-neutral-light leading-relaxed">
+            One drawing prints, but the full plan set stalls. We help you find where the job stopped, from the drawing selection in Bentley ProjectWise to the paper feed on your large-format plotter.
+          </p>
+          <div className="grid gap-8 md:grid-cols-2 my-8">
+            <div className="border-l-2 border-primary/50 pl-5">
+              <h3 className="text-xl font-bold text-white mb-2">ProjectWise batch printing</h3>
+              <p className="text-neutral-light leading-relaxed">
+                Check sheet order, paper size and scale, track down missing sheets and test a batch before printing the full set. We can walk your team through the process and leave a checklist for the next submission.
+              </p>
+            </div>
+            <div className="border-l-2 border-primary/50 pl-5">
+              <h3 className="text-xl font-bold text-white mb-2">Large-format plotter troubleshooting</h3>
+              <p className="text-neutral-light leading-relaxed">
+                Trace stalled jobs through the print queue, review paper settings and troubleshoot feed problems and accessible jams. If parts or warranty repairs are needed, we document the issue for your service provider.
+              </p>
+            </div>
+          </div>
+          <p className="text-neutral-light mb-5">For a quote, include your location, plotter model, any error message and whether a single sheet prints.</p>
+          <div className="flex flex-col sm:flex-row sm:items-center gap-5">
+            <Link href="/contact" className="btn text-center">Request a print support quote</Link>
+            <a href="https://shop.civicspanitgroup.com/pages/engineering-print-plotter-support" className="text-primary font-semibold hover:underline">View print support in our shop</a>
           </div>
         </div>
       </section>
